@@ -29,7 +29,7 @@ export const collections = {
 			description: z.string(),
 			/** Required for posts; omitted on `index.md`. */
 			date: z.coerce.date().optional(),
-			product: z.enum(['noutube', 'nora', 'nori']).optional(),
+			product: z.enum(['noutube', 'nora', 'nori', 'tmiix']).optional(),
 		}),
 	}),
 };

@@ -3,7 +3,7 @@ import { locales } from './locales.mjs';
 import en from '../i18n/locales/en.json';
 
 export type UI = typeof en;
-export type ProductKey = 'noutube' | 'nora' | 'nori';
+export type ProductKey = 'noutube' | 'nora' | 'nori' | 'tmiix';
 /** Locale key as used in URLs; `undefined` is the root (English) locale. */
 export type Locale = string | undefined;
 
@@ -26,12 +26,12 @@ export const products: Record<ProductKey, { name: string; logo: string}> = {
 	noutube: { name: 'NouTube', logo: '/app-logos/noutube.png' },
 	nora: { name: 'Nora', logo: '/app-logos/nora.png' },
 	nori: { name: 'Nori', logo: '/app-logos/nori.png' },
+	tmiix: { name: 'Tmiix', logo: '/app-logos/tmiix.png' },
 };
 export const productKeys = Object.keys(products) as ProductKey[];
 
 export const otherProducts = [
 	{ key: 'meron', name: 'Meron', logo: '/app-logos/meron.png' },
-	{ key: 'tmiix', name: 'Tmiix', logo: '/app-logos/tmiix.png' },
 	{ key: 'jamu', name: 'Jamu', logo: '/app-logos/jamu.png' },
 ] as const;
 

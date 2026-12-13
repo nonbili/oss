@@ -50,6 +50,7 @@ export default defineConfig({
 				productGroup('NouTube', 'noutube'),
 				productGroup('Nora', 'nora'),
 				productGroup('Nori', 'nori'),
+				productGroup('Tmiix', 'tmiix'),
 				{
 					label: 'Others',
 					translations: sidebarLabels.others,

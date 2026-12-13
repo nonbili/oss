@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-In addition to NouTube, Nora, and Nori, nonbili builds several other open-source applications focusing on email, developer tooling, and language learning.
+In addition to NouTube, Nora, Nori, and Tmiix, nonbili builds several other open-source applications focusing on email, developer tooling, and language learning.
 
 ## Meron
 
@@ -17,19 +17,6 @@ The one-in-a-melon open source and cross-platform email client, with chat-style 
 - **Highlights**: Unified inbox, conversation chat view, kanban triage boards, media galleries, end-to-end local privacy.
 
 See the dedicated [Meron](/others/meron/) page for details and store links.
-
----
-
-## Tmiix
-
-Tmux/SSH session and snippet manager.
-
-- **Repository**: [nonbili/tmiix](https://github.com/nonbili/tmiix)
-- **Releases**: [GitHub Releases](https://github.com/nonbili/tmiix/releases/latest)
-- **Platforms**: macOS, Linux, Windows (built with Wails and Go)
-- **Highlights**: Manage local and SSH remote tmux sessions and snippets in an intuitive graphical UI, direct clipboard image pasting into AI coding agents on remote servers, quick session switcher shortcuts.
-
-See the dedicated [Tmiix](/others/tmiix/) page for details.
 
 ---
 

@@ -31,6 +31,15 @@
 				"Latest store links, APKs, desktop downloads, and extensions",
 				"Guides, screenshots, FAQ, and changelog"
 			]
+		},
+		"tmiix": {
+			"platforms": "Android, iOS, and desktop",
+			"summary": "Terminal with built-in tmux, SSH, and snippets, for your local machine and remote servers.",
+			"points": [
+				"Attach to tmux sessions on any SSH server",
+				"Snippets, a custom key row, and port forwarding",
+				"Install guide and privacy policy"
+			]
 		}
 	},
 	"others": {
