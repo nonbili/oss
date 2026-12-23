@@ -7,7 +7,7 @@ sidebar:
 ## Odtwarzanie
 
 - Odtwarzanie bez reklam
-- Odtwarzanie w tle
+- [Odtwarzanie w tle](/pl/noutube/playback/)
 - Obsługa odtwarzania oryginalnego dźwięku
 - Obsługa czatu na żywo
 
@@ -24,7 +24,7 @@ Jak z nich korzystać, przeczytasz na stronie [Biblioteka i kanały](/pl/noutube
 ## Odkrywanie i Kanały
 
 - Czytnik kanałów RSS dla kanałów YouTube
-- Ukrywanie Shorts
+- [Ukrywanie Shorts](/pl/noutube/playback/)
 
 ## Pobieranie
 
@@ -32,6 +32,6 @@ Jak z nich korzystać, przeczytasz na stronie [Biblioteka i kanały](/pl/noutube
 
 ## Personalizacja
 
-- Obsługa niestandardowego CSS
+- [Własny CSS i JavaScript](/pl/noutube/customization/)
 
 Jeśli chcesz dostosować wygląd i zachowanie osadzonych stron, przejdź do sekcji [Personalizacja](/pl/noutube/customization/).

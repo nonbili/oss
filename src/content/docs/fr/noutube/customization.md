@@ -1,35 +1,59 @@
 ---
-title: Personnalisation
-description: Notes sur le CSS personnalisé et le comportement de NouTube.
+title: Styles et scripts personnalisés
+description: Ajoutez vos propres CSS et JavaScript à YouTube et YouTube Music dans NouTube.
 sidebar:
   order: 8
 ---
-NouTube prend en charge le CSS personnalisé pour les pages YouTube et YouTube Music intégrées.
+NouTube propose des options pour masquer les Shorts, les commentaires et d'autres éléments de YouTube. Elles sont décrites dans [Lecture et mode sans distraction](/fr/noutube/playback/). Pour tout le reste, vous pouvez ajouter vos propres CSS et JavaScript dans **Paramètres → Styles & Scripts Personnalisés**.
 
-## À quoi sert le CSS personnalisé
+## Ajouter un style
 
-- Masquer les éléments qui ne vous intéressent pas
-- Augmenter la densité de la page
-- Ajuster l'espacement ou la typographie
-- Contourner les choix d'interface du site qui vous gênent
+1. Touchez **Ajouter une touche de style** et saisissez un nom.
+2. Écrivez votre CSS, ou touchez le bouton de dossier pour charger un fichier.
+3. Touchez **Enregistrer**.
 
-## Approche recommandée
+Par exemple, ce code affiche les miniatures des vidéos en gris :
 
-Gardez les changements limités et faciles à supprimer.
+```css
+img[src*="ytimg.com/vi"] {
+  filter: grayscale(1);
+}
+```
 
-- Commencez par une ou deux règles ciblées
-- Préférez des sélecteurs stables autant que possible
-- Testez à nouveau après les changements de mise en page du site source
+Les styles s'appliquent à YouTube et à YouTube Music. YouTube utilise des pages différentes sur téléphone et sur ordinateur : un style écrit pour l'un peut ne pas fonctionner sur l'autre.
 
-Comme NouTube enveloppe des propriétés web en direct, le CSS personnalisé peut ne plus fonctionner lorsque YouTube modifie son balisage.
+## Ajouter un script
 
-## Avant de personnaliser
+1. Touchez **Ajouter un script** et saisissez un nom.
+2. Écrivez votre JavaScript, ou touchez le bouton de dossier pour charger un fichier.
+3. Touchez **Exécution** pour l'essayer sur la page actuelle, puis touchez **Enregistrer**.
 
-Assurez-vous que le comportement par défaut de l'application fonctionne déjà pour :
+Par exemple, ce code remonte en haut de la page :
 
-- La lecture
-- La navigation
-- Les flux
-- Les téléchargements
+```js
+window.scrollTo({ top: 0, behavior: 'smooth' })
+```
 
-Une fois que la base est stable, ajoutez progressivement les modifications CSS.
+Deux options sont proposées pour chaque script :
+
+- **Épingler à la barre d'outils :** Ajoutez un bouton à la barre d'outils pour exécuter le script quand vous en avez besoin. Si vous épinglez plusieurs scripts, le bouton ouvre une liste.
+- **Exécuter au début du document :** Exécutez le script avant la construction de la page. Utilisez cette option pour les scripts qui doivent modifier quelque chose avant le chargement de YouTube. Elle n'est pas encore disponible sur ordinateur.
+
+Les scripts activés s'exécutent aussi à chaque chargement de page, y compris ceux qui sont épinglés. Passer d'une vidéo à une autre ne charge généralement pas de nouvelle page : le script ne s'exécute donc pas de nouveau.
+
+![L'éditeur de styles personnalisés de NouTube avec un style nommé Gray thumbnails](/screenshots/noutube/customization/style-editor.webp "Un nom et un peu de CSS suffisent pour créer un style.")
+![L'éditeur de scripts personnalisés de NouTube avec un script nommé Back to top, épinglé à la barre d'outils](/screenshots/noutube/customization/script-editor.webp "Essayez un script avec Exécution avant de l'enregistrer.")
+
+## Importer un userscript
+
+Lorsque vous chargez un fichier userscript, NouTube lit son nom et le moment où il doit s'exécuter. Il ignore les règles `@match` : le script s'exécute donc sur YouTube et sur YouTube Music. Il ne fournit pas les fonctions `GM_` dont certains userscripts ont besoin : ces scripts peuvent donc ne pas fonctionner.
+
+Un script peut lire et modifier tout le contenu de YouTube, y compris votre compte si vous êtes connecté. N'ajoutez que des scripts en lesquels vous avez confiance.
+
+## Sauvegarder vos styles et scripts
+
+**Paramètres d'exportation**, dans **Paramètres → Import & export**, enregistre vos styles et vos scripts avec vos paramètres. Voir [Bibliothèque et flux](/fr/noutube/library/).
+
+## Quand quelque chose ne fonctionne plus
+
+YouTube change souvent, ce qui peut empêcher un style ou un script de fonctionner. Utilisez les interrupteurs dans **Styles & Scripts Personnalisés** pour les désactiver un par un et trouver la cause. Les règles courtes sont les plus faciles à corriger.

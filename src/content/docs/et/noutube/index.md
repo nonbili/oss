@@ -16,13 +16,13 @@ See mähib mobiilsed YouTube'i ja YouTube Musicu veebirakendused endasse ning li
 ## Põhipunktid
 
 - Reklaamivaba
-- Taustaesitus
+- [Taustaesitus](/et/noutube/playback/)
 - Video ja muusika tugi ühes rakenduses
 - Teegi ja ajaloo haldus ilma sisse logimata
 - Videote allalaadimine
 - RSS-voolugeja YouTube'i kanalitele
 - Otsevestluse tugi
-- Kohandatud CSS-i tugi
+- [Oma CSS ja JavaScript](/et/noutube/customization/)
 
 ## Platvormid
 

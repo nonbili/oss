@@ -1,43 +1,90 @@
 ---
 title: Máy tính
-description: Sử dụng Nora trên Linux, macOS và Windows.
+description: Dùng nhóm tab với chế độ xem nhiều cột, chia đôi và lưới trong Nora trên Linux, macOS và Windows.
 sidebar:
   order: 7
 ---
-Nora có sẵn dưới dạng ứng dụng máy tính cho Linux, macOS và Windows.
+Nora cho Linux, macOS và Windows có thể hiển thị nhiều trang web cạnh nhau. Hãy [cài đặt Nora](/vi/nora/install/) hoặc tải xuống từ [GitHub Releases](https://github.com/nonbili/Nora-Desktop/releases/latest), rồi sắp xếp các tab thành nhóm.
 
-## Những gì phiên bản máy tính bổ sung
+Các tab của bạn được liệt kê trong thanh bên. Mũi tên ở cuối thanh bên giúp thu hẹp thanh này, còn menu **⋮** bên cạnh mở các công cụ và thiết lập.
 
-Phiên bản máy tính bổ sung bố cục được thiết kế cho màn hình lớn hơn, bao gồm chế độ xem dạng bảng (deck view) giúp duyệt nhiều dòng thời gian thoải mái hơn.
+## Chọn chế độ xem
 
-Điều đó khiến phiên bản máy tính phù hợp hơn khi bạn:
-
-- Theo dõi nhiều bảng tin cùng lúc
-- Giữ các không gian làm việc riêng biệt mở cho các tài khoản hoặc dịch vụ khác nhau
-- Muốn Nora hoạt động như một trình duyệt hằng ngày cố định thay vì chỉ là công cụ di động nhanh
-
-## Những gì bạn có thể kỳ vọng
-
-Phiên bản máy tính giữ nguyên mô hình sản phẩm tổng thể như di động:
-
-- Mở các trang mạng xã hội được hỗ trợ trong một ứng dụng duy nhất
-- Sử dụng tính năng tách biệt tài khoản và công cụ duyệt web trên màn hình lớn hơn
-- Cài đặt các gói gốc cho Linux, macOS hoặc Windows
-
-## Ảnh chụp màn hình
+Mỗi nhóm tab dùng một trong ba chế độ xem:
 
 :::screenshots{.desktop}
-## Trang bắt đầu
+## Chế độ xem nhiều cột
 
-![Ảnh chụp màn hình trang bắt đầu Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Trang bắt đầu để chuyển đổi dịch vụ và mở các công cụ chính của ứng dụng.")
+![Chế độ xem nhiều cột của Nora với Bluesky, Mastodon và Threads trong các cột, cùng ba nhóm tab ở thanh bên](/screenshots/nora/desktop/deck.webp "Các cột có cùng chiều rộng. Cuộn ngang khi cửa sổ không đủ chỗ cho tất cả.")
 
-## Chế độ xem Deck
+## Chế độ xem chia đôi
 
-![Ảnh chụp màn hình chế độ xem Deck của Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Chế độ xem nhiều cột trên máy tính được thiết kế để theo dõi nhiều dòng thời gian thoải mái hơn.")
+![Chế độ xem chia đôi của Nora với NASA trên Tumblr bên cạnh cộng đồng về vũ trụ trên Reddit](/screenshots/nora/desktop/split.webp "Các tab chia nhau toàn bộ cửa sổ. Mỗi tab mới thêm một cột.")
 
-## Luồng tải xuống
+## Chế độ xem lưới
 
-![Ảnh chụp màn hình tải xuống Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Lưu phương tiện từ một dịch vụ được hỗ trợ trên máy tính.")
+![Chế độ xem lưới của Nora với Bluesky, Mastodon và Pinterest, cùng danh sách các tab có thể thêm ở ô thứ tư](/screenshots/nora/desktop/grid.webp "Tối đa bốn tab xếp thành hai hàng. Lấp ô trống bằng một tab đang mở hoặc tab mới.")
 :::
 
-Để tải trình cài đặt và xem ghi chú phát hành mới nhất, hãy truy cập [trang phát hành Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).
+## Tạo nhóm
+
+1. Nhấp chuột phải vào chỗ trống trên thanh bên.
+2. Chọn **Chế độ xem nhiều cột mới**, **Chế độ xem chia đôi mới** hoặc **Chế độ xem lưới mới**.
+3. Kéo các tab từ thanh bên vào nhóm.
+
+Để bắt đầu từ một tab có sẵn, hãy nhấp chuột phải vào tab đó và chọn **Nhóm mới từ tab**. Nhóm được tạo sẽ dùng chế độ xem nhiều cột.
+
+Nhấp vào tên nhóm để hiển thị tất cả các tab của nhóm. Nhấp vào một tab nằm ngoài các nhóm để chỉ hiển thị tab đó.
+
+## Sắp xếp nhóm
+
+Nhấp chuột phải vào tên nhóm để đổi chế độ xem, thêm tab hoặc chọn một trong các thao tác sau:
+
+- **Đổi tên nhóm:** Đặt cho nhóm một cái tên dễ nhận ra.
+- **Bỏ nhóm:** Bỏ nhóm và giữ lại các tab.
+- **Đóng nhóm và các tab:** Đóng mọi thứ trong nhóm.
+
+Bạn cũng có thể kéo:
+
+- Một tab trong thanh bên để chuyển sang nhóm khác hoặc đưa ra khỏi nhóm.
+- Thanh trên cùng của một trang để đổi thứ tự trong chế độ xem.
+- Một liên kết vào nhóm để mở liên kết ở đó.
+
+Nếu bạn chuyển một nhóm có hơn bốn tab sang **Chế độ xem lưới**, các tab dư sẽ ra khỏi nhóm nhưng vẫn mở.
+
+Để các cột rộng hơn hoặc hẹp hơn, hãy thay đổi **Chiều rộng tab ở chế độ nhiều cột** trong **Thiết lập → Hiển thị**. Giá trị mặc định là 400 pixel.
+
+![Menu thanh bên của Nora với “Chế độ xem nhiều cột mới”, “Chế độ xem chia đôi mới” và “Chế độ xem lưới mới”](/screenshots/nora/desktop/new-group.webp "Nhấp chuột phải vào chỗ trống bên dưới các tab để tạo nhóm.")
+![Menu của một nhóm tab trong Nora với ba chế độ xem, “Đổi tên nhóm”, “Bỏ nhóm” và “Đóng nhóm và các tab”](/screenshots/nora/desktop/group-menu.webp "Nhấp chuột phải vào tên nhóm để đổi chế độ xem.")
+
+## Dùng nhiều tài khoản
+
+Tab mới có thể dùng bất kỳ [hồ sơ](/vi/nora/profiles/) nào của bạn, nên bạn có thể đặt hai tài khoản trên cùng một trang web cạnh nhau. Màu ở mép trái của mỗi tab cho biết hồ sơ của tab đó.
+
+## Tạm dừng các tab bạn không dùng
+
+Nhấp chuột phải vào một tab và chọn **Tạm dừng tab** để gỡ trang khỏi bộ nhớ và giải phóng bộ nhớ. Tab vẫn nằm trong thanh bên. Chọn **Tiếp tục tab** để tải lại trang.
+
+## Phím tắt
+
+Dùng Cmd trên macOS và Ctrl trên Linux và Windows.
+
+| Phím tắt | Thao tác |
+| --- | --- |
+| Cmd hoặc Ctrl + T | Mở tab mới trong chế độ xem hiện tại |
+| Cmd hoặc Ctrl + Shift + T | Mở lại tab vừa đóng gần nhất |
+| Cmd hoặc Ctrl + W | Đóng tab |
+| Cmd hoặc Ctrl + F | Tìm văn bản trên trang |
+| Cmd hoặc Ctrl + R | Tải lại trang |
+| Cmd hoặc Ctrl + 1 đến 8 | Chuyển đến tab theo số thứ tự, tính từ đầu thanh bên |
+| Cmd hoặc Ctrl + 9 | Chuyển đến tab cuối cùng |
+
+## Nhận thông báo
+
+Nora hiển thị thông báo từ các trang web có hỗ trợ thông báo trên trình duyệt. Nhấp vào thông báo để chuyển đến tab tương ứng. [Bảng tin](/vi/nora/feed/) cũng có thể thông báo cho bạn về bài viết mới từ các tài khoản bạn theo dõi, miễn là Nora đang chạy.
+
+## Dùng các chế độ xem này trên máy tính bảng
+
+Ứng dụng Android và iOS cũng có các nhóm và chế độ xem này trên màn hình lớn, chẳng hạn như máy tính bảng. Tạo nhóm bằng **Nhóm mới** trong thanh bên, và nhấn giữ một tab để chuyển tab đó sang nhóm khác.
+
+Theo mặc định, Nora chuyển sang bố cục này khi có đủ chỗ. Để thay đổi, mở **Thiết lập → Hiển thị → Bố cục máy tính** và chọn **Luôn luôn** hoặc **Không bao giờ**.

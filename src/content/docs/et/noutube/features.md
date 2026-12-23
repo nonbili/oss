@@ -7,7 +7,7 @@ sidebar:
 ## Esitus
 
 - Reklaamivaba esitus
-- Taustaesitus
+- [Taustaesitus](/et/noutube/playback/)
 - Algse heli esituse tugi
 - Otsevestluse tugi
 
@@ -24,7 +24,7 @@ Kasutamise kohta loe lehelt [Teek ja vood](/et/noutube/library/).
 ## Avastamine ja vood
 
 - RSS-voolugeja YouTube'i kanalitele
-- Shortsi peitmine
+- [Shortsi peitmine](/et/noutube/playback/)
 
 ## Allalaadimised
 
@@ -32,6 +32,6 @@ Kasutamise kohta loe lehelt [Teek ja vood](/et/noutube/library/).
 
 ## Kohandamine
 
-- Kohandatud CSS-i tugi
+- [Oma CSS ja JavaScript](/et/noutube/customization/)
 
 Kui soovid häälestada manustatud saitide välimust ja käitumist, jätka lehega [Kohandamine](/et/noutube/customization/).

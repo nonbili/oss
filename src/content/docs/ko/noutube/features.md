@@ -7,7 +7,7 @@ sidebar:
 ## 재생
 
 - 광고 없는 재생
-- 백그라운드 재생
+- [백그라운드 재생](/ko/noutube/playback/)
 - 원본 오디오 재생 지원
 - 실시간 채팅 지원
 
@@ -24,7 +24,7 @@ NouTube에는 로그인에 의존하지 않는 로컬 관리 기능이 포함되
 ## 탐색 및 피드
 
 - YouTube 채널용 RSS 피드 리더
-- Shorts 숨기기
+- [Shorts 숨기기](/ko/noutube/playback/)
 
 ## 다운로드
 
@@ -32,6 +32,6 @@ NouTube에는 로그인에 의존하지 않는 로컬 관리 기능이 포함되
 
 ## 사용자 지정
 
-- 사용자 지정 CSS 지원
+- [사용자 지정 CSS 및 JavaScript](/ko/noutube/customization/)
 
 포함된 사이트의 모양과 동작을 조정하려면 [사용자 지정](/ko/noutube/customization/)으로 계속 이동하세요.

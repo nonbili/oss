@@ -19,7 +19,7 @@ Nora 是面向社交网络服务优化的 Android、iOS 和桌面浏览器。
 - 多账号与独立 Cookie 存储
 - [动态](/zh-hans/nora/feed/)：在一条时间线中关注多个网络的账号
 - 支持 EasyList 和 EasyPrivacy 拦截列表
-- 媒体下载
+- [媒体下载](/zh-hans/nora/downloads/)
 - 文本选择和缩放
 - 移除 URL 中的跟踪查询参数
 - [自定义 CSS 和 JavaScript](/zh-hans/nora/customization/)

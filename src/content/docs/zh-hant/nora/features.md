@@ -33,7 +33,7 @@ sidebar:
 
 ## 媒體與閱讀
 
-- 圖片下載
+- [圖片下載](/zh-hant/nora/downloads/)
 - 支援 Facebook、Instagram、TikTok 與 X 的影片下載
 - 文字選取
 - 縮放支援

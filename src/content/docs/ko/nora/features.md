@@ -33,7 +33,7 @@ sidebar:
 
 ## 미디어 및 읽기
 
-- 이미지 다운로드
+- [이미지 다운로드](/ko/nora/downloads/)
 - Facebook, Instagram, TikTok 및 X 동영상 다운로드 지원
 - 텍스트 선택
 - 확대/축소 지원

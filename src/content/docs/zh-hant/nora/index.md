@@ -19,7 +19,7 @@ Nora 是一款為社群網路服務優化的 Android、iOS 與桌面瀏覽器。
 - 多個帳號具備獨立的 Cookie 存儲
 - [Feed](/zh-hant/nora/feed/)：在一條時間軸中追蹤多個網路的帳號
 - 支援 EasyList 與 EasyPrivacy 阻擋清單
-- 媒體下載
+- [媒體下載](/zh-hant/nora/downloads/)
 - 文字選取與縮放
 - 移除 URL 中的追蹤查詢參數
 - [自訂 CSS 和 JavaScript](/zh-hant/nora/customization/)

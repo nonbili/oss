@@ -7,7 +7,7 @@ sidebar:
 ## Afspelen
 
 - Reclamevrij afspelen
-- Afspelen op de achtergrond
+- [Afspelen op de achtergrond](/nl/noutube/playback/)
 - Ondersteuning voor afspelen van originele audio
 - Ondersteuning voor livechat
 
@@ -24,7 +24,7 @@ Zie [Bibliotheek en feeds](/nl/noutube/library/) om te lezen hoe je ze gebruikt.
 ## Ontdekken en feeds
 
 - RSS-feedlezer voor YouTube-kanalen
-- Shorts verbergen
+- [Shorts verbergen](/nl/noutube/playback/)
 
 ## Downloads
 
@@ -32,6 +32,6 @@ Zie [Bibliotheek en feeds](/nl/noutube/library/) om te lezen hoe je ze gebruikt.
 
 ## Aanpassing
 
-- Ondersteuning voor aangepaste CSS
+- [Eigen CSS en JavaScript](/nl/noutube/customization/)
 
 Als je het uiterlijk en gedrag van de ingesloten sites wilt afstemmen, ga dan verder naar [Aanpassing](/nl/noutube/customization/).

@@ -16,13 +16,13 @@ NouTube là ứng dụng trên Android, iOS, máy tính và tiện ích mở r�
 ## Điểm nổi bật
 
 - Không quảng cáo
-- Phát nền
+- [Phát nền](/vi/noutube/playback/)
 - Hỗ trợ video và nhạc trong cùng một ứng dụng
 - Quản lý thư viện và lịch sử mà không cần đăng nhập
 - Tải xuống video
 - Trình đọc bảng tin RSS cho các kênh YouTube
 - Hỗ trợ trò chuyện trực tiếp
-- Hỗ trợ CSS tùy chỉnh
+- [CSS và JavaScript tùy chỉnh](/vi/noutube/customization/)
 
 ## Nền tảng
 

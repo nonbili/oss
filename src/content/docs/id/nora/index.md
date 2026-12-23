@@ -19,7 +19,7 @@ Aplikasi ini mempertahankan situs web layanan asli sambil menambahkan kenyamanan
 - Beberapa akun dengan penyimpanan cookie terpisah
 - [Linimasa](/id/nora/feed/): ikuti akun dari beberapa jejaring dalam satu linimasa
 - Dukungan blocklist EasyList dan EasyPrivacy
-- Unduhan media
+- [Unduhan media](/id/nora/downloads/)
 - Pilih teks dan zoom
 - Hapus parameter kueri pelacakan dari URL
 - [CSS dan JavaScript kustom](/id/nora/customization/)

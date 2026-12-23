@@ -33,7 +33,7 @@ Par iestatījumiem lasiet lapā [Privātums un bloķēšana](/lv/nora/privacy/).
 
 ## Multivide un lasīšana
 
-- Attēlu lejupielāde
+- [Attēlu lejupielāde](/lv/nora/downloads/)
 - Video lejupielādes atbalsts Facebook, Instagram, TikTok un X
 - Teksta atlase
 - Tālummaiņas atbalsts

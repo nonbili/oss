@@ -33,7 +33,7 @@ sidebar:
 
 ## メディアと閲覧
 
-- 画像のダウンロード
+- [画像のダウンロード](/ja/nora/downloads/)
 - Facebook、Instagram、TikTok、および X の動画ダウンロードのサポート
 - テキスト選択
 - ズームのサポート

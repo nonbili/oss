@@ -19,7 +19,7 @@ Tas saglabā sākotnējās pakalpojumu tīmekļa vietnes, vienlaikus pievienojot
 - Vairāki konti ar atsevišķu sīkfailu krātuvi
 - [Plūsma](/lv/nora/feed/): sekojiet kontiem no vairākiem tīkliem vienā hronikā
 - EasyList un EasyPrivacy bloķēšanas sarakstu atbalsts
-- Multivides lejupielādes
+- [Multivides lejupielādes](/lv/nora/downloads/)
 - Teksta atlase un tālummaiņa
 - Izsekošanas vaicājuma parametru noņemšana no URL
 - [Savs CSS un JavaScript](/lv/nora/customization/)

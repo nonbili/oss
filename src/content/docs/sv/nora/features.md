@@ -33,7 +33,7 @@ Se [Integritet och blockering](/sv/nora/privacy/) för inställningarna.
 
 ## Media Och Läsning
 
-- Nedladdning av bilder
+- [Nedladdning av bilder](/sv/nora/downloads/)
 - Stöd för videonedladdning för Facebook, Instagram, TikTok och X
 - Textmarkering
 - Zoom-stöd

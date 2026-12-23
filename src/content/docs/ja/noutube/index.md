@@ -16,13 +16,13 @@ NouTube は YouTube と YouTube Music 向けの Android / iOS / デスクトッ�
 ## 主な特徴
 
 - 広告なし
-- バックグラウンド再生
+- [バックグラウンド再生](/ja/noutube/playback/)
 - 1 つのアプリで動画と音楽に対応
 - ログインなしでライブラリや履歴を管理
 - 動画ダウンロード
 - YouTube チャンネルの RSS フィード
 - ライブチャット対応
-- カスタム CSS 対応
+- [カスタム CSS と JavaScript](/ja/noutube/customization/)
 
 ## プラットフォーム
 

@@ -19,7 +19,7 @@ Mantiene los sitios web originales y añade comodidades nativas como almacenamie
 - Múltiples cuentas con almacenamiento de cookies independiente
 - [Feed](/es/nora/feed/): sigue cuentas de varias redes en una sola cronología
 - Soporte para listas de bloqueo EasyList y EasyPrivacy
-- Descargas de medios
+- [Descargas de medios](/es/nora/downloads/)
 - Selección de texto y zoom
 - Eliminación de parámetros de seguimiento de las URL
 - [CSS y JavaScript personalizados](/es/nora/customization/)

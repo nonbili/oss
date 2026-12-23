@@ -1,35 +1,59 @@
 ---
-title: Aanpassing
-description: Aangepaste CSS- en gedragsopmerkingen voor NouTube.
+title: Eigen stijlen en scripts
+description: Voeg in NouTube je eigen CSS en JavaScript toe aan YouTube en YouTube Music.
 sidebar:
   order: 8
 ---
-NouTube ondersteunt aangepaste CSS voor de ingesloten pagina's van YouTube en YouTube Music.
+NouTube heeft schakelaars om Shorts, reacties en andere onderdelen van YouTube te verbergen. Zie daarvoor [Afspelen en afleidingsvrij kijken](/nl/noutube/playback/). Voor al het andere kun je je eigen CSS en JavaScript toevoegen in **Instellingen → Gebruikersstijlen & scripts**.
 
-## Waar aangepaste CSS goed voor is
+## Een stijl toevoegen
 
-- Elementen verbergen die je niet interesseren
-- Paginadichtheid compacter maken
-- Tussenruimte of typografie aanpassen
-- Omgaan met UI-keuzes van de site die je in de weg zitten
+1. Tik op **Stijl toevoegen** en vul een naam in.
+2. Schrijf je CSS, of tik op de mapknop om een bestand te laden.
+3. Tik op **Opslaan**.
 
-## Aanbevolen aanpak
+Dit voorbeeld maakt de thumbnails van video's grijs:
 
-Houd wijzigingen klein en makkelijk te verwijderen.
+```css
+img[src*="ytimg.com/vi"] {
+  filter: grayscale(1);
+}
+```
 
-- Begin met een of twee gerichte regels
-- Gebruik waar mogelijk stabiele selectors
-- Test opnieuw na wijzigingen in de site-indeling
+Stijlen gelten voor zowel YouTube als YouTube Music. YouTube gebruikt andere pagina's op telefoons dan op computers, dus een stijl die voor de ene is geschreven, werkt mogelijk niet op de andere.
 
-Omdat NouTube live webpagina's verpakt, kan aangepaste CSS breken wanneer YouTube zijn HTML-structuur wijzigt.
+## Een script toevoegen
 
-## Voordat je aanpast
+1. Tik op **Script toevoegen** en vul een naam in.
+2. Schrijf je JavaScript, of tik op de mapknop om een bestand te laden.
+3. Tik op **Uitvoeren** om het op de huidige pagina te proberen en tik daarna op **Opslaan**.
 
-Zorg ervoor dat het standaardgedrag van de app al goed werkt voor:
+Dit voorbeeld scrolt terug naar de bovenkant van de pagina:
 
-- Afspelen
-- Navigatie
-- Feeds
-- Downloads
+```js
+window.scrollTo({ top: 0, behavior: 'smooth' })
+```
 
-Zodra de basis stabiel is, voeg je geleidelijk CSS-wijzigingen toe.
+Voor elk script zijn er twee opties:
+
+- **Vastmaken aan werkbalk:** Zet een knop in de werkbalk, zodat je het script kunt uitvoeren wanneer je het nodig hebt. Als je meerdere scripts vastmaakt, opent de knop een lijst.
+- **Uitvoeren bij documentstart:** Voer het script uit voordat de pagina wordt opgebouwd. Gebruik dit voor scripts die iets moeten wijzigen voordat YouTube laadt. Op desktop is dit nog niet beschikbaar.
+
+Scripts die aanstaan, worden ook uitgevoerd telkens wanneer een pagina wordt geladen, ook als ze zijn vastgemaakt. Als je van de ene video naar de andere gaat, wordt er meestal geen nieuwe pagina geladen, dus dan wordt het script niet opnieuw uitgevoerd.
+
+![Editor voor aangepaste stijlen in NouTube met een stijl met de naam ‘Gray thumbnails’](/screenshots/noutube/customization/style-editor.webp "Een stijl heeft alleen een naam en wat CSS nodig.")
+![Editor voor aangepaste scripts in NouTube met een script met de naam ‘Back to top’ dat aan de werkbalk is vastgemaakt](/screenshots/noutube/customization/script-editor.webp "Probeer een script met ‘Uitvoeren’ voordat je het opslaat.")
+
+## Een userscript importeren
+
+Als je een userscriptbestand laadt, leest NouTube de naam en wanneer het moet worden uitgevoerd. De `@match`-regels worden genegeerd, dus het script wordt op zowel YouTube als YouTube Music uitgevoerd. NouTube biedt niet de `GM_`-functies die sommige userscripts nodig hebben, dus die scripts werken mogelijk niet.
+
+Een script kan alles op YouTube lezen en wijzigen, ook je account als je bent ingelogd. Voeg alleen scripts toe die je vertrouwt.
+
+## Een back-up van je stijlen en scripts maken
+
+**Instellingen exporteren** in **Instellingen → Import en export** slaat je stijlen en scripts samen met je instellingen op. Zie [Bibliotheek en feeds](/nl/noutube/library/).
+
+## Als iets niet meer werkt
+
+YouTube verandert vaak, en daardoor kan een stijl of script kapotgaan. Zet ze met de schakelaars in **Gebruikersstijlen & scripts** één voor één uit om de oorzaak te vinden. Korte regels zijn het makkelijkst te herstellen.

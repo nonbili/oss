@@ -33,7 +33,7 @@ Seadistuste kohta loe lehelt [Privaatsus ja blokeerimine](/et/nora/privacy/).
 
 ## Meedia ja lugemine
 
-- Piltide allalaadimine
+- [Piltide allalaadimine](/et/nora/downloads/)
 - Video allalaadimise tugi Facebookile, Instagramile, TikTokile ja X-ile
 - Teksti valimine
 - Suumi tugi

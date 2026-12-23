@@ -19,7 +19,7 @@ Orijinal hizmet web sitelerini korurken ayrı hesap depolama, engelleme listeler
 - Ayrı çerez depolama alanına sahip birden fazla hesap
 - [Akış](/tr/nora/feed/): birden fazla ağdaki hesapları tek bir zaman çizelgesinde takip etme
 - EasyList ve EasyPrivacy engelleme listesi desteği
-- Medya indirmeleri
+- [Medya indirmeleri](/tr/nora/downloads/)
 - Metin seçme ve yakınlaştırma
 - İzleme sorgu parametrelerini URL'lerden kaldırma
 - [Özel CSS ve JavaScript](/tr/nora/customization/)

@@ -16,13 +16,13 @@ Den wrappar YouTubes och YouTube Musics mobilwebbappar och lägger till native b
 ## Höjdpunkter
 
 - Inga annonser
-- Bakgrundsuppspelning
+- [Bakgrundsuppspelning](/sv/noutube/playback/)
 - Stöd för video och musik i en app
 - Biblioteks- och historikhantering utan att logga in
 - Videonedladdningar
 - RSS-flödesläsare för YouTube-kanaler
 - Stöd för livechatt
-- Stöd för anpassad CSS
+- [Egen CSS och JavaScript](/sv/noutube/customization/)
 
 ## Plattformar
 

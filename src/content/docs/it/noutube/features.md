@@ -7,7 +7,7 @@ sidebar:
 ## Riproduzione
 
 - Riproduzione senza pubblicità
-- Riproduzione in background
+- [Riproduzione in background](/it/noutube/playback/)
 - Supporto per la riproduzione audio originale
 - Supporto per la live chat
 
@@ -24,7 +24,7 @@ Vedi [Libreria e feed](/it/noutube/library/) per sapere come usarle.
 ## Scoperta e Feed
 
 - Lettore di feed RSS per i canali YouTube
-- Possibilità di nascondere gli Shorts
+- [Possibilità di nascondere gli Shorts](/it/noutube/playback/)
 
 ## Download
 
@@ -32,6 +32,6 @@ Vedi [Libreria e feed](/it/noutube/library/) per sapere come usarle.
 
 ## Personalizzazione
 
-- Supporto CSS personalizzato
+- [CSS e JavaScript personalizzati](/it/noutube/customization/)
 
 Se desideri sintonizzare l'aspetto e il comportamento dei siti incorporati, continua con la [Personalizzazione](/it/noutube/customization/).

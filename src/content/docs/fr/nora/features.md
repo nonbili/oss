@@ -33,7 +33,7 @@ Consultez [Confidentialité et blocage](/fr/nora/privacy/) pour voir les paramè
 
 ## Médias et Lecture
 
-- Téléchargement d'images
+- [Téléchargement d'images](/fr/nora/downloads/)
 - Prise en charge du téléchargement vidéo pour Facebook, Instagram, TikTok et X
 - Sélection de texte
 - Prise en charge du zoom

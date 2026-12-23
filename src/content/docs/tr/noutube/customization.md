@@ -1,35 +1,59 @@
 ---
-title: Özelleştirme
-description: NouTube için özel CSS ve davranış notları.
+title: Özel Stiller ve Betikler
+description: NouTube'da YouTube ve YouTube Music'e kendi CSS ve JavaScript kodunuzu ekleyin.
 sidebar:
   order: 8
 ---
-NouTube, gömülü YouTube ve YouTube Music sayfaları için özel CSS'yi destekler.
+NouTube'da Shorts'u, yorumları ve YouTube'un diğer bölümlerini gizleyen anahtarlar vardır. Bunlar için [Oynatma ve Dikkat Dağıtmayan İzleme](/tr/noutube/playback/) sayfasına bakın. Bunların dışındaki her şey için **Ayarlar → Kullanıcı Stilleri ve Betikleri** bölümünde kendi CSS ve JavaScript kodunuzu ekleyebilirsiniz.
 
-## Özel CSS Ne İçin İyidir?
+## Stil Ekleme
 
-- Önemsemediğiniz öğeleri gizleme
-- Sayfa yoğunluğunu artırma
-- Boşlukları veya tipografiyi ayarlama
-- Yolunuza çıkan site kullanıcı arayüzü seçimlerini aşma
+1. **Stil ekle** seçeneğine dokunun ve bir ad girin.
+2. CSS kodunuzu yazın veya bir dosya yüklemek için klasör düğmesine dokunun.
+3. **Kaydet** düğmesine dokunun.
 
-## Önerilen Yaklaşım
+Örneğin bu stil, video küçük resimlerini gri tonlamalı yapar:
 
-Değişiklikleri dar kapsamlı ve kaldırılması kolay tutun.
+```css
+img[src*="ytimg.com/vi"] {
+  filter: grayscale(1);
+}
+```
 
-- Bir veya iki hedeflenmiş kural ile başlayın
-- Mümkün olduğunda kararlı seçicileri (selectors) tercih edin
-- Kaynak site düzeni değiştikden sonra tekrar test edin
+Stiller hem YouTube'da hem de YouTube Music'te geçerlidir. YouTube telefonlarda ve bilgisayarlarda farklı sayfalar kullanır, bu yüzden biri için yazılan stil diğerinde çalışmayabilir.
 
-NouTube canlı web özelliklerini kabuk içine aldığından, YouTube kaynak kodlarını değiştirdiğinde özel CSS bozulabilir.
+## Betik Ekleme
 
-## Özelleştirmeden Önce
+1. **Betik ekle** seçeneğine dokunun ve bir ad girin.
+2. JavaScript kodunuzu yazın veya bir dosya yüklemek için klasör düğmesine dokunun.
+3. Geçerli sayfada denemek için **Çalıştır** düğmesine, ardından **Kaydet** düğmesine dokunun.
 
-Varsayılan uygulama davranışının aşağıdakiler için zaten çalıştığından emin olun:
+Örneğin bu betik sayfanın başına geri kaydırır:
 
-- Oynatma
-- Gezinme
-- Feed'ler
-- İndirmeler
+```js
+window.scrollTo({ top: 0, behavior: 'smooth' })
+```
 
-Temel seviye kararlı olduğunda, CSS değişikliklerini kademeli olarak ekleyin.
+Her betik için iki seçenek vardır:
+
+- **Araç çubuğuna sabitle:** Betiği gerektiğinde çalıştırabilmeniz için araç çubuğuna bir düğme ekler. Birden fazla betik sabitlerseniz düğme bir liste açar.
+- **Belge başlangıcında çalıştır:** Betiği sayfa oluşturulmadan önce çalıştırır. YouTube yüklenmeden önce bir şeyi değiştirmesi gereken betikler için bunu kullanın. Masaüstünde henüz kullanılamaz.
+
+Sabitlenenler dahil, açık olan betikler her sayfa yüklendiğinde de çalışır. Bir videodan diğerine geçmek genellikle yeni bir sayfa yüklemez, bu yüzden betik yeniden çalışmaz.
+
+![NouTube'un özel stil düzenleyicisinde Gray thumbnails adlı bir stil](/screenshots/noutube/customization/style-editor.webp "Bir stil için yalnızca bir ad ve biraz CSS yeterlidir.")
+![NouTube'un özel betik düzenleyicisinde, araç çubuğuna sabitlenmiş Back to top adlı bir betik](/screenshots/noutube/customization/script-editor.webp "Kaydetmeden önce betiği “Çalıştır” ile deneyin.")
+
+## Userscript İçe Aktarma
+
+Bir userscript dosyası yüklediğinizde NouTube dosyadaki adı ve betiğin ne zaman çalışması gerektiğini okur. `@match` kurallarını dikkate almaz, bu yüzden betik hem YouTube'da hem de YouTube Music'te çalışır. Bazı userscript'lerin ihtiyaç duyduğu `GM_` işlevlerini sunmadığından bu betikler çalışmayabilir.
+
+Betikler, oturum açtıysanız hesabınız dahil, YouTube'daki her şeyi okuyabilir ve değiştirebilir. Yalnızca güvendiğiniz betikleri ekleyin.
+
+## Stillerinizi ve Betiklerinizi Yedekleme
+
+**Ayarlar → İçe ve dışa aktar** bölümündeki **Ayarları dışa aktar** seçeneği, stillerinizi ve betiklerinizi ayarlarınızla birlikte kaydeder. [Kitaplık ve Akışlar](/tr/noutube/library/) sayfasına bakın.
+
+## Bir Şey Çalışmayı Bırakırsa
+
+YouTube sık sık değişir ve bu yüzden bir stil veya betik bozulabilir. Nedenini bulmak için **Kullanıcı Stilleri ve Betikleri** bölümündeki anahtarlarla bunları tek tek kapatın. Düzeltmesi en kolay olanlar kısa kurallardır.

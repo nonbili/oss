@@ -16,13 +16,13 @@ NouTube는 YouTube 및 YouTube Music을 위한 Android, iOS, 데스크톱 및 �
 ## 주요 특징
 
 - 광고 없음
-- 백그라운드 재생
+- [백그라운드 재생](/ko/noutube/playback/)
 - 하나의 앱에서 동영상과 음악 모두 지원
 - 로그인 없이 라이브러리 및 기록 관리
 - 동영상 다운로드
 - YouTube 채널용 RSS 피드 리더
 - 실시간 채팅 지원
-- 사용자 지정 CSS 지원
+- [사용자 지정 CSS 및 JavaScript](/ko/noutube/customization/)
 
 ## 플랫폼
 

@@ -7,7 +7,7 @@ sidebar:
 ## Pemutaran
 
 - Pemutaran bebas iklan
-- Pemutaran latar belakang
+- [Pemutaran latar belakang](/id/noutube/playback/)
 - Dukungan pemutaran audio asli
 - Dukungan live chat
 
@@ -24,7 +24,7 @@ Lihat [Pustaka dan Feed](/id/noutube/library/) untuk cara menggunakannya.
 ## Penemuan dan Feed
 
 - Pembaca RSS feed untuk saluran YouTube
-- Menyembunyikan Shorts
+- [Menyembunyikan Shorts](/id/noutube/playback/)
 
 ## Unduhan
 
@@ -32,6 +32,6 @@ Lihat [Pustaka dan Feed](/id/noutube/library/) untuk cara menggunakannya.
 
 ## Kustomisasi
 
-- Dukungan CSS kustom
+- [CSS dan JavaScript kustom](/id/noutube/customization/)
 
 Jika Anda ingin menyesuaikan tampilan dan perilaku situs yang disematkan, lanjutkan ke [Kustomisasi](/id/noutube/customization/).

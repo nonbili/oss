@@ -33,7 +33,7 @@ Die Einstellungen dazu finden Sie unter [Datenschutz und Blockieren](/de/nora/pr
 
 ## Medien und Lesen
 
-- Bild-Download
+- [Bild-Download](/de/nora/downloads/)
 - Video-Download-Unterstützung für Facebook, Instagram, TikTok und X
 - Textauswahl
 - Zoom-Unterstützung

@@ -33,7 +33,7 @@ Xem [Quyền riêng tư và chặn](/vi/nora/privacy/) để biết các thiết
 
 ## Phương tiện và đọc nội dung
 
-- Tải xuống hình ảnh
+- [Tải xuống hình ảnh](/vi/nora/downloads/)
 - Hỗ trợ tải xuống video cho Facebook, Instagram, TikTok và X
 - Chọn văn bản
 - Hỗ trợ thu phóng

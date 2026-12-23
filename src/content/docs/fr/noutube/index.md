@@ -16,7 +16,7 @@ Elle conserve les interfaces web habituelles tout en ajoutant le blocage des pub
 ## Points cles
 
 - Sans publicite
-- Lecture en arriere-plan
+- [Lecture en arriere-plan](/fr/noutube/playback/)
 - Video et musique dans une seule application
 - Telechargements et gestion des flux
 

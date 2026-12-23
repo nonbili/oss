@@ -7,7 +7,7 @@ sidebar:
 ## Lecture
 
 - Lecture sans publicité
-- Lecture en arrière-plan
+- [Lecture en arrière-plan](/fr/noutube/playback/)
 - Prise en charge de la lecture audio originale
 - Prise en charge du chat en direct
 
@@ -24,7 +24,7 @@ Consultez [Bibliothèque et flux](/fr/noutube/library/) pour savoir comment les 
 ## Découverte et Flux
 
 - Lecteur de flux RSS pour les chaînes YouTube
-- Masquage des Shorts
+- [Masquage des Shorts](/fr/noutube/playback/)
 
 ## Téléchargements
 
@@ -32,6 +32,6 @@ Consultez [Bibliothèque et flux](/fr/noutube/library/) pour savoir comment les 
 
 ## Personnalisation
 
-- Prise en charge du CSS personnalisé
+- [CSS et JavaScript personnalisés](/fr/noutube/customization/)
 
 Si vous souhaitez affiner l'apparence et le comportement des sites intégrés, passez à la [Personnalisation](/fr/noutube/customization/).

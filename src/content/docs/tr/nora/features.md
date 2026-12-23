@@ -33,7 +33,7 @@ Ayarlar için [Gizlilik ve Engelleme](/tr/nora/privacy/) sayfasına bakın.
 
 ## Medya ve Okuma
 
-- Görsel indirme
+- [Görsel indirme](/tr/nora/downloads/)
 - Facebook, Instagram, TikTok ve X için video indirme desteği
 - Metin seçimi
 - Yakınlaştırma desteği

@@ -16,13 +16,13 @@ Avvolge le web app mobili di YouTube e YouTube Music e aggiunge comportamenti na
 ## Punti salienti
 
 - Nessuna pubblicità
-- Riproduzione in background
+- [Riproduzione in background](/it/noutube/playback/)
 - Supporto video e musica in un'unica app
 - Gestione della libreria e della cronologia senza effettuare l'accesso
 - Download dei video
 - Lettore di feed RSS per i canali YouTube
 - Supporto per la live chat
-- Supporto CSS personalizzato
+- [CSS e JavaScript personalizzati](/it/noutube/customization/)
 
 ## Piattaforme
 

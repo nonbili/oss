@@ -16,13 +16,13 @@ De app verpakt de mobiele web-apps van YouTube en YouTube Music en voegt daar na
 ## Hoogtepunten
 
 - Geen advertenties
-- Afspelen op de achtergrond
+- [Afspelen op de achtergrond](/nl/noutube/playback/)
 - Ondersteuning voor video en muziek in één app
 - Beheer van bibliotheek en geschiedenis zonder in te loggen
 - Videodownloads
 - RSS-feedlezer voor YouTube-kanalen
 - Ondersteuning voor livechat
-- Ondersteuning voor aangepaste CSS
+- [Eigen CSS en JavaScript](/nl/noutube/customization/)
 
 ## Platformen
 

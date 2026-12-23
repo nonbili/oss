@@ -19,7 +19,7 @@ Mantém os sites originais dos serviços enquanto adiciona conveniências nativa
 - Múltiplas contas com armazenamento de cookies separado
 - [Feed](/pt/nora/feed/): siga contas de várias redes numa única linha do tempo
 - Suporte às listas de bloqueio EasyList e EasyPrivacy
-- Transferências de multimédia
+- [Transferências de multimédia](/pt/nora/downloads/)
 - Selecionar texto e ampliar
 - Remover parâmetros de rastreamento dos URLs
 - [CSS e JavaScript personalizados](/pt/nora/customization/)

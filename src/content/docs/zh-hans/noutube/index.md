@@ -16,7 +16,7 @@ NouTube 是面向 YouTube 和 YouTube Music 的 Android、iOS、桌面端及浏�
 ## 主要特性
 
 - 无广告
-- 后台播放
+- [后台播放](/zh-hans/noutube/playback/)
 - 一个应用同时处理视频和音乐
 - 下载与订阅管理
 

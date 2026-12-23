@@ -7,7 +7,7 @@ sidebar:
 ## Atskaņošana
 
 - Atskaņošana bez reklāmām
-- Atskaņošana fonā
+- [Atskaņošana fonā](/lv/noutube/playback/)
 - Sākotnējā audio atskaņošanas atbalsts
 - Tiešraides tērzēšanas atbalsts
 
@@ -24,7 +24,7 @@ Par to izmantošanu lasiet lapā [Bibliotēka un plūsmas](/lv/noutube/library/)
 ## Atklāšana un plūsmas
 
 - RSS plūsmu lasītājs YouTube kanāliem
-- Shorts paslēpšana
+- [Shorts paslēpšana](/lv/noutube/playback/)
 
 ## Lejupielādes
 
@@ -32,6 +32,6 @@ Par to izmantošanu lasiet lapā [Bibliotēka un plūsmas](/lv/noutube/library/)
 
 ## Pielāgošana
 
-- Pielāgota CSS atbalsts
+- [Savs CSS un JavaScript](/lv/noutube/customization/)
 
 Ja vēlaties pielāgot iegulto vietņu izskatu un darbību, turpiniet ar [Pielāgošanu](/lv/noutube/customization/).

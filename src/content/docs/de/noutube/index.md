@@ -16,7 +16,7 @@ Sie behält die bekannten Web-Oberflächen bei und fügt Werbeblockierung, Wiede
 ## Wichtige Funktionen
 
 - Keine Werbung
-- Hintergrundwiedergabe
+- [Hintergrundwiedergabe](/de/noutube/playback/)
 - Video und Musik in einer App
 - Downloads und Feed-Verwaltung
 

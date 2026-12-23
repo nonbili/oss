@@ -33,7 +33,7 @@ Ustawienia opisuje strona [Prywatność i blokowanie](/pl/nora/privacy/).
 
 ## Media i Czytanie
 
-- Pobieranie obrazów
+- [Pobieranie obrazów](/pl/nora/downloads/)
 - Obsługa pobierania wideo dla Facebooka, Instagrama, TikToka i X
 - Zaznaczanie tekstu
 - Obsługa powiększania (zoom)

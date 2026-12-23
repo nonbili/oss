@@ -19,7 +19,7 @@ Il conserve les sites web d'origine tout en ajoutant des fonctions natives prati
 - Plusieurs comptes avec stockage de cookies séparé
 - [Flux](/fr/nora/feed/) : suivez des comptes de plusieurs réseaux dans un seul fil
 - Prise en charge des listes de blocage EasyList et EasyPrivacy
-- Téléchargement de médias
+- [Téléchargement de médias](/fr/nora/downloads/)
 - Sélection de texte et zoom
 - Suppression des paramètres de suivi des URL
 - [CSS et JavaScript personnalisés](/fr/nora/customization/)

@@ -7,7 +7,7 @@ sidebar:
 ## 再生
 
 - 広告なしの再生
-- バックグラウンド再生
+- [バックグラウンド再生](/ja/noutube/playback/)
 - オリジナル音声再生のサポート
 - ライブチャットのサポート
 
@@ -24,7 +24,7 @@ NouTube には、ログインに依存しないローカル管理機能が含ま
 ## 発見とフィード
 
 - YouTube チャンネル用の RSS フィードリーダー
-- Shorts の非表示
+- [Shorts の非表示](/ja/noutube/playback/)
 
 ## ダウンロード
 
@@ -32,6 +32,6 @@ NouTube には、ログインに依存しないローカル管理機能が含ま
 
 ## カスタマイズ
 
-- カスタム CSS のサポート
+- [カスタム CSS と JavaScript](/ja/noutube/customization/)
 
 埋め込みサイトの見た目や動作を調整したい場合は、[カスタマイズ](/ja/noutube/customization/) に進んでください。

@@ -19,7 +19,7 @@ Den behåller de ursprungliga webbplatserna för tjänsterna samtidigt som den l
 - Flera konton med separat cookie-lagring
 - [Flöde](/sv/nora/feed/): följ konton från flera nätverk i en tidslinje
 - Stöd för blockeringslistorna EasyList och EasyPrivacy
-- Nedladdning av media
+- [Nedladdning av media](/sv/nora/downloads/)
 - Markera text och zooma
 - Ta bort spårningsparametrar från URL:er
 - [Egen CSS och JavaScript](/sv/nora/customization/)

@@ -19,7 +19,7 @@ See säilitab algsed teenuste veebisaidid, lisades samal ajal sisseehitatud muga
 - Mitu kontot eraldi küpsiste salvestusruumiga
 - [Voog](/et/nora/feed/): jälgi mitme võrgustiku kontosid ühel ajajoonel
 - EasyListi ja EasyPrivacy blokeerimisloendite tugi
-- Meedia allalaadimised
+- [Meedia allalaadimised](/et/nora/downloads/)
 - Teksti valimine ja suumimine
 - Jälgivate päringuparameetrite eemaldamine URL-idest
 - [Oma CSS ja JavaScript](/et/nora/customization/)

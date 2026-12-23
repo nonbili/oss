@@ -33,7 +33,7 @@ Vedi [Privacy e blocco](/it/nora/privacy/) per le impostazioni.
 
 ## Media e Lettura
 
-- Download di immagini
+- [Download di immagini](/it/nora/downloads/)
 - Supporto per il download di video per Facebook, Instagram, TikTok e X
 - Selezione del testo
 - Supporto per lo zoom

@@ -19,7 +19,7 @@ Mantiene i siti web originali del servizio aggiungendo comodità native come l'a
 - Account multipli con archiviazione separata dei cookie
 - [Feed](/it/nora/feed/): segui account di diversi social network in un'unica timeline
 - Supporto per le liste di blocco EasyList e EasyPrivacy
-- Download multimediali
+- [Download multimediali](/it/nora/downloads/)
 - Selezione del testo e zoom
 - Rimozione dei parametri di tracciamento dagli URL
 - [CSS e JavaScript personalizzati](/it/nora/customization/)

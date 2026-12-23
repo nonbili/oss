@@ -33,7 +33,7 @@ sidebar:
 
 ## الوسائط والقراءة
 
-- تنزيل الصور
+- [تنزيل الصور](/ar/nora/downloads/)
 - دعم تنزيل الفيديو لـ Facebook و Instagram و TikTok و X
 - تحديد النص
 - دعم التكبير

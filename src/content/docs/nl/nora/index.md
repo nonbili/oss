@@ -19,7 +19,7 @@ De app behoudt de oorspronkelijke websites van de diensten en voegt daar native 
 - Meerdere accounts met gescheiden cookie-opslag
 - [Feed](/nl/nora/feed/): volg accounts van verschillende netwerken in één tijdlijn
 - Ondersteuning voor EasyList- en EasyPrivacy-blokkeerlijsten
-- Mediadownloads
+- [Mediadownloads](/nl/nora/downloads/)
 - Tekst selecteren en zoomen
 - Tracking-queryparameters uit URL's verwijderen
 - [Eigen CSS en JavaScript](/nl/nora/customization/)

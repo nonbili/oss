@@ -7,7 +7,7 @@ sidebar:
 ## Uppspelning
 
 - Annonsfri uppspelning
-- Bakgrundsuppspelning
+- [Bakgrundsuppspelning](/sv/noutube/playback/)
 - Stöd för uppspelning av original-ljud
 - Stöd för livechatt
 
@@ -24,7 +24,7 @@ Se [Bibliotek och flöden](/sv/noutube/library/) för hur du använder dem.
 ## Upptäckt Och Flöden
 
 - RSS-flödesläsare för YouTube-kanaler
-- Dölj Shorts
+- [Dölj Shorts](/sv/noutube/playback/)
 
 ## Nedladdningar
 
@@ -32,6 +32,6 @@ Se [Bibliotek och flöden](/sv/noutube/library/) för hur du använder dem.
 
 ## Anpassning
 
-- Stöd för anpassad CSS
+- [Egen CSS och JavaScript](/sv/noutube/customization/)
 
 Om du vill justera utseendet och beteendet på de inbäddade webbplatserna, fortsätt till [Anpassning](/sv/noutube/customization/).

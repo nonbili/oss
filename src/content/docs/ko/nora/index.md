@@ -19,7 +19,7 @@ Nora는 소셜 네트워크 서비스에 최적화된 Android, iOS 및 데스크
 - 별도의 쿠키 저장소를 사용하는 다중 계정
 - [피드](/ko/nora/feed/): 여러 네트워크의 계정을 하나의 타임라인에서 팔로우
 - EasyList 및 EasyPrivacy 차단 목록 지원
-- 미디어 다운로드
+- [미디어 다운로드](/ko/nora/downloads/)
 - 텍스트 선택 및 확대/축소
 - URL에서 추적 쿼리 매개변수 제거
 - [사용자 지정 CSS 및 JavaScript](/ko/nora/customization/)

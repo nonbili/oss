@@ -1,35 +1,59 @@
 ---
-title: Personalizzazione
-description: CSS personalizzato e note sul comportamento per NouTube.
+title: Stili e script personalizzati
+description: Aggiungi CSS e JavaScript personalizzati a YouTube e YouTube Music in NouTube.
 sidebar:
   order: 8
 ---
-NouTube supporta CSS personalizzato per le pagine incorporate di YouTube e YouTube Music.
+NouTube ha interruttori per nascondere gli Shorts, i commenti e altre parti di YouTube. Li trovi in [Riproduzione e visione senza distrazioni](/it/noutube/playback/). Per tutto il resto, puoi aggiungere CSS e JavaScript personalizzati in **Impostazioni → Stili e script utente**.
 
-## A Cosa Serve il CSS Personalizzato
+## Aggiungi uno stile
 
-- Nascondere elementi che non ti interessano
-- Aumentare la densità della pagina
-- Regolare la spaziatura o la tipografia
-- Aggirare le scelte dell'interfaccia utente del sito che ti ostacolano
+1. Tocca **Aggiungi stile** e inserisci un nome.
+2. Scrivi il tuo CSS oppure tocca il pulsante della cartella per caricare un file.
+3. Tocca **Salva**.
 
-## Approccio Consigliato
+Per esempio, questo codice rende grigie le miniature dei video:
 
-Mantieni le modifiche limitate e facili da rimuovere.
+```css
+img[src*="ytimg.com/vi"] {
+  filter: grayscale(1);
+}
+```
 
-- Inizia con una o due regole mirate
-- Preferisci selettori stabili ove possibile
-- Riesegui i test dopo le modifiche al layout del sito a monte
+Gli stili si applicano sia a YouTube sia a YouTube Music. YouTube usa pagine diverse su telefoni e computer, quindi uno stile scritto per gli uni potrebbe non funzionare sugli altri.
 
-Poiché NouTube avvolge proprietà web live, il CSS personalizzato può rompersi quando YouTube cambia il suo markup.
+## Aggiungi uno script
 
-## Prima di Personalizzare
+1. Tocca **Aggiungi script** e inserisci un nome.
+2. Scrivi il tuo JavaScript oppure tocca il pulsante della cartella per caricare un file.
+3. Tocca **Esegui** per provarlo nella pagina corrente, poi tocca **Salva**.
 
-Assicurati che il comportamento predefinito dell'app funzioni già per:
+Per esempio, questo codice torna all'inizio della pagina:
 
-- Riproduzione
-- Navigazione
-- Feed
-- Download
+```js
+window.scrollTo({ top: 0, behavior: 'smooth' })
+```
 
-Una volta che la base è stabile, stratifica gradualmente le modifiche CSS.
+Ogni script ha due opzioni:
+
+- **Fissa alla barra degli strumenti:** Aggiunge un pulsante alla barra degli strumenti, così puoi eseguire lo script quando ti serve. Se fissi più script, il pulsante apre un elenco.
+- **Esegui all’avvio del documento:** Esegue lo script prima che la pagina venga costruita. Usala per gli script che devono modificare qualcosa prima del caricamento di YouTube. Non è ancora disponibile su desktop.
+
+Gli script attivi vengono eseguiti anche a ogni caricamento di una pagina, compresi quelli fissati. Quando passi da un video all'altro di solito non viene caricata una nuova pagina, quindi lo script non viene eseguito di nuovo.
+
+![Editor degli stili personalizzati di NouTube con uno stile chiamato Gray thumbnails](/screenshots/noutube/customization/style-editor.webp "A uno stile bastano un nome e un po' di CSS.")
+![Editor degli script personalizzati di NouTube con uno script chiamato Back to top fissato alla barra degli strumenti](/screenshots/noutube/customization/script-editor.webp "Prova uno script con Esegui prima di salvarlo.")
+
+## Importa uno userscript
+
+Quando carichi un file userscript, NouTube ne legge il nome e il momento in cui deve essere eseguito. Ignora le regole `@match`, quindi lo script viene eseguito sia su YouTube sia su YouTube Music. Non fornisce le funzioni `GM_` richieste da alcuni userscript, che quindi potrebbero non funzionare.
+
+Uno script può leggere e modificare tutto su YouTube, compreso il tuo account se hai effettuato l'accesso. Aggiungi solo script di cui ti fidi.
+
+## Esegui il backup di stili e script
+
+**Esporta impostazioni** in **Impostazioni → Importa ed esporta** salva stili e script insieme alle impostazioni. Vedi [Libreria e feed](/it/noutube/library/).
+
+## Se qualcosa smette di funzionare
+
+YouTube cambia spesso, e quando succede uno stile o uno script può smettere di funzionare. Usa gli interruttori in **Stili e script utente** per disattivarli uno alla volta e trovare la causa. Le regole brevi sono le più facili da correggere.

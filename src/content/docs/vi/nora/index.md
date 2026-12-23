@@ -19,7 +19,7 @@ Nora là trình duyệt trên Android, iOS và máy tính được tối ưu cho
 - Nhiều tài khoản với bộ nhớ cookie tách biệt
 - [Bảng tin](/vi/nora/feed/): theo dõi tài khoản từ nhiều mạng trong một dòng thời gian
 - Hỗ trợ danh sách chặn EasyList và EasyPrivacy
-- Tải xuống phương tiện
+- [Tải xuống phương tiện](/vi/nora/downloads/)
 - Chọn văn bản và thu phóng
 - Xóa tham số truy vấn theo dõi khỏi URL
 - [CSS và JavaScript tùy chỉnh](/vi/nora/customization/)

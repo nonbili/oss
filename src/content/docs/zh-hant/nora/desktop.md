@@ -1,43 +1,90 @@
 ---
 title: 桌面版
-description: 在 Linux、macOS 與 Windows 上使用 Nora。
+description: 在 Linux、macOS 和 Windows 上的 Nora 中，以多欄、分割和網格檢視使用分頁群組。
 sidebar:
   order: 7
 ---
-Nora 作為 Linux、macOS 與 Windows 的桌面應用程式發布。
+Linux、macOS 和 Windows 版 Nora 可以並排顯示多個網站。[安裝 Nora](/zh-hant/nora/install/)，或從 [GitHub Releases](https://github.com/nonbili/Nora-Desktop/releases/latest) 下載，然後將分頁整理成群組。
 
-## 桌面版新增功能
+分頁會列在側邊欄中。按一下側邊欄底部的箭頭可將它縮窄，旁邊的 **⋮** 選單可開啟工具和設定。
 
-桌面版本增加了為大螢幕設計的佈局，包括可以更舒適地瀏覽多個時間軸的 Deck 檢視模式。
+## 選擇檢視
 
-這使得桌面版更適合以下情況：
-
-- 同時監控多個動態消息
-- 為不同帳號或服務保持獨立的工作空間
-- 希望 Nora 作為持續使用的日常瀏覽器，而非快速使用的行動工具
-
-## 預期效果
-
-桌面版保持與行動版相同的整體產品模式：
-
-- 在一個應用程式中開啟支援的社群網站
-- 在大螢幕上使用帳號隔離與瀏覽工具
-- 安裝適用於 Linux、macOS 或 Windows 的原生軟體套件
-
-## 螢幕截圖
+每個分頁群組可使用以下三種檢視之一：
 
 :::screenshots{.desktop}
-## 起始頁
+## 多欄檢視
 
-![Nora 桌面版起始頁螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "用於切換服務與開啟應用程式主要工具的起始頁。")
+![Nora 的多欄檢視，Bluesky、Mastodon 和 Threads 分欄顯示，側邊欄中有三個分頁群組](/screenshots/nora/desktop/deck.webp "每一欄的寬度都相同。視窗放不下時，可橫向捲動。")
 
-## Deck 檢視模式
+## 分割檢視
 
-![Nora 桌面版 Deck 檢視模式螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "專為更舒適地查看多個時間軸而設計的多欄桌面視圖。")
+![Nora 的分割檢視，Tumblr 上的 NASA 與 Reddit 上的太空社群並排顯示](/screenshots/nora/desktop/split.webp "分頁共用整個視窗。每開啟一個新分頁，就會增加一欄。")
 
-## 下載流程
+## 網格檢視
 
-![Nora 桌面版下載螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "在桌面版從支援的服務儲存媒體。")
+![Nora 的網格檢視，顯示 Bluesky、Mastodon 和 Pinterest，第四個位置列出可加入的分頁](/screenshots/nora/desktop/grid.webp "最多四個分頁，分成兩列顯示。空位可以放入已開啟的分頁或新分頁。")
 :::
 
-有關最新的安裝程式與版本說明，請參閱 [Nora Desktop 發行頁面](https://github.com/nonbili/Nora-Desktop/releases/latest)。
+## 建立群組
+
+1. 在側邊欄的空白處按一下滑鼠右鍵。
+2. 選擇 **新增多欄檢視**、**新增分割檢視** 或 **新增網格檢視**。
+3. 將側邊欄中的分頁拖曳到群組中。
+
+若要從現有的分頁開始，請在該分頁上按一下滑鼠右鍵，然後選擇 **以分頁建立新群組**。這會建立一個多欄檢視的群組。
+
+按一下群組名稱可顯示其中的所有分頁。按一下不在任何群組中的分頁，則只會顯示該分頁。
+
+## 整理群組
+
+在群組名稱上按一下滑鼠右鍵，可以變更檢視、加入分頁，或選擇以下操作：
+
+- **重新命名群組：** 為群組取一個容易辨認的名稱。
+- **取消群組：** 移除群組，但保留其中的分頁。
+- **關閉群組和分頁：** 關閉群組中的所有內容。
+
+你也可以拖曳：
+
+- 側邊欄中的分頁，將它移到另一個群組或移出群組。
+- 頁面的頂端列，變更它在檢視中的順序。
+- 連結，拖曳到某個群組上即可在該群組中開啟。
+
+如果將超過四個分頁的群組切換為 **網格檢視**，多出的分頁會移出群組，但仍保持開啟。
+
+若要調整多欄檢視中各欄的寬度，請在 **設定 → 應用程式外觀** 中變更 **多欄分頁寬度**。預設值為 400 像素。
+
+![Nora 的側邊欄選單，包含「新增多欄檢視」、「新增分割檢視」和「新增網格檢視」](/screenshots/nora/desktop/new-group.webp "在分頁下方的空白處按一下滑鼠右鍵來建立群組。")
+![Nora 的分頁群組選單，包含三種檢視、「重新命名群組」、「取消群組」和「關閉群組和分頁」](/screenshots/nora/desktop/group-menu.webp "在群組名稱上按一下滑鼠右鍵來變更檢視。")
+
+## 使用多個帳號
+
+新分頁可以使用你的任何[設定檔](/zh-hant/nora/profiles/)，因此你可以將同一個網站的兩個帳號並排放置。每個分頁左側邊緣的顏色代表它所用的設定檔。
+
+## 暫停沒在使用的分頁
+
+在分頁上按一下滑鼠右鍵並選擇 **暫停分頁**，即可卸載其頁面並釋放記憶體。分頁仍會留在側邊欄中。選擇 **恢復分頁** 可重新載入頁面。
+
+## 鍵盤快速鍵
+
+在 macOS 上使用 Cmd，在 Linux 和 Windows 上使用 Ctrl。
+
+| 快速鍵 | 操作 |
+| --- | --- |
+| Cmd 或 Ctrl + T | 在目前的檢視中開啟新分頁 |
+| Cmd 或 Ctrl + Shift + T | 重新開啟上次關閉的分頁 |
+| Cmd 或 Ctrl + W | 關閉分頁 |
+| Cmd 或 Ctrl + F | 在頁面中尋找文字 |
+| Cmd 或 Ctrl + R | 重新載入頁面 |
+| Cmd 或 Ctrl + 1 至 8 | 前往對應的分頁，從側邊欄頂端開始計算 |
+| Cmd 或 Ctrl + 9 | 前往最後一個分頁 |
+
+## 接收通知
+
+如果網站支援瀏覽器通知，Nora 也會顯示它的通知。按一下通知即可前往對應的分頁。只要 Nora 正在執行，[Feed](/zh-hant/nora/feed/) 也可以在你追蹤的帳號發布新貼文時通知你。
+
+## 在平板電腦上使用這些檢視
+
+在平板電腦等大螢幕裝置上，Android 和 iOS 應用程式也有同樣的群組和檢視。使用側邊欄中的 **新群組** 建立群組，長按分頁可將它移到另一個群組。
+
+在預設情況下，空間足夠時 Nora 會切換到這種版面配置。若要變更，請開啟 **設定 → 應用程式外觀 → 桌面版面配置**，然後選擇 **永遠** 或 **永不**。

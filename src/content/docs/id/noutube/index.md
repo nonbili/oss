@@ -16,13 +16,13 @@ Aplikasi ini membungkus aplikasi web seluler YouTube dan YouTube Music dan melap
 ## Sorotan
 
 - Tanpa iklan
-- Pemutaran latar belakang
+- [Pemutaran latar belakang](/id/noutube/playback/)
 - Dukungan video dan musik dalam satu aplikasi
 - Manajemen pustaka dan riwayat tanpa masuk (sign in)
 - Unduhan video
 - Pembaca RSS feed untuk saluran YouTube
 - Dukungan live chat
-- Dukungan CSS kustom
+- [CSS dan JavaScript kustom](/id/noutube/customization/)
 
 ## Platform
 

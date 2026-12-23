@@ -16,13 +16,13 @@ Envuelve las aplicaciones web móviles de YouTube y YouTube Music y añade compo
 ## Aspectos destacados
 
 - Sin anuncios
-- Reproducción en segundo plano
+- [Reproducción en segundo plano](/es/noutube/playback/)
 - Soporte de vídeo y música en una sola aplicación
 - Gestión de biblioteca e historial sin iniciar sesión
 - Descargas de vídeo
 - Lector de feeds RSS para canales de YouTube
 - Soporte de chat en vivo
-- Soporte de CSS personalizado
+- [CSS y JavaScript personalizados](/es/noutube/customization/)
 
 ## Plataformas
 

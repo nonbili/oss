@@ -7,7 +7,7 @@ sidebar:
 ## Wiedergabe
 
 - Werbefreie Wiedergabe
-- Hintergrundwiedergabe
+- [Hintergrundwiedergabe](/de/noutube/playback/)
 - Unterstützung für die Wiedergabe von Original-Audio
 - Unterstützung für Live-Chat
 
@@ -24,7 +24,7 @@ Wie Sie diese Funktionen verwenden, erfahren Sie unter [Bibliothek und Feeds](/d
 ## Entdeckung und Feeds
 
 - RSS-Feed-Reader für YouTube-Kanäle
-- Ausblenden von Shorts
+- [Ausblenden von Shorts](/de/noutube/playback/)
 
 ## Downloads
 
@@ -32,6 +32,6 @@ Wie Sie diese Funktionen verwenden, erfahren Sie unter [Bibliothek und Feeds](/d
 
 ## Anpassung
 
-- Unterstützung für benutzerdefiniertes CSS
+- [Eigenes CSS und JavaScript](/de/noutube/customization/)
 
 Wenn Sie das Aussehen und Verhalten der eingebetteten Seiten anpassen möchten, fahren Sie mit der [Anpassung](/de/noutube/customization/) fort.

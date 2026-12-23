@@ -1,35 +1,59 @@
 ---
-title: Kustomisasi
-description: CSS kustom dan catatan perilaku untuk NouTube.
+title: Gaya dan Skrip Kustom
+description: Tambahkan CSS dan JavaScript Anda sendiri ke YouTube dan YouTube Music di NouTube.
 sidebar:
   order: 8
 ---
-NouTube mendukung CSS kustom untuk halaman YouTube dan YouTube Music yang disematkan.
+NouTube memiliki sakelar untuk menyembunyikan Shorts, komentar, dan bagian lain dari YouTube. Lihat penjelasannya di [Pemutaran dan Tampilan Bebas Gangguan](/id/noutube/playback/). Untuk hal lainnya, Anda dapat menambahkan CSS dan JavaScript sendiri di **Pengaturan → Gaya & Skrip Pengguna**.
 
-## Kegunaan CSS Kustom
+## Tambahkan Gaya
 
-- Menyembunyikan elemen yang tidak Anda pedulikan
-- Memperketat kepadatan halaman
-- Menyesuaikan jarak atau tipografi
-- Mengakali pilihan UI situs yang menghalangi Anda
+1. Ketuk **Tambah gaya** dan masukkan nama.
+2. Tulis CSS Anda, atau ketuk tombol folder untuk memuat file.
+3. Ketuk **Simpan**.
 
-## Pendekatan yang Disarankan
+Misalnya, kode ini membuat thumbnail video menjadi abu-abu:
 
-Jaga agar perubahan tetap sempit dan mudah dihapus.
+```css
+img[src*="ytimg.com/vi"] {
+  filter: grayscale(1);
+}
+```
 
-- Mulai dengan satu atau dua aturan terfokus
-- Lebih suka pemilih (selector) yang stabil jika memungkinkan
-- Uji ulang setelah perubahan tata letak situs hulu
+Gaya berlaku di YouTube maupun YouTube Music. YouTube memakai halaman yang berbeda di ponsel dan komputer, jadi gaya yang ditulis untuk salah satunya mungkin tidak berfungsi di yang lain.
 
-Karena NouTube membungkus properti web langsung, CSS kustom dapat rusak ketika YouTube mengubah markup-nya.
+## Tambahkan Skrip
 
-## Sebelum Anda Melakukan Kustomisasi
+1. Ketuk **Tambah skrip** dan masukkan nama.
+2. Tulis JavaScript Anda, atau ketuk tombol folder untuk memuat file.
+3. Ketuk **Jalankan** untuk mencobanya di halaman saat ini, lalu ketuk **Simpan**.
 
-Pastikan perilaku aplikasi default sudah berfungsi untuk:
+Misalnya, kode ini menggulir kembali ke bagian atas halaman:
 
-- Pemutaran
-- Navigasi
-- Feed
-- Unduhan
+```js
+window.scrollTo({ top: 0, behavior: 'smooth' })
+```
 
-Setelah garis dasar stabil, tambahkan perubahan CSS secara bertahap.
+Ada dua opsi untuk setiap skrip:
+
+- **Sematkan ke toolbar:** Tambahkan tombol ke bilah alat agar Anda dapat menjalankan skrip saat diperlukan. Jika Anda menyematkan beberapa skrip, tombol ini membuka daftar.
+- **Jalankan saat dokumen dimulai:** Jalankan skrip sebelum halaman dibangun. Gunakan ini untuk skrip yang perlu mengubah sesuatu sebelum YouTube dimuat. Opsi ini belum tersedia di desktop.
+
+Skrip yang aktif juga berjalan setiap kali halaman dimuat, termasuk yang disematkan. Berpindah dari satu video ke video lain biasanya tidak memuat halaman baru, jadi skrip tidak akan berjalan lagi.
+
+![Editor gaya kustom NouTube dengan gaya bernama Gray thumbnails](/screenshots/noutube/customization/style-editor.webp "Gaya hanya memerlukan nama dan sedikit CSS.")
+![Editor skrip kustom NouTube dengan skrip bernama Back to top yang disematkan ke bilah alat](/screenshots/noutube/customization/script-editor.webp "Coba skrip dengan Jalankan sebelum menyimpannya.")
+
+## Impor Userscript
+
+Saat Anda memuat file userscript, NouTube membaca nama dan waktu skrip itu harus dijalankan. NouTube mengabaikan aturan `@match`, jadi skrip berjalan di YouTube maupun YouTube Music. NouTube tidak menyediakan fungsi `GM_` yang dibutuhkan sebagian userscript, jadi skrip tersebut mungkin tidak berfungsi.
+
+Skrip dapat membaca dan mengubah semua hal di YouTube, termasuk akun Anda jika Anda sudah masuk. Tambahkan hanya skrip yang Anda percayai.
+
+## Cadangkan Gaya dan Skrip Anda
+
+**Ekspor pengaturan** di **Pengaturan → Impor & ekspor** menyimpan gaya dan skrip bersama pengaturan Anda. Lihat [Pustaka dan Feed](/id/noutube/library/).
+
+## Jika Ada yang Berhenti Berfungsi
+
+YouTube sering berubah, dan gaya atau skrip bisa rusak karenanya. Gunakan sakelar di **Gaya & Skrip Pengguna** untuk menonaktifkannya satu per satu dan menemukan penyebabnya. Aturan pendek paling mudah diperbaiki.

@@ -7,7 +7,7 @@ sidebar:
 ## 播放
 
 - 无广告播放
-- 后台播放
+- [后台播放](/zh-hans/noutube/playback/)
 - 原生音频播放支持
 - 直播聊天支持
 
@@ -24,7 +24,7 @@ NouTube 包含不依赖登录的本地管理功能：
 ## 发现与订阅
 
 - 针对 YouTube 频道的 RSS Feed 阅读器
-- 隐藏 Shorts
+- [隐藏 Shorts](/zh-hans/noutube/playback/)
 
 ## 下载
 
@@ -32,6 +32,6 @@ NouTube 包含不依赖登录的本地管理功能：
 
 ## 个性化
 
-- 支持自定义 CSS
+- [自定义 CSS 和 JavaScript](/zh-hans/noutube/customization/)
 
 如果你想调整嵌入网站的外观和行为，请继续阅读 [自定义](/zh-hans/noutube/customization/)。

@@ -33,7 +33,7 @@ Zie [Privacy en blokkering](/nl/nora/privacy/) voor de instellingen.
 
 ## Media en lezen
 
-- Afbeeldingen downloaden
+- [Afbeeldingen downloaden](/nl/nora/downloads/)
 - Ondersteuning voor videodownloads voor Facebook, Instagram, TikTok en X
 - Tekstselectie
 - Zoomondersteuning

@@ -7,7 +7,7 @@ sidebar:
 ## 播放
 
 - 無廣告播放
-- 背景播放
+- [背景播放](/zh-hant/noutube/playback/)
 - 支援原始音訊播放
 - 即時聊天支援
 
@@ -24,7 +24,7 @@ NouTube 包含不依賴登入的本地管理功能：
 ## 探索與訂閱
 
 - 適用於 YouTube 頻道的 RSS 訂閱閱讀器
-- 隱藏 Shorts 短片
+- [隱藏 Shorts 短片](/zh-hant/noutube/playback/)
 
 ## 下載
 
@@ -32,6 +32,6 @@ NouTube 包含不依賴登入的本地管理功能：
 
 ## 自定義
 
-- 自定義 CSS 支援
+- [自訂 CSS 和 JavaScript](/zh-hant/noutube/customization/)
 
 如果您想調整嵌入網站的外觀與行為，請繼續閱讀 [自定義](/zh-hant/noutube/customization/)。

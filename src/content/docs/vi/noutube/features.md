@@ -7,7 +7,7 @@ sidebar:
 ## Phát lại
 
 - Phát không quảng cáo
-- Phát nền
+- [Phát nền](/vi/noutube/playback/)
 - Hỗ trợ phát âm thanh gốc
 - Hỗ trợ trò chuyện trực tiếp
 
@@ -24,7 +24,7 @@ Xem [Thư viện và bảng tin](/vi/noutube/library/) để biết cách sử d
 ## Khám phá và bảng tin
 
 - Trình đọc bảng tin RSS cho các kênh YouTube
-- Ẩn Shorts
+- [Ẩn Shorts](/vi/noutube/playback/)
 
 ## Tải xuống
 
@@ -32,6 +32,6 @@ Xem [Thư viện và bảng tin](/vi/noutube/library/) để biết cách sử d
 
 ## Tùy chỉnh
 
-- Hỗ trợ CSS tùy chỉnh
+- [CSS và JavaScript tùy chỉnh](/vi/noutube/customization/)
 
 Nếu bạn muốn tinh chỉnh giao diện và hành vi của các trang web được nhúng, hãy tiếp tục tới [Tùy chỉnh](/vi/noutube/customization/).

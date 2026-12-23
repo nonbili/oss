@@ -33,7 +33,7 @@ Consulte [Privacidade e bloqueio](/pt/nora/privacy/) para ver as configurações
 
 ## Multimédia e leitura
 
-- Transferência de imagens
+- [Transferência de imagens](/pt/nora/downloads/)
 - Suporte de transferência de vídeo para Facebook, Instagram, TikTok e X
 - Seleção de texto
 - Suporte para ampliação

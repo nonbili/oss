@@ -33,7 +33,7 @@ Lihat [Privasi dan Pemblokiran](/id/nora/privacy/) untuk pengaturannya.
 
 ## Media dan Membaca
 
-- Unduhan gambar
+- [Unduhan gambar](/id/nora/downloads/)
 - Dukungan unduhan video untuk Facebook, Instagram, TikTok, dan X
 - Pemilihan teks
 - Dukungan zoom

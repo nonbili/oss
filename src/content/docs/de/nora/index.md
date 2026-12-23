@@ -19,7 +19,7 @@ Es behält die originalen Service-Websites bei und bietet gleichzeitig native Fu
 - Mehrere Konten mit separater Cookie-Speicherung
 - [Feed](/de/nora/feed/): Konten aus mehreren Netzwerken in einer Timeline folgen
 - Unterstützung für EasyList und EasyPrivacy-Blocklisten.
-- Medien-Downloads
+- [Medien-Downloads](/de/nora/downloads/)
 - Text auswählen und zoomen
 - Tracking-Parameter aus URLs entfernen
 - [Eigenes CSS und JavaScript](/de/nora/customization/)

@@ -16,7 +16,7 @@ Ele preserva a experiencia web conhecida e adiciona bloqueio de anuncios, contro
 ## Destaques
 
 - Sem anuncios
-- Reproducao em segundo plano
+- [Reproducao em segundo plano](/pt-br/noutube/playback/)
 - Video e musica em um unico app
 - Downloads e gerenciamento de feeds
 

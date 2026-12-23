@@ -7,7 +7,7 @@ sidebar:
 ## Oynatma
 
 - Reklamsız oynatma
-- Arka planda oynatma
+- [Arka planda oynatma](/tr/noutube/playback/)
 - Orijinal ses çalma desteği
 - Canlı sohbet desteği
 
@@ -24,7 +24,7 @@ Nasıl kullanıldıklarını öğrenmek için [Kitaplık ve Akışlar](/tr/noutu
 ## Keşfetme ve Feed'ler
 
 - YouTube kanalları için RSS feed okuyucu
-- Shorts gizleme
+- [Shorts gizleme](/tr/noutube/playback/)
 
 ## İndirmeler
 
@@ -32,6 +32,6 @@ Nasıl kullanıldıklarını öğrenmek için [Kitaplık ve Akışlar](/tr/noutu
 
 ## Özelleştirme
 
-- Özel CSS desteği
+- [Özel CSS ve JavaScript](/tr/noutube/customization/)
 
 Gömülü sitelerin görünümünü ve davranışını ayarlamak istiyorsanız [Özelleştirme](/tr/noutube/customization/) sayfasıyla devam edin.

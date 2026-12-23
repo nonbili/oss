@@ -16,13 +16,13 @@ Tā ietver mobilās YouTube un YouTube Music tīmekļa lietotnes un pievieno nat
 ## Galvenās iezīmes
 
 - Bez reklāmām
-- Atskaņošana fonā
+- [Atskaņošana fonā](/lv/noutube/playback/)
 - Video un mūzikas atbalsts vienā lietotnē
 - Bibliotēkas un vēstures pārvaldība bez pierakstīšanās
 - Video lejupielādes
 - RSS plūsmu lasītājs YouTube kanāliem
 - Tiešraides tērzēšanas atbalsts
-- Pielāgota CSS atbalsts
+- [Savs CSS un JavaScript](/lv/noutube/customization/)
 
 ## Platformas
 

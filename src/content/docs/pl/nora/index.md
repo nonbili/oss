@@ -19,7 +19,7 @@ Zachowuje oryginalne strony internetowe serwisów, dodając jednocześnie natywn
 - Wiele kont z oddzielnym przechowywaniem plików cookie
 - [Feed](/pl/nora/feed/): obserwowanie kont z kilku sieci na jednej osi czasu
 - Obsługa list blokowania EasyList i EasyPrivacy
-- Pobieranie mediów
+- [Pobieranie mediów](/pl/nora/downloads/)
 - Zaznaczanie tekstu i powiększanie
 - Usuwanie parametrów śledzenia z adresów URL
 - [Własny CSS i JavaScript](/pl/nora/customization/)

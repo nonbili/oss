@@ -33,7 +33,7 @@ sidebar:
 
 ## 媒体与阅读
 
-- 图片下载
+- [图片下载](/zh-hans/nora/downloads/)
 - 支持 Facebook、Instagram、TikTok 和 X 的视频下载
 - 文本选择
 - 缩放支持

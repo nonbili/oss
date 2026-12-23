@@ -1,43 +1,90 @@
 ---
 title: 桌面端
-description: 在 Linux, macOS, 和 Windows 上使用 Nora。
+description: 在 Linux、macOS 和 Windows 上的 Nora 中，以卡片、分屏和网格视图使用标签页分组。
 sidebar:
   order: 7
 ---
-Nora 作为桌面应用发布，支持 Linux, macOS, 和 Windows。
+Linux、macOS 和 Windows 版 Nora 可以并排显示多个网站。[安装 Nora](/zh-hans/nora/install/)，或从 [GitHub Releases](https://github.com/nonbili/Nora-Desktop/releases/latest) 下载，然后将标签页整理成分组。
 
-## 桌面端新增功能
+标签页列在侧边栏中。点击侧边栏底部的箭头可将它收窄，旁边的 **⋮** 菜单可打开工具和设置。
 
-桌面版本增加了为大屏幕设计的布局，包括可以更舒适地浏览多个时间线的面板视图 (Deck View)。
+## 选择视图
 
-这使得桌面端更适合以下场景：
-
-- 同时监控多个 Feed
-- 为不同的账号或服务保持独立的对应工作区
-- 希望 Nora 作为一个持久的日常浏览器，而不是一个快速的移动端工具
-
-## 预期效果
-
-桌面端保持与移动端相同的整体产品模型：
-
-- 在一个应用内打开支持的社交网站
-- 在更大的屏幕上使用账号分离和浏览工具
-- 为 Linux, macOS, 或 Windows 安装原生安装包
-
-## 屏幕截图
+每个标签页分组可使用以下三种视图之一：
 
 :::screenshots{.desktop}
-## 起始页
+## 卡片视图
 
-![Nora 桌面端起始页截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "用于切换服务和打开应用主要工具的起始页。")
+![Nora 的卡片视图，Bluesky、Mastodon 和 Threads 分列显示，侧边栏中有三个标签页分组](/screenshots/nora/desktop/deck.webp "各列宽度相同。窗口放不下时，可横向滚动。")
 
-## 面板视图 (Deck View)
+## 分屏视图
 
-![Nora 桌面端面板视图截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "专为更舒适地查看多个时间线而设计的多列桌面视图。")
+![Nora 的分屏视图，Tumblr 上的 NASA 与 Reddit 上的太空社区并排显示](/screenshots/nora/desktop/split.webp "标签页共用整个窗口。每新建一个标签页，就会增加一列。")
 
-## 下载流程
+## 网格视图
 
-![Nora 桌面端下载截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "在桌面端从支持的服务中保存媒体文件。")
+![Nora 的网格视图，显示 Bluesky、Mastodon 和 Pinterest，第四个位置列出可添加的标签页](/screenshots/nora/desktop/grid.webp "最多四个标签页，分两行显示。空位可以放入已打开的标签页或新标签页。")
 :::
 
-有关最新的安装程序和发布说明，请参阅 [Nora Desktop 发布页面](https://github.com/nonbili/Nora-Desktop/releases/latest)。
+## 创建分组
+
+1. 右键点击侧边栏的空白处。
+2. 选择 **新卡片视图**、**新分屏视图** 或 **新网格视图**。
+3. 将侧边栏中的标签页拖到分组中。
+
+如需从已有的标签页开始，请右键点击它，然后选择 **从标签页新建分组**。这会创建一个卡片视图分组。
+
+点击分组名称可显示其中的所有标签页。点击不在任何分组中的标签页，则只显示该标签页。
+
+## 整理分组
+
+右键点击分组名称，可以更改视图、添加标签页，或选择以下操作：
+
+- **重命名分组：** 为分组取一个容易辨认的名称。
+- **取消分组：** 移除分组，但保留其中的标签页。
+- **关闭分组和标签页：** 关闭分组中的所有内容。
+
+你还可以拖动：
+
+- 侧边栏中的标签页，将它移到另一个分组或移出分组。
+- 页面的顶栏，更改它在视图中的顺序。
+- 链接，拖到某个分组上即可在该分组中打开。
+
+如果将超过四个标签页的分组切换为 **网格视图**，多出的标签页会移出分组，但仍保持打开。
+
+如需调整卡片视图中各列的宽度，请在 **设置 → 外观** 中更改 **卡片标签页宽度**。默认值为 400 像素。
+
+![Nora 的侧边栏菜单，包含“新卡片视图”、“新分屏视图”和“新网格视图”](/screenshots/nora/desktop/new-group.webp "右键点击标签页下方的空白处来创建分组。")
+![Nora 的标签页分组菜单，包含三种视图、“重命名分组”、“取消分组”和“关闭分组和标签页”](/screenshots/nora/desktop/group-menu.webp "右键点击分组名称来更改视图。")
+
+## 使用多个账号
+
+新标签页可以使用你的任意[配置文件](/zh-hans/nora/profiles/)，因此你可以将同一网站的两个账号并排放置。每个标签页左边缘的颜色表示它所用的配置文件。
+
+## 暂停不用的标签页
+
+右键点击标签页并选择 **暂停标签页**，即可卸载其页面并释放内存。标签页仍会留在侧边栏中。选择 **恢复标签页** 可重新加载页面。
+
+## 键盘快捷键
+
+在 macOS 上使用 Cmd，在 Linux 和 Windows 上使用 Ctrl。
+
+| 快捷键 | 操作 |
+| --- | --- |
+| Cmd 或 Ctrl + T | 在当前视图中打开新标签页 |
+| Cmd 或 Ctrl + Shift + T | 重新打开上次关闭的标签页 |
+| Cmd 或 Ctrl + W | 关闭标签页 |
+| Cmd 或 Ctrl + F | 在页面中查找文字 |
+| Cmd 或 Ctrl + R | 重新加载页面 |
+| Cmd 或 Ctrl + 1 至 8 | 转到对应的标签页，从侧边栏顶部开始计数 |
+| Cmd 或 Ctrl + 9 | 转到最后一个标签页 |
+
+## 接收通知
+
+如果网站支持浏览器通知，Nora 也会显示它的通知。点击通知即可转到对应的标签页。只要 Nora 正在运行，[动态](/zh-hans/nora/feed/)也可以在你关注的账号发布新帖子时通知你。
+
+## 在平板电脑上使用这些视图
+
+在平板电脑等大屏幕设备上，Android 和 iOS 应用也有同样的分组和视图。使用侧边栏中的 **新建分组** 创建分组，长按标签页可将它移到另一个分组。
+
+默认情况下，空间足够时 Nora 会切换到这种布局。如需更改，请打开 **设置 → 外观 → 桌面布局**，然后选择 **始终** 或 **从不**。

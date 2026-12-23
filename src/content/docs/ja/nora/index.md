@@ -19,7 +19,7 @@ Nora は SNS 向けに最適化された Android / iOS / デスクトップブ�
 - Cookie を分離した複数アカウント
 - [フィード](/ja/nora/feed/): 複数のネットワークのアカウントを 1 つのタイムラインでフォロー
 - EasyList / EasyPrivacy ブロックリスト
-- メディアダウンロード
+- [メディアダウンロード](/ja/nora/downloads/)
 - テキスト選択とズーム
 - URL のトラッキングクエリ削除
 - [カスタム CSS と JavaScript](/ja/nora/customization/)
