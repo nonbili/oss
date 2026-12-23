@@ -141,7 +141,7 @@ On Android and iOS, the system decides when background checks run, so posts and 
 
 ## Use Your Logins
 
-**Use my logins** in **Global feed settings** is on by default. If you're logged in to X, Instagram, Reddit, or Facebook in a [Nora profile](/nora/features/#account-isolation), Feed uses that account to check sources on the same network. Updates are more reliable this way, but the site can see which accounts you follow.
+**Use my logins** in **Global feed settings** is on by default. If you're logged in to X, Instagram, Reddit, or Facebook in a [Nora profile](/nora/profiles/), Feed uses that account to check sources on the same network. Updates are more reliable this way, but the site can see which accounts you follow.
 
 If you have more than one profile, you can choose which one to use for each network. Turn **Use my logins** off to check everything without an account. The Anonymous profile is never used.
 

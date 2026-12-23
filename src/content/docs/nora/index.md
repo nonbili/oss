@@ -11,17 +11,18 @@ sidebar:
 
 Nora is an Android, iOS, and desktop browser optimized for social network services.
 
-It keeps the original service websites while adding native conveniences like separate account storage, blocklists, download tools, URL cleanup, and CSS customization.
+It keeps the original service websites while adding native conveniences like separate account storage, blocklists, download tools, URL cleanup, and custom styles and scripts.
 
 ## Highlights
 
 - No ads
 - Multiple accounts with separate cookie storage
+- [Feed](/nora/feed/): follow accounts from several networks in one timeline
 - EasyList and EasyPrivacy blocklist support
 - Media downloads
 - Select text and zoom
 - Remove tracking query parameters from URLs
-- Custom CSS support
+- [Custom CSS and JavaScript](/nora/customization/)
 
 ## Platforms
 
@@ -32,15 +33,20 @@ It keeps the original service websites while adding native conveniences like sep
 ## Supported Networks
 
 - Bluesky
-- Facebook
+- Facebook and Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+See [Supported Services](/nora/supported-services/) for what works on each one and which links Nora can open.
 
 ## First Run
 
@@ -48,25 +54,9 @@ A sensible first setup is:
 
 1. Open the service you use most often.
 2. Sign in and verify that the web flow works normally inside Nora.
-3. Create additional profiles if you want strict separation between accounts.
-4. Enable blocklists and test media download behavior on the services you care about.
-5. Add custom CSS only after the baseline browsing flow is stable.
-
-## Supported Links
-
-The app is configured to open these services directly:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Create additional [profiles](/nora/profiles/) if you want strict separation between accounts.
+4. Test media downloads on the services you care about. Ad blocking is already on.
+5. Add custom styles only after the baseline browsing flow is stable.
 
 ## How It Works
 

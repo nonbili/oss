@@ -17,6 +17,9 @@ NouTube includes local management features that do not depend on signing in:
 
 - Watchlist and music library management without login
 - Watch history management without login
+- Import of subscriptions and playlists from Google Takeout
+
+See [Library and Feeds](/noutube/library/) for how to use them.
 
 ## Discovery And Feeds
 
