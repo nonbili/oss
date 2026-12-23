@@ -7,8 +7,11 @@ sidebar:
 ## Izolacja Kont
 
 - Wiele kont z oddzielnym przechowywaniem plików cookie
+- Opcjonalna osobna sesja dla każdej witryny
+- Tryb anonimowy: ukrywanie komunikatów o logowaniu i otwieraniu w aplikacji na Facebooku, Instagramie, Threads, Tumblr i X oraz przewijanie postów i rolek (Reels) na profilu Instagrama bez konta
+- Wyszukiwanie publicznych postów bez logowania (przez DuckDuckGo)
 
-Jest to główna funkcja strukturalna, która sprawia, że Nora jest użyteczna dla osób potrzebujących wyraźnego oddzielenia kont prywatnych, służbowych, twórczych lub tymczasowych.
+Instrukcję konfiguracji znajdziesz na stronie [Profile i konta](/pl/nora/profiles/).
 
 ## Feed
 
@@ -23,8 +26,10 @@ Instrukcję konfiguracji znajdziesz na stronie [Feed](/pl/nora/feed/).
 - Brak reklam
 - Obsługa list blokowania EasyList i EasyPrivacy
 - Czyszczenie parametrów śledzenia z adresów URL
-- Tryb anonimowy: ukrywanie komunikatów o logowaniu i otwieraniu w aplikacji na Facebooku, Instagramie, Threads, Tumblr i X oraz przewijanie postów i rolek (Reels) na profilu Instagrama bez konta
-- Wyszukiwanie publicznych postów bez logowania (przez DuckDuckGo)
+- Ochrona przed wyciekiem adresu IP przez WebRTC
+- Proxy HTTP i SOCKS na Androidzie i iOS
+
+Ustawienia opisuje strona [Prywatność i blokowanie](/pl/nora/privacy/).
 
 ## Media i Czytanie
 
@@ -35,7 +40,24 @@ Instrukcję konfiguracji znajdziesz na stronie [Feed](/pl/nora/feed/).
 
 ## Personalizacja
 
-- Obsługa niestandardowego CSS
+- Przełączniki ukrywające elementy Facebooka, Reddita i X
+- Własny CSS i JavaScript dla dowolnej witryny
+
+Przykłady znajdziesz na stronie [Własne style i skrypty](/pl/nora/customization/).
+
+## Limity użycia
+
+- Dzienne limity czasu dla wybranych sieci lub całej aplikacji
+- Kod PIN do zmiany limitów lub wcześniejszego odblokowania Nora
+
+Ustawisz je w sekcji **Ustawienia → Limity użycia**. Limity odnawiają się o północy.
+
+## Synchronizacja i kopia zapasowa
+
+- Bezpłatna kopia zapasowa ustawień, zakładek, stylów, skryptów i źródeł Feedu
+- Opcjonalna płatna synchronizacja między urządzeniami
+
+Co obejmują, sprawdzisz na stronie [Synchronizacja i kopia zapasowa](/pl/nora/sync/).
 
 ## Uwagi dotyczące platform
 

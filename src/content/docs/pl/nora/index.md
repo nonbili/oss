@@ -11,17 +11,18 @@ sidebar:
 
 Nora to przeglądarka na Androida, iOS i desktop, zoptymalizowana pod kątem serwisów społecznościowych.
 
-Zachowuje oryginalne strony internetowe serwisów, dodając jednocześnie natywne udogodnienia, takie jak oddzielne przechowywanie kont, listy blokowania, narzędzia do pobierania, czyszczenie adresów URL i dostosowywanie CSS.
+Zachowuje oryginalne strony internetowe serwisów, dodając jednocześnie natywne udogodnienia, takie jak oddzielne przechowywanie kont, listy blokowania, narzędzia do pobierania, czyszczenie adresów URL oraz własne style i skrypty.
 
 ## Główne Funkcje
 
 - Brak reklam
 - Wiele kont z oddzielnym przechowywaniem plików cookie
+- [Feed](/pl/nora/feed/): obserwowanie kont z kilku sieci na jednej osi czasu
 - Obsługa list blokowania EasyList i EasyPrivacy
 - Pobieranie mediów
 - Zaznaczanie tekstu i powiększanie
 - Usuwanie parametrów śledzenia z adresów URL
-- Obsługa niestandardowego CSS
+- [Własny CSS i JavaScript](/pl/nora/customization/)
 
 ## Platformy
 
@@ -32,15 +33,20 @@ Zachowuje oryginalne strony internetowe serwisów, dodając jednocześnie natywn
 ## Obsługiwane Sieci
 
 - Bluesky
-- Facebook
+- Facebook i Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Na stronie [Obsługiwane Serwisy](/pl/nora/supported-services/) sprawdzisz, co działa w każdym z nich i które linki może otwierać Nora.
 
 ## Pierwsze Uruchomienie
 
@@ -48,25 +54,9 @@ Rozsądna pierwsza konfiguracja to:
 
 1. Otwórz serwis, z którego korzystasz najczęściej.
 2. Zaloguj się i sprawdź, czy przeglądanie wewnątrz Nora działa normalnie.
-3. Utwórz dodatkowe profile, jeśli chcesz ścisłej separacji między kontami.
-4. Włącz listy blokowania i przetestuj pobieranie mediów w serwisach, na których Ci zależy.
-5. Dodaj własny CSS dopiero wtedy, gdy podstawowe przeglądanie będzie stabilne.
-
-## Obsługiwane Linki
-
-Aplikacja jest skonfigurowana tak, aby otwierać te serwisy bezpośrednio:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Utwórz dodatkowe [profile](/pl/nora/profiles/), jeśli chcesz ścisłej separacji między kontami.
+4. Przetestuj pobieranie mediów w serwisach, na których Ci zależy. Blokowanie reklam jest już włączone.
+5. Dodaj własne style dopiero wtedy, gdy podstawowe przeglądanie będzie stabilne.
 
 ## Jak To Działa
 

@@ -11,17 +11,18 @@ sidebar:
 
 Nora ist ein Android, iOS und Desktop Browser optimiert für soziale Netzwerkdienste.
 
-Es behält die originalen Service-Websites bei und bietet gleichzeitig native Funktionen wie separate Kontenspeicherung, Blocklisten, Download-Tools, URL-Bereinigung und CSS-Anpassung an.
+Es behält die originalen Service-Websites bei und bietet gleichzeitig native Funktionen wie separate Kontenspeicherung, Blocklisten, Download-Tools, URL-Bereinigung sowie eigene Stile und Skripte.
 
 ## Highlights
 
 - Keine Werbung
 - Mehrere Konten mit separater Cookie-Speicherung
+- [Feed](/de/nora/feed/): Konten aus mehreren Netzwerken in einer Timeline folgen
 - Unterstützung für EasyList und EasyPrivacy-Blocklisten.
 - Medien-Downloads
 - Text auswählen und zoomen
 - Tracking-Parameter aus URLs entfernen
-- Unterstützung für benutzerdefiniertes CSS
+- [Eigenes CSS und JavaScript](/de/nora/customization/)
 
 ## Platformen
 
@@ -32,15 +33,20 @@ Es behält die originalen Service-Websites bei und bietet gleichzeitig native Fu
 ## Unterstützte Netzwerke
 
 - Bluesky
-- Facebook
+- Facebook und Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Unter [Unterstützte Dienste](/de/nora/supported-services/) erfahren Sie, was bei welchem Netzwerk funktioniert und welche Links Nora öffnen kann.
 
 ## Erster Start
 
@@ -48,25 +54,9 @@ Eine sinnvolle Erstkonfiguration sieht wie folgt aus:
 
 1. Öffnen Sie den Dienst, den Sie am meisten nutzen.
 2. Melden Sie sich an und überprüfen Sie, ob der Webflow in Nora ordnungsgemäß funktioniert.
-3. Erstellen Sie zusätzliche Profile, wenn Sie eine strikte Trennung zwischen Konten bevorzugen.
-4. Aktivieren Sie Blocklisten und testen Sie das Verhalten von Medien-Downloads auf den für Sie relevanten Diensten.
-5. Fügen Sie benutzerdefiniertes CSS erst hinzu, wenn der grundlegende Browsing-Ablauf stabil ist.
-
-## Unterstützte Links
-
-Die App ist so konfiguriert, dass sie diese Dienste direkt öffnet:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Erstellen Sie zusätzliche [Profile](/de/nora/profiles/), wenn Sie eine strikte Trennung zwischen Konten bevorzugen.
+4. Testen Sie Medien-Downloads auf den für Sie relevanten Diensten. Der Werbeblocker ist bereits eingeschaltet.
+5. Fügen Sie eigene Stile erst hinzu, wenn der grundlegende Browsing-Ablauf stabil ist.
 
 ## Wie es funktioniert
 

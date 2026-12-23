@@ -1,74 +1,48 @@
 ---
-title: FAQ
-description: Perguntas comuns sobre o Nora recolhidas a partir de problemas no GitHub.
+title: Perguntas frequentes (FAQ)
+description: Respostas às perguntas mais comuns sobre o Nora.
 sidebar:
   order: 9
 ---
-Esta página resume perguntas recorrentes dos utilizadores no sistema público de acompanhamento de problemas do GitHub.
+## O Nora consegue abrir ligações do Instagram ou do Facebook a partir de outras aplicações?
 
-## O Nora consegue abrir ligações do Instagram ou Facebook diretamente a partir de outras aplicações?
+Sim, no Android. Se as ligações não abrirem no Nora:
 
-Sim, isso foi concebido para funcionar. O responsável pela manutenção referiu que poderá ter de:
+- Abra a página do Nora nas definições de aplicações do Android, escolha `Open by default` (Abrir por predefinição) e permita as ligações suportadas.
+- Se a aplicação oficial continuar a abri-las, desative as ligações suportadas dessa aplicação, ou desative-a ou desinstale-a.
 
-- ativar o comportamento `Abrir por predefinição` do Android para o Nora
-- desinstalar ou desativar a aplicação oficial se esta continuar a reclamar as mesmas ligações
-- atualizar para uma versão mais recente do Nora se as ligações diretas abrirem a aplicação mas não a publicação solicitada
+Consulte os [endereços suportados](/pt/nora/supported-services/).
 
-Fonte:
+## Porque não consigo iniciar sessão num site?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Alguns sites bloqueiam o início de sessão dentro de aplicações, sobretudo com uma conta Google. Experimente primeiro com o nome de utilizador e a palavra-passe. Se não funcionar, [inicie sessão com um cookie](/pt/nora/profiles/) copiado de um navegador no computador.
 
-## O Instagram falha ao abrir dentro do Nora
+## Como utilizo duas contas no mesmo site?
 
-Um problema atualmente aberto mostra que alguns utilizadores ainda encontram uma página de erro do Instagram mesmo após tentarem recarregar, ativar o modo de site para computador e limpar os dados da webview. Isso significa que ainda não existe uma correção confirmada. Se isto acontecer no seu dispositivo:
+Crie um perfil para cada conta. Consulte [Perfis e contas](/pt/nora/profiles/).
 
-- tente recarregar
-- tente o modo de site para computador
-- limpe os dados da webview do Nora
-- se continuar a falhar, verifique o GitHub para atualizações ou adicione os detalhes do seu dispositivo ao problema
+## Uma página não funciona bem ou não carrega. O que posso tentar?
 
-Fonte:
+1. Recarregue a página.
+2. Desative **Bloquear anúncios neste site** no menu **⋮**.
+3. Desative os seus [estilos e scripts personalizados](/pt/nora/customization/).
+4. Mude para a versão do site para computador no menu **⋮**.
+5. Limpe os dados do site com **⋮ → Ferramentas → Dados do site → Limpar dados do site**. Isto termina a sua sessão no site.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Algumas pessoas continuam a ver uma página de erro no Instagram depois de tentarem estes passos. Siga o [issue n.º 147](https://github.com/nonbili/Nora/issues/147) para acompanhar as novidades.
 
-## Os conteúdos multimédia continuam a reproduzir depois de sair da aplicação
+## Como transfiro imagens ou vídeos?
 
-Isto foi comunicado para o áudio do Instagram que continuava em segundo plano sem controlos úteis. O responsável pela manutenção respondeu que seria corrigido no lançamento seguinte, pelo que a primeira coisa a fazer é atualizar o Nora para a versão mais recente disponível na sua loja ou canal de lançamento.
+Prima longamente uma imagem para ver a opção de transferência. O Nora consegue transferir vídeos do Facebook, Instagram, TikTok e X. No Android e no computador, também pode colar uma ligação em **⋮ → Ferramentas**.
 
-Fonte:
+## Posso utilizar extensões do navegador, como o uBlock Origin ou o Dark Reader?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Não, mas o Nora tem o seu próprio [bloqueio de anúncios](/pt/nora/privacy/) e suporta [estilos e scripts personalizados](/pt/nora/customization/). Se quiser abrir as redes sociais no seu próprio navegador com as respetivas extensões, experimente o [Nori](/pt/nori/), a nossa aplicação para abrir marcadores.
 
-## Posso transferir imagens ou vídeos?
+## Posso limitar o tempo que passo nas redes sociais?
 
-Sim, pelo menos parte disto já é suportada:
-
-- prima longamente uma imagem para mostrar o menu de transferência
-- as transferências de Reels do Facebook e do Instagram já eram suportadas quando o problema foi discutido
-- o suporte de transferência de vídeo do X foi adicionado posteriormente
-
-Fonte:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Porque falha o início de sessão no X?
-
-A discussão do problema sugere que o início de sessão normal com e-mail/palavra-passe deveria funcionar, enquanto o início de sessão baseado no Google numa webview precisava de trabalho adicional. O responsável pela manutenção referiu mais tarde que um menu `Inject cookie` foi adicionado na versão `v0.1.5` como solução alternativa para os utilizadores afetados.
-
-Fonte:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Posso utilizar as extensões do meu navegador, como o uBlock Origin ou o Dark Reader, dentro do Nora?
-
-Não da mesma forma que num perfil de navegador completo. Na discussão do pedido de funcionalidade, o responsável pela manutenção indicou aos utilizadores o suporte de CSS personalizado do próprio Nora para alterações de interface em vez de prometer suporte incorporado para extensões de navegador.
-
-Fonte:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+Sim. Abra **Configurações → Limites de utilização**, defina um PIN e adicione um limite diário para determinadas redes ou para toda a aplicação. Quando o tempo se esgota, o Nora bloqueia-as até à meia-noite, a menos que introduza o PIN.
 
 ## Onde devo comunicar erros ou pedir funcionalidades?
 
-Utilize o repositório no GitHub:
-
-- [Problemas de nonbili/Nora](https://github.com/nonbili/Nora/issues)
+Utilize os [issues do GitHub](https://github.com/nonbili/Nora/issues).

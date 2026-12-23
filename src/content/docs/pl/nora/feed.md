@@ -141,7 +141,7 @@ Na Androidzie i iOS to system decyduje, kiedy odbywa się sprawdzanie w tle, wi�
 
 ## Korzystanie z Twoich kont
 
-Opcja **Używaj moich kont** w sekcji **Globalne ustawienia feedu** jest domyślnie włączona. Jeśli w którymś [profilu Nora](/pl/nora/features/#izolacja-kont) masz zalogowane konto X, Instagram, Reddit lub Facebook, Feed używa tego konta do sprawdzania źródeł z tej samej sieci. Aktualizacje są wtedy bardziej niezawodne, ale serwis może widzieć, które konta obserwujesz.
+Opcja **Używaj moich kont** w sekcji **Globalne ustawienia feedu** jest domyślnie włączona. Jeśli w którymś [profilu Nora](/pl/nora/profiles/) masz zalogowane konto X, Instagram, Reddit lub Facebook, Feed używa tego konta do sprawdzania źródeł z tej samej sieci. Aktualizacje są wtedy bardziej niezawodne, ale serwis może widzieć, które konta obserwujesz.
 
 Jeśli masz więcej niż jeden profil, możesz wybrać, którego używać w każdej sieci. Wyłącz **Używaj moich kont**, aby sprawdzać wszystko bez konta. Profil anonimowy nigdy nie jest używany.
 

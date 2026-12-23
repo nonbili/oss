@@ -11,17 +11,18 @@ sidebar:
 
 Nora là trình duyệt trên Android, iOS và máy tính được tối ưu cho các dịch vụ mạng xã hội.
 
-Ứng dụng giữ nguyên trang web gốc của dịch vụ đồng thời bổ sung các tiện ích gốc như lưu trữ tài khoản tách biệt, danh sách chặn, công cụ tải xuống, dọn dẹp URL và tùy chỉnh CSS.
+Ứng dụng giữ nguyên trang web gốc của dịch vụ đồng thời bổ sung các tiện ích gốc như lưu trữ tài khoản tách biệt, danh sách chặn, công cụ tải xuống, dọn dẹp URL, cùng kiểu và script tùy chỉnh.
 
 ## Điểm nổi bật
 
 - Không quảng cáo
 - Nhiều tài khoản với bộ nhớ cookie tách biệt
+- [Bảng tin](/vi/nora/feed/): theo dõi tài khoản từ nhiều mạng trong một dòng thời gian
 - Hỗ trợ danh sách chặn EasyList và EasyPrivacy
 - Tải xuống phương tiện
 - Chọn văn bản và thu phóng
 - Xóa tham số truy vấn theo dõi khỏi URL
-- Hỗ trợ CSS tùy chỉnh
+- [CSS và JavaScript tùy chỉnh](/vi/nora/customization/)
 
 ## Nền tảng
 
@@ -32,15 +33,20 @@ Nora là trình duyệt trên Android, iOS và máy tính được tối ưu cho
 ## Mạng được hỗ trợ
 
 - Bluesky
-- Facebook
+- Facebook và Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Xem [Dịch vụ được hỗ trợ](/vi/nora/supported-services/) để biết những gì hoạt động trên từng mạng và Nora có thể mở những liên kết nào.
 
 ## Lần chạy đầu tiên
 
@@ -48,25 +54,9 @@ Cách thiết lập ban đầu hợp lý:
 
 1. Mở dịch vụ bạn sử dụng thường xuyên nhất.
 2. Đăng nhập và xác nhận luồng web hoạt động bình thường bên trong Nora.
-3. Tạo thêm hồ sơ nếu bạn muốn tách biệt hoàn toàn giữa các tài khoản.
-4. Bật danh sách chặn và kiểm tra hoạt động tải phương tiện trên các dịch vụ bạn quan tâm.
-5. Chỉ thêm CSS tùy chỉnh sau khi luồng duyệt web cơ bản đã ổn định.
-
-## Liên kết được hỗ trợ
-
-Ứng dụng được cấu hình để mở trực tiếp các dịch vụ sau:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Tạo thêm [hồ sơ](/vi/nora/profiles/) nếu bạn muốn tách biệt hoàn toàn giữa các tài khoản.
+4. Thử tải phương tiện trên các dịch vụ bạn quan tâm. Tính năng chặn quảng cáo đã được bật sẵn.
+5. Chỉ thêm kiểu tùy chỉnh sau khi luồng duyệt web cơ bản đã ổn định.
 
 ## Cách hoạt động
 

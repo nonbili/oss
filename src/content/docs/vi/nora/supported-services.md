@@ -4,42 +4,51 @@ description: Các mạng xã hội mà Nora được thiết kế để hoạt �
 sidebar:
   order: 4
 ---
-Nora hướng đến việc sử dụng các dịch vụ mạng xã hội phổ biến trên nền tảng trình duyệt.
+Nora có lối tắt đến các mạng sau trên trang tab mới. Bạn cũng có thể mở bất kỳ trang web nào khác bằng cách nhập địa chỉ.
 
-## Mục tiêu đã được ghi nhận
+## Những gì hoạt động trên từng mạng
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Mạng | Theo dõi trong Bảng tin | Tải xuống video | Ẩn lời nhắc đăng nhập |
+| --- | --- | --- | --- |
+| Bluesky | Có | | |
+| Facebook | Có | Có | Có |
+| Facebook Messenger | | | |
+| Instagram | Có | Có | Có |
+| LinkedIn | | | |
+| Mastodon | Có | | |
+| Pinterest | | | |
+| Reddit | Có | | |
+| Threads | Có | | Có |
+| TikTok | Có | Có | |
+| Tumblr | | | Có |
+| VK | | | |
+| X | Có | Có | Có |
+| Xueqiu | | | |
 
-## Mục tiêu liên kết sâu
+Tài khoản, chặn quảng cáo, thu phóng, cùng kiểu và script tùy chỉnh hoạt động trên mọi trang web.
 
-Cấu hình ứng dụng hiện tại xử lý rõ ràng các tên miền sau:
+Pinterest và Xueqiu ban đầu được tắt. Bật chúng trong **Thiết lập → Dịch vụ**, nơi bạn cũng có thể ẩn các mạng mình không dùng. Mastodon không có lối tắt, vì vậy hãy nhập địa chỉ máy chủ của bạn.
+
+Tìm hiểu thêm về [Bảng tin](/vi/nora/feed/), [duyệt mà không cần đăng nhập](/vi/nora/profiles/) và [kiểu tùy chỉnh](/vi/nora/customization/).
+
+## Mở liên kết trong Nora
+
+Trên Android, Nora có thể mở các liên kết đến những địa chỉ sau từ ứng dụng khác:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` và các tên miền phụ
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Hành vi riêng theo từng dịch vụ
-
-Một số dịch vụ có xử lý bổ sung dành riêng cho Nora đối với luồng đăng nhập, phát phương tiện, tải xuống hoặc điều chỉnh bố cục. Hiện tại, điều đó được ghi nhận cho:
-
-- Instagram
-- X
-
-Điều đó không có nghĩa là các dịch vụ khác không được hỗ trợ. Nghĩa là nhiều dịch vụ hoạt động thông qua các tính năng trình duyệt dùng chung của Nora, trong khi một nhóm nhỏ hơn nhận được xử lý bổ sung riêng cho từng trang.
+Nếu một liên kết mở ở nơi khác, hãy cho phép Nora mở các liên kết được hỗ trợ trong phần cài đặt ứng dụng của Android. Xem [Câu hỏi thường gặp](/vi/nora/faq/).

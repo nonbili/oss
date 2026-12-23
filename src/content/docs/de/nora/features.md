@@ -7,8 +7,11 @@ sidebar:
 ## Kontoisolierung
 
 - Mehrere Konten mit getrenntem Cookie-Speicher
+- Auf Wunsch eine eigene Sitzung für jede Website
+- Anonymer Modus: Anmelde- und „In App öffnen“-Aufforderungen auf Facebook, Instagram, Threads, Tumblr und X ausblenden sowie Beiträge und Reels eines Instagram-Profils ohne Konto durchblättern
+- Öffentliche Beiträge ohne Anmeldung durchsuchen (über DuckDuckGo)
 
-Dies ist das strukturelle Hauptmerkmal, das Nora für Personen nützlich macht, die eine saubere Trennung zwischen persönlichen, beruflichen, Creator- oder Wegwerf-Konten benötigen.
+Wie Sie das einrichten, erfahren Sie unter [Profile und Konten](/de/nora/profiles/).
 
 ## Feed
 
@@ -23,8 +26,10 @@ Wie Sie Feed einrichten, erfahren Sie unter [Feed](/de/nora/feed/).
 - Keine Werbung
 - Unterstützung für EasyList- und EasyPrivacy-Sperrlisten
 - Bereinigung von Tracking-URL-Query-Parametern
-- Anonymer Modus: Anmelde- und „In App öffnen“-Aufforderungen auf Facebook, Instagram, Threads, Tumblr und X ausblenden sowie Beiträge und Reels eines Instagram-Profils ohne Konto durchblättern
-- Öffentliche Beiträge ohne Anmeldung durchsuchen (über DuckDuckGo)
+- Schutz vor WebRTC-IP-Lecks
+- HTTP- und SOCKS-Proxy unter Android und iOS
+
+Die Einstellungen dazu finden Sie unter [Datenschutz und Blockieren](/de/nora/privacy/).
 
 ## Medien und Lesen
 
@@ -35,7 +40,24 @@ Wie Sie Feed einrichten, erfahren Sie unter [Feed](/de/nora/feed/).
 
 ## Anpassung
 
-- Unterstützung für benutzerdefiniertes CSS
+- Schalter zum Ausblenden von Teilen von Facebook, Reddit und X
+- Eigenes CSS und JavaScript für jede Website
+
+Beispiele finden Sie unter [Eigene Stile und Skripte](/de/nora/customization/).
+
+## Nutzungsbeschränkungen
+
+- Tägliche Zeitlimits für bestimmte Netzwerke oder die ganze App
+- Eine PIN, um Limits zu ändern oder Nora vorzeitig zu entsperren
+
+Sie richten sie unter **Einstellungen → Nutzungsbeschränkungen** ein. Die Limits werden um Mitternacht zurückgesetzt.
+
+## Synchronisierung und Sicherung
+
+- Kostenlose Sicherung Ihrer Einstellungen, Lesezeichen, Stile, Skripte und Feed-Quellen
+- Optionale kostenpflichtige Synchronisierung zwischen Geräten
+
+Was enthalten ist, erfahren Sie unter [Synchronisierung und Sicherung](/de/nora/sync/).
 
 ## Plattform-Hinweise
 

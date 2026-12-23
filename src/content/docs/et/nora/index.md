@@ -11,17 +11,18 @@ sidebar:
 
 Nora on Androidi, iOS-i ja töölaua brauser, mis on optimeeritud sotsiaalvõrgustike teenuste jaoks.
 
-See säilitab algsed teenuste veebisaidid, lisades samal ajal sisseehitatud mugavusi, nagu eraldi kontode salvestusruum, blokeerimisloendid, allalaadimistööriistad, URL-ide puhastamine ja CSS-kohandamine.
+See säilitab algsed teenuste veebisaidid, lisades samal ajal sisseehitatud mugavusi, nagu eraldi kontode salvestusruum, blokeerimisloendid, allalaadimistööriistad, URL-ide puhastamine ning kohandatud stiilid ja skriptid.
 
 ## Põhipunktid
 
 - Reklaamivaba
 - Mitu kontot eraldi küpsiste salvestusruumiga
+- [Voog](/et/nora/feed/): jälgi mitme võrgustiku kontosid ühel ajajoonel
 - EasyListi ja EasyPrivacy blokeerimisloendite tugi
 - Meedia allalaadimised
 - Teksti valimine ja suumimine
 - Jälgivate päringuparameetrite eemaldamine URL-idest
-- Kohandatud CSS-i tugi
+- [Oma CSS ja JavaScript](/et/nora/customization/)
 
 ## Platvormid
 
@@ -32,15 +33,20 @@ See säilitab algsed teenuste veebisaidid, lisades samal ajal sisseehitatud muga
 ## Toetatud võrgustikud
 
 - Bluesky
-- Facebook
+- Facebook ja Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Lehelt [Toetatud teenused](/et/nora/supported-services/) näed, mis igaühes töötab ja milliseid linke Nora saab avada.
 
 ## Esimene käivitus
 
@@ -48,25 +54,9 @@ Mõistlik esmane seadistus on:
 
 1. Ava teenus, mida kasutad kõige sagedamini.
 2. Logi sisse ja veendu, et veebivoog töötab Noras tavapäraselt.
-3. Loo lisaprofiilid, kui soovid kontode vahel ranget eraldatust.
-4. Luba blokeerimisloendid ja testi meedia allalaadimist sulle olulistes teenustes.
-5. Lisa kohandatud CSS alles pärast seda, kui põhisirvimine on stabiilne.
-
-## Toetatud lingid
-
-Rakendus on seadistatud avama neid teenuseid otse:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Loo lisaks [profiile](/et/nora/profiles/), kui soovid kontode vahel ranget eraldatust.
+4. Testi meedia allalaadimist sulle olulistes teenustes. Reklaamide blokeerimine on juba sisse lülitatud.
+5. Lisa kohandatud stiilid alles pärast seda, kui põhisirvimine on stabiilne.
 
 ## Kuidas see töötab
 

@@ -1,74 +1,48 @@
 ---
-title: Perguntas Frequentes (FAQ)
-description: Perguntas comuns sobre o Nora retiradas de issues do GitHub.
+title: Perguntas frequentes (FAQ)
+description: Respostas para as perguntas mais comuns sobre o Nora.
 sidebar:
   order: 9
 ---
-Esta página resume perguntas recorrentes de usuários do rastreador público de problemas do GitHub.
+## O Nora pode abrir links do Instagram ou do Facebook de outros apps?
 
-## O Nora pode abrir links do Instagram ou Facebook diretamente de outros apps?
+Sim, no Android. Se os links não abrirem no Nora:
 
-Sim, isso foi projetado para funcionar. O mantenedor disse que você pode precisar:
+- Abra a página do Nora nas configurações de apps do Android, escolha `Open by default` (Abrir por padrão) e permita os links compatíveis.
+- Se o app oficial continuar abrindo os links, desative os links compatíveis dele, ou desative ou desinstale o app.
 
-- ativar o comportamento `Abrir por padrão` do Android para o Nora
-- desinstalar ou desativar o app oficial se ele continuar reivindicando os mesmos links
-- atualizar para uma versão mais recente do Nora se os links diretos (deep links) abrirem o app, mas não a postagem solicitada
+Consulte os [endereços compatíveis](/pt-br/nora/supported-services/).
 
-Fonte:
+## Por que não consigo fazer login em um site?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Alguns sites bloqueiam o login dentro de apps, principalmente com uma conta do Google. Tente primeiro com seu nome de usuário e senha. Se não funcionar, [faça login com um cookie](/pt-br/nora/profiles/) copiado de um navegador no computador.
 
-## O Instagram falha ao abrir dentro do Nora
+## Como uso duas contas no mesmo site?
 
-Um problema aberto atual mostra que alguns usuários ainda encontram uma página de erro do Instagram mesmo após tentar recarregar, modo site para desktop e limpar os dados do webview. Isso significa que ainda não há uma correção confirmada. Se isso acontecer no seu dispositivo:
+Crie um perfil para cada conta. Consulte [Perfis e contas](/pt-br/nora/profiles/).
 
-- tente recarregar
-- tente o modo site para desktop
-- limpe os dados de webview do Nora
-- se ainda falhar, verifique o GitHub em busca de atualizações ou adicione os detalhes do seu dispositivo ao problema
+## Uma página está com problema ou não carrega. O que posso tentar?
 
-Fonte:
+1. Recarregue a página.
+2. Desative **Bloquear propagandas neste site** no menu **⋮**.
+3. Desative seus [estilos e scripts personalizados](/pt-br/nora/customization/).
+4. Mude para a versão para desktop do site no menu **⋮**.
+5. Limpe os dados do site em **⋮ → Ferramentas → Dados do site → Excluir dados do site**. Isso encerra sua sessão no site.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Algumas pessoas ainda veem uma página de erro no Instagram depois de tentar essas etapas. Acompanhe a [issue nº 147](https://github.com/nonbili/Nora/issues/147) para saber das novidades.
 
-## A mídia continua tocando depois que eu saio do app
+## Como baixo imagens ou vídeos?
 
-Isso foi relatado para o áudio do Instagram continuando em segundo plano sem controles úteis. O mantenedor respondeu que isso seria corrigido no próximo lançamento, então a primeira coisa a fazer é atualizar o Nora para a versão mais recente disponível na sua loja ou canal de lançamento.
+Mantenha uma imagem pressionada para ver a opção de download. O Nora pode baixar vídeos do Facebook, Instagram, TikTok e X. No Android e no desktop, você também pode colar um link em **⋮ → Ferramentas**.
 
-Fonte:
+## Posso usar extensões de navegador, como uBlock Origin ou Dark Reader?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Não, mas o Nora tem seu próprio [bloqueio de anúncios](/pt-br/nora/privacy/) e aceita [estilos e scripts personalizados](/pt-br/nora/customization/). Se quiser abrir as redes sociais no seu próprio navegador, com as extensões dele, experimente o [Nori](/pt-br/nori/), nosso app para abrir favoritos.
 
-## Posso baixar imagens ou vídeos?
+## Posso limitar o tempo que passo nas redes sociais?
 
-Sim, pelo menos parte disso já é suportada:
+Sim. Abra **Configurações → Limites de uso**, defina um PIN e adicione um limite diário para determinadas redes ou para o app inteiro. Quando o tempo acaba, o Nora bloqueia o acesso até a meia-noite, a menos que você digite o PIN.
 
-- pressione e segure uma imagem para mostrar o menu de download
-- os downloads de Reels do Facebook e Instagram já eram suportados quando o problema foi discutido
-- o suporte para download de vídeo do X foi adicionado posteriormente
+## Onde devo relatar bugs ou pedir recursos?
 
-Fonte:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Por que o login no X falha?
-
-A discussão do problema sugere que o login normal com e-mail/senha deveria funcionar, enquanto o login baseado no Google em um webview exigia trabalho extra. O mantenedor disse posteriormente que um menu `Injetar cookie` foi adicionado na `v0.1.5` como uma solução alternativa para os usuários afetados.
-
-Fonte:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Posso usar extensões do meu navegador como uBlock Origin ou Dark Reader dentro do Nora?
-
-Não da mesma forma que em um perfil de navegador completo. Na discussão da solicitação de recurso, o mantenedor direcionou os usuários ao suporte de CSS personalizado do próprio Nora para alterações de UI, em vez de prometer suporte a extensões de navegador incorporadas.
-
-Fonte:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
-
-## Onde devo relatar bugs ou solicitar recursos?
-
-Use o repositório do GitHub:
-
-- [Issues do nonbili/Nora](https://github.com/nonbili/Nora/issues)
+Use as [issues do GitHub](https://github.com/nonbili/Nora/issues).

@@ -7,8 +7,11 @@ sidebar:
 ## Isolamento de Conta
 
 - Múltiplas contas com armazenamento de cookies separado
+- Sessão separada opcional para cada site
+- Modo anônimo: oculta avisos para entrar na conta ou abrir no aplicativo no Facebook, Instagram, Threads, Tumblr e X, e permite rolar publicações e reels de um perfil do Instagram sem conta
+- Pesquisar publicações públicas sem fazer login (via DuckDuckGo)
 
-Este é o principal recurso estrutural que torna o Nora útil para pessoas que precisam de uma separação clara entre contas pessoais, de trabalho, de criador ou descartáveis.
+Consulte [Perfis e contas](/pt-br/nora/profiles/) para saber como configurar.
 
 ## Feed
 
@@ -23,8 +26,10 @@ Consulte [Feed](/pt-br/nora/feed/) para saber como configurar.
 - Sem anúncios
 - Suporte a listas de bloqueio EasyList e EasyPrivacy
 - Limpeza de parâmetros de consulta de URL de rastreamento
-- Modo anônimo: oculta avisos para entrar na conta ou abrir no aplicativo no Facebook, Instagram, Threads, Tumblr e X, e permite rolar publicações e reels de um perfil do Instagram sem conta
-- Pesquisar publicações públicas sem fazer login (via DuckDuckGo)
+- Proteção contra vazamentos de IP do WebRTC
+- Proxy HTTP e SOCKS no Android e no iOS
+
+Consulte [Privacidade e bloqueio](/pt-br/nora/privacy/) para ver as configurações.
 
 ## Mídia e Leitura
 
@@ -35,7 +40,24 @@ Consulte [Feed](/pt-br/nora/feed/) para saber como configurar.
 
 ## Customização
 
-- Suporte a CSS personalizado
+- Opções para ocultar partes do Facebook, do Reddit e do X
+- CSS e JavaScript personalizados para qualquer site
+
+Consulte [Estilos e scripts personalizados](/pt-br/nora/customization/) para ver exemplos.
+
+## Limites de Uso
+
+- Limites de tempo diários para determinadas redes ou para o app inteiro
+- Um PIN para alterar os limites ou desbloquear o Nora antes da hora
+
+Configure-os em **Configurações → Limites de uso**. Os limites são zerados à meia-noite.
+
+## Sincronização e Backup
+
+- Backup gratuito das suas configurações, favoritos, estilos, scripts e fontes do Feed
+- Sincronização paga opcional entre dispositivos
+
+Consulte [Sincronização e backup](/pt-br/nora/sync/) para saber o que está incluído.
 
 ## Notas da Plataforma
 

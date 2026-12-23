@@ -1,74 +1,48 @@
 ---
-title: Sıkça Sorulan Sorular (FAQ)
-description: GitHub sorunlarından çekilen yaygın Nora soruları.
+title: Sık Sorulan Sorular
+description: Nora hakkında sık sorulan soruların yanıtları.
 sidebar:
   order: 9
 ---
-Bu sayfa, genel GitHub sorun takipçisinden gelen ve tekrar eden kullanıcı sorularını özetlemektedir.
+## Nora, diğer uygulamalardaki Instagram veya Facebook bağlantılarını açabilir mi?
 
-## Nora, diğer uygulamalardan doğrudan Instagram veya Facebook bağlantılarını açabilir mi?
+Evet, Android'de açabilir. Bağlantılar Nora'da açılmıyorsa:
 
-Evet, bu amaçlanmıştır. Geliştirici şunları yapmanız gerekebileceğini belirtti:
+- Android'in uygulama ayarlarında Nora'nın sayfasını açın, `Open by default` seçeneğini belirleyin ve desteklenen bağlantılara izin verin.
+- Bağlantıları hâlâ resmî uygulama açıyorsa onun desteklenen bağlantılarını kapatın ya da uygulamayı devre dışı bırakın veya kaldırın.
 
-- Nora için Android'in `Varsayılan olarak aç` davranışını etkinleştirin
-- Aynı bağlantıları talep etmeye devam ediyorsa resmi uygulamayı kaldırın veya devre dışı bırakın
-- Derin bağlantılar uygulamayı açıyor ancak istenen gönderiyi açmıyorsa daha yeni bir Nora sürümüne güncelleyin
+[Desteklenen adreslere](/tr/nora/supported-services/) bakın.
 
-Kaynak:
+## Bir sitede neden oturum açamıyorum?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Bazı siteler, özellikle Google hesabıyla, uygulama içinden oturum açmayı engeller. Önce kullanıcı adınızı ve parolanızı deneyin. İşe yaramazsa masaüstü tarayıcısından kopyaladığınız bir [çerezle oturum açın](/tr/nora/profiles/).
 
-## Instagram, Nora içinde açılamıyor
+## Aynı sitede iki hesabı nasıl kullanırım?
 
-Mevcut bir açık sorun, bazı kullanıcıların yeniden yükleme, masaüstü sitesi modu ve webview verilerini temizlemeyi denedikten sonra bile Instagram hata sayfasıyla karşılaştığını gösteriyor. Bu, henüz onaylanmış bir düzeltme olmadığı anlamına gelir. Bu durum cihazınızda gerçekleşirse:
+Her hesap için bir profil oluşturun. [Profiller ve Hesaplar](/tr/nora/profiles/) sayfasına bakın.
 
-- yeniden yüklemeyi deneyin
-- masaüstü sitesi modunu deneyin
-- Nora'nın webview verilerini temizleyin
-- hala başarısız olursa, güncellemeler için GitHub'ı kontrol edin veya cihaz detaylarınızı soruna ekleyin
+## Bir sayfa bozuk görünüyor veya yüklenmiyor. Ne deneyebilirim?
 
-Kaynak:
+1. Sayfayı yeniden yükleyin.
+2. **⋮** menüsünden **Bu sitedeki reklamları engelle** ayarını kapatın.
+3. [Özel stillerinizi ve betiklerinizi](/tr/nora/customization/) kapatın.
+4. **⋮** menüsünden masaüstü sitesine geçin.
+5. **⋮ → Araçlar → Site Verileri → Site verilerini temizle** yolunu izleyerek sitenin verilerini temizleyin. Bu, sitedeki oturumunuzu kapatır.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Bazı kullanıcılar bu adımlardan sonra da Instagram'da hata sayfası görüyor. Gelişmeler için [147 numaralı kaydı](https://github.com/nonbili/Nora/issues/147) takip edin.
 
-## Uygulamadan ayrıldıktan sonra medya çalmaya devam ediyor
+## Görselleri veya videoları nasıl indiririm?
 
-Bu, Instagram sesinin yararlı kontroller olmadan arka planda devam etmesi olarak rapor edildi. Geliştirici, bunun bir sonraki sürümde düzeltileceğini belirtti; bu nedenle yapılması gereken ilk şey, Nora'yı mağazanızdaki veya sürüm kanalınızdaki en yeni sürüme güncellemektir.
+İndirme seçeneğini görmek için bir görsele basılı tutun. Nora; Facebook, Instagram, TikTok ve X'ten video indirebilir. Android'de ve masaüstünde **⋮ → Araçlar** bölümüne bağlantı da yapıştırabilirsiniz.
 
-Kaynak:
+## uBlock Origin veya Dark Reader gibi tarayıcı uzantılarını kullanabilir miyim?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Hayır, ancak Nora'nın kendi [reklam engelleme](/tr/nora/privacy/) özelliği vardır ve [özel stilleri ve betikleri](/tr/nora/customization/) destekler. Sosyal siteleri kendi tarayıcınızda, uzantılarıyla birlikte açmak istiyorsanız yer işareti başlatıcımız [Nori](/tr/nori/) uygulamasını deneyin.
 
-## Görsel veya video indirebilir miyim?
+## Sosyal ağlarda geçirdiğim süreyi sınırlayabilir miyim?
 
-Evet, bunun en azından bir kısmı zaten destekleniyor:
+Evet. **Ayarlar → Kullanım sınırları** bölümünü açın, bir PIN belirleyin ve belirli ağlar veya uygulamanın tamamı için günlük sınır ekleyin. Süre dolduğunda, PIN'i girmediğiniz sürece Nora bunları gece yarısına kadar engeller.
 
-- indirme menüsünü göstermek için bir görsele uzun basın
-- sorun tartışıldığında Facebook ve Instagram Reel indirmeleri zaten destekleniyordu
-- X video indirme desteği daha sonra eklendi
+## Hataları nereye bildirebilir veya özellik isteyebilirim?
 
-Kaynak:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## X oturumu neden başarısız oluyor?
-
-Sorun tartışması, normal e-posta/şifre ile oturum açmanın çalışmasının beklendiğini, ancak bir webview'da Google tabanlı oturum açmanın ekstra çalışma gerektirdiğini göstermektedir. Geliştirici daha sonra, etkilenen kullanıcılar için bir geçici çözüm olarak `v0.1.5` sürümüne bir `Inject cookie` menüsü eklendiğini söyledi.
-
-Kaynak:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Tarayıcımın uBlock Origin veya Dark Reader gibi uzantılarını Nora içinde kullanabilir miyim?
-
-Tam bir tarayıcı profiliyle aynı şekilde kullanamazsınız. Özellik isteği tartışmasında geliştirici, gömülü tarayıcı uzantısı desteği vaat etmek yerine kullanıcıları UI değişiklikleri için Nora'nın kendi özel CSS desteğine yönlendirdi.
-
-Kaynak:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
-
-## Hataları nereye bildirmeli veya özellikleri nerede istemeliyim?
-
-GitHub deposunu kullanın:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+[GitHub kayıtlarını](https://github.com/nonbili/Nora/issues) kullanın.

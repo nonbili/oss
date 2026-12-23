@@ -7,8 +7,11 @@ sidebar:
 ## Kontu izolācija
 
 - Vairāki konti ar atsevišķu sīkfailu krātuvi
+- Pēc izvēles atsevišķa sesija katrai vietnei
+- Anonīmais režīms: paslēpiet pierakstīšanās un atvēršanas lietotnē uzvednes vietnēs Facebook, Instagram, Threads, Tumblr un X, kā arī ritiniet Instagram profila ierakstus un rullīšus (Reels) bez konta
+- Meklējiet publiskos ierakstus bez pierakstīšanās (izmantojot DuckDuckGo)
 
-Šī ir galvenā strukturālā iezīme, kas padara Nora noderīgu cilvēkiem, kuriem nepieciešama skaidra nodalīšana starp personīgajiem, darba, satura veidotāja vai vienreizējiem kontiem.
+Par iestatīšanu lasiet lapā [Profili un konti](/lv/nora/profiles/).
 
 ## Plūsma
 
@@ -23,8 +26,10 @@ Par iestatīšanu lasiet lapā [Plūsma](/lv/nora/feed/).
 - Bez reklāmām
 - EasyList un EasyPrivacy bloķēšanas sarakstu atbalsts
 - Izsekošanas URL vaicājuma parametru tīrīšana
-- Anonīmais režīms: paslēpiet pierakstīšanās un atvēršanas lietotnē uzvednes vietnēs Facebook, Instagram, Threads, Tumblr un X, kā arī ritiniet Instagram profila ierakstus un rullīšus (Reels) bez konta
-- Meklējiet publiskos ierakstus bez pierakstīšanās (izmantojot DuckDuckGo)
+- Aizsardzība pret IP adreses noplūdi caur WebRTC
+- HTTP un SOCKS starpniekserveris Android un iOS ierīcēs
+
+Par iestatījumiem lasiet lapā [Privātums un bloķēšana](/lv/nora/privacy/).
 
 ## Multivide un lasīšana
 
@@ -35,7 +40,24 @@ Par iestatīšanu lasiet lapā [Plūsma](/lv/nora/feed/).
 
 ## Pielāgošana
 
-- Pielāgota CSS atbalsts
+- Slēdži Facebook, Reddit un X daļu paslēpšanai
+- Savs CSS un JavaScript jebkurai vietnei
+
+Piemērus skatiet lapā [Pielāgoti stili un skripti](/lv/nora/customization/).
+
+## Lietošanas ierobežojumi
+
+- Dienas laika ierobežojumi noteiktiem tīkliem vai visai lietotnei
+- PIN, lai mainītu ierobežojumus vai atbloķētu Nora ātrāk
+
+Iestatiet tos sadaļā **Iestatījumi → Lietošanas ierobežojumi**. Ierobežojumi tiek atiestatīti pusnaktī.
+
+## Sinhronizācija un rezerves kopijas
+
+- Bezmaksas rezerves kopija iestatījumiem, grāmatzīmēm, stiliem, skriptiem un plūsmas avotiem
+- Izvēles maksas sinhronizācija starp ierīcēm
+
+Kas tiek iekļauts, lasiet lapā [Sinhronizācija un rezerves kopijas](/lv/nora/sync/).
 
 ## Platformas piezīmes
 

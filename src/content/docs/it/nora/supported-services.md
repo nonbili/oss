@@ -4,42 +4,51 @@ description: Social network con cui Nora è progettata per funzionare.
 sidebar:
   order: 4
 ---
-Nora è mirata all'uso basato su browser dei principali servizi di social network.
+Nora ha scorciatoie per questi social network nella pagina nuova scheda. Puoi anche aprire qualsiasi altro sito inserendone l'indirizzo.
 
-## Target Documentati
+## Cosa funziona e dove
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Social network | Segui in Feed | Download di video | Nascondi richieste di accesso |
+| --- | --- | --- | --- |
+| Bluesky | Sì | | |
+| Facebook | Sì | Sì | Sì |
+| Facebook Messenger | | | |
+| Instagram | Sì | Sì | Sì |
+| LinkedIn | | | |
+| Mastodon | Sì | | |
+| Pinterest | | | |
+| Reddit | Sì | | |
+| Threads | Sì | | Sì |
+| TikTok | Sì | Sì | |
+| Tumblr | | | Sì |
+| VK | | | |
+| X | Sì | Sì | Sì |
+| Xueqiu | | | |
 
-## Target Deep Link
+Account, blocco della pubblicità, zoom e stili e script personalizzati funzionano su tutti i siti.
 
-L'attuale configurazione dell'app gestisce esplicitamente questi host:
+Pinterest e Xueqiu sono inizialmente disattivati. Attivali in **Impostazioni → Servizi**, dove puoi anche nascondere i social network che non usi. Mastodon non ha una scorciatoia, quindi inserisci l'indirizzo del tuo server.
+
+Scopri di più su [Feed](/it/nora/feed/), sulla [navigazione senza accesso](/it/nora/profiles/) e sugli [stili personalizzati](/it/nora/customization/).
+
+## Apri i link in Nora
+
+Su Android, Nora può aprire i link a questi indirizzi da altre app:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` e i suoi sottodomini
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Comportamento Specifico per il Servizio
-
-Alcuni servizi hanno una gestione extra specifica per Nora per i flussi di login, la riproduzione, i download o le regolazioni del layout. Al momento, questo è documentato per:
-
-- Instagram
-- X
-
-Questo non significa che gli altri servizi non siano supportati. Significa che molti servizi funzionano attraverso le funzionalità browser condivise di Nora, mentre un set più piccolo riceve un trattamento aggiuntivo specifico per il sito.
+Se un link si apre altrove, consenti a Nora di aprire i link supportati nelle impostazioni delle app di Android. Vedi le [FAQ](/it/nora/faq/).

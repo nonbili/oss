@@ -141,7 +141,7 @@ En Android e iOS, el sistema decide cuándo se hacen las revisiones en segundo p
 
 ## Usa tus sesiones
 
-**Usar mis sesiones**, en **Ajustes globales del feed**, está activado de forma predeterminada. Si has iniciado sesión en X, Instagram, Reddit o Facebook en un [perfil de Nora](/es/nora/features/#aislamiento-de-cuentas), Feed usa esa cuenta para revisar las fuentes de la misma red. Así las actualizaciones son más fiables, pero el sitio puede ver qué cuentas sigues.
+**Usar mis sesiones**, en **Ajustes globales del feed**, está activado de forma predeterminada. Si has iniciado sesión en X, Instagram, Reddit o Facebook en un [perfil de Nora](/es/nora/profiles/), Feed usa esa cuenta para revisar las fuentes de la misma red. Así las actualizaciones son más fiables, pero el sitio puede ver qué cuentas sigues.
 
 Si tienes más de un perfil, puedes elegir cuál usar para cada red. Desactiva **Usar mis sesiones** para revisarlo todo sin una cuenta. El perfil anónimo nunca se usa.
 

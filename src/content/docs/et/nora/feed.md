@@ -141,7 +141,7 @@ Androidis ja iOS-is otsustab süsteem, millal taustal kontrollitakse, seega või
 
 ## Kasuta oma sisselogimisi
 
-**Kasuta minu sisselogimisi** jaotises **Voo üldised seadistused** on vaikimisi sisse lülitatud. Kui oled mõnes [Nora profiilis](/et/nora/features/#kontode-eraldamine) X-i, Instagrami, Redditisse või Facebooki sisse logitud, kasutab voog sama võrgustiku allikate kontrollimiseks seda kontot. Nii on uuendused töökindlamad, kuid sait näeb, milliseid kontosid sa jälgid.
+**Kasuta minu sisselogimisi** jaotises **Voo üldised seadistused** on vaikimisi sisse lülitatud. Kui oled mõnes [Nora profiilis](/et/nora/profiles/) X-i, Instagrami, Redditisse või Facebooki sisse logitud, kasutab voog sama võrgustiku allikate kontrollimiseks seda kontot. Nii on uuendused töökindlamad, kuid sait näeb, milliseid kontosid sa jälgid.
 
 Kui sul on mitu profiili, saad iga võrgustiku jaoks valida, millist kasutada. Et kontrollida kõike ilma kontota, lülita **Kasuta minu sisselogimisi** välja. Anonüümset profiili ei kasutata kunagi.
 

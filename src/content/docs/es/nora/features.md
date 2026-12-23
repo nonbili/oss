@@ -7,8 +7,11 @@ sidebar:
 ## Aislamiento de cuentas
 
 - Múltiples cuentas con almacenamiento de cookies independiente
+- Sesión independiente opcional para cada sitio
+- Modo anónimo: oculta los avisos para iniciar sesión y abrir en la aplicación en Facebook, Instagram, Threads, Tumblr y X, y permite desplazarse por las publicaciones y reels de un perfil de Instagram sin una cuenta
+- Busca publicaciones públicas sin iniciar sesión (a través de DuckDuckGo)
 
-Esta es la principal característica estructural que hace que Nora sea útil para las personas que necesitan una separación clara entre sus cuentas personales, de trabajo, de creador o secundarias.
+Consulta [Perfiles y cuentas](/es/nora/profiles/) para saber cómo configurarlo.
 
 ## Feed
 
@@ -23,8 +26,10 @@ Consulta [Feed](/es/nora/feed/) para saber cómo configurarlo.
 - Sin anuncios
 - Soporte para listas de bloqueo EasyList y EasyPrivacy
 - Limpieza de parámetros de consulta de URL de seguimiento
-- Modo anónimo: oculta los avisos para iniciar sesión y abrir en la aplicación en Facebook, Instagram, Threads, Tumblr y X, y permite desplazarse por las publicaciones y reels de un perfil de Instagram sin una cuenta
-- Busca publicaciones públicas sin iniciar sesión (a través de DuckDuckGo)
+- Protección contra fugas de IP mediante WebRTC
+- Proxy HTTP y SOCKS en Android e iOS
+
+Consulta [Privacidad y bloqueo](/es/nora/privacy/) para ver los ajustes.
 
 ## Medios y lectura
 
@@ -35,7 +40,24 @@ Consulta [Feed](/es/nora/feed/) para saber cómo configurarlo.
 
 ## Personalización
 
-- Soporte de CSS personalizado
+- Interruptores para ocultar partes de Facebook, Reddit y X
+- CSS y JavaScript personalizados para cualquier sitio
+
+Consulta [Estilos y scripts personalizados](/es/nora/customization/) para ver ejemplos.
+
+## Límites de uso
+
+- Límites de tiempo diarios para algunas redes o para toda la aplicación
+- Un PIN para cambiar los límites o desbloquear Nora antes de tiempo
+
+Configúralos en **Ajustes → Límites de uso**. Los límites se restablecen a medianoche.
+
+## Sincronización y copia de seguridad
+
+- Copia de seguridad gratuita de tus ajustes, marcadores, estilos, scripts y fuentes de Feed
+- Sincronización opcional de pago entre dispositivos
+
+Consulta [Sincronización y copia de seguridad](/es/nora/sync/) para saber qué se incluye.
 
 ## Notas sobre las plataformas
 

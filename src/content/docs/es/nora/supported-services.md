@@ -4,42 +4,51 @@ description: Redes sociales con las que Nora está diseñado para funcionar.
 sidebar:
   order: 4
 ---
-Nora está orientado al uso basado en navegador de los servicios de redes sociales convencionales.
+Nora tiene accesos directos a estas redes en la página de nueva pestaña. También puedes abrir cualquier otro sitio si escribes su dirección.
 
-## Objetivos documentados
+## Qué funciona en cada red
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Red | Seguir en Feed | Descarga de vídeos | Ocultar las solicitudes de inicio de sesión |
+| --- | --- | --- | --- |
+| Bluesky | Sí | | |
+| Facebook | Sí | Sí | Sí |
+| Facebook Messenger | | | |
+| Instagram | Sí | Sí | Sí |
+| LinkedIn | | | |
+| Mastodon | Sí | | |
+| Pinterest | | | |
+| Reddit | Sí | | |
+| Threads | Sí | | Sí |
+| TikTok | Sí | Sí | |
+| Tumblr | | | Sí |
+| VK | | | |
+| X | Sí | Sí | Sí |
+| Xueqiu | | | |
 
-## Objetivos de enlaces profundos (Deep Links)
+Las cuentas, el bloqueo de anuncios, el zoom y los estilos y scripts personalizados funcionan en todos los sitios.
 
-La configuración actual de la aplicación gestiona explícitamente estos hosts:
+Pinterest y Xueqiu están desactivados al principio. Actívalos en **Ajustes → Servicios**, donde también puedes ocultar las redes que no uses. Mastodon no tiene acceso directo, así que escribe la dirección de tu servidor.
+
+Más información sobre [Feed](/es/nora/feed/), [cómo navegar sin iniciar sesión](/es/nora/profiles/) y los [estilos personalizados](/es/nora/customization/).
+
+## Abre enlaces en Nora
+
+En Android, Nora puede abrir enlaces a estas direcciones desde otras aplicaciones:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` y sus subdominios
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Comportamiento específico del servicio
-
-Algunos servicios tienen un manejo adicional específico de Nora para los flujos de inicio de sesión, la reproducción, las descargas o los ajustes de diseño. Por el momento, esto está documentado para:
-
-- Instagram
-- X
-
-Eso no significa que los demás servicios no sean compatibles. Significa que muchos servicios funcionan a través de las funciones de navegación compartidas de Nora, mientras que un conjunto más pequeño recibe un tratamiento adicional específico del sitio.
+Si un enlace se abre en otro lugar, permite que Nora abra los enlaces compatibles en los ajustes de aplicaciones de Android. Consulta las [preguntas frecuentes](/es/nora/faq/).

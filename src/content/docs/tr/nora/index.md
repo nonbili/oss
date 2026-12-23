@@ -11,17 +11,18 @@ sidebar:
 
 Nora; sosyal ağ hizmetleri için optimize edilmiş bir Android, iOS ve masaüstü tarayıcısıdır.
 
-Orijinal hizmet web sitelerini korurken ayrı hesap depolama, engelleme listeleri, indirme araçları, URL temizleme ve CSS özelleştirme gibi yerel kolaylıklar ekler.
+Orijinal hizmet web sitelerini korurken ayrı hesap depolama, engelleme listeleri, indirme araçları, URL temizleme ve özel stiller ile betikler gibi yerel kolaylıklar ekler.
 
 ## Öne Çıkanlar
 
 - Reklam yok
 - Ayrı çerez depolama alanına sahip birden fazla hesap
+- [Akış](/tr/nora/feed/): birden fazla ağdaki hesapları tek bir zaman çizelgesinde takip etme
 - EasyList ve EasyPrivacy engelleme listesi desteği
 - Medya indirmeleri
 - Metin seçme ve yakınlaştırma
 - İzleme sorgu parametrelerini URL'lerden kaldırma
-- Özel CSS desteği
+- [Özel CSS ve JavaScript](/tr/nora/customization/)
 
 ## Platformlar
 
@@ -32,15 +33,20 @@ Orijinal hizmet web sitelerini korurken ayrı hesap depolama, engelleme listeler
 ## Desteklenen Ağlar
 
 - Bluesky
-- Facebook
+- Facebook ve Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Her birinde nelerin çalıştığını ve Nora'nın hangi bağlantıları açabildiğini görmek için [Desteklenen Hizmetler](/tr/nora/supported-services/) sayfasına bakın.
 
 ## İlk Çalıştırma
 
@@ -48,25 +54,9 @@ Mantıklı bir ilk kurulum şöyledir:
 
 1. En sık kullandığınız hizmeti açın.
 2. Giriş yapın ve web akışının Nora içinde normal şekilde çalıştığını doğrulayın.
-3. Hesaplar arasında sıkı bir ayrım istiyorsanız ek profiller oluşturun.
-4. Engelleme listelerini etkinleştirin ve önem verdiğiniz hizmetlerde medya indirme davranışını test edin.
-5. Özel CSS'yi yalnızca temel gezinme akışı kararlı hale geldikten sonra ekleyin.
-
-## Desteklenen Bağlantılar
-
-Uygulama, bu hizmetleri doğrudan açacak şekilde yapılandırılmıştır:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Hesaplar arasında sıkı bir ayrım istiyorsanız ek [profiller](/tr/nora/profiles/) oluşturun.
+4. Önem verdiğiniz hizmetlerde medya indirmeyi test edin. Reklam engelleme zaten açıktır.
+5. Özel stilleri yalnızca temel gezinme akışı kararlı hale geldikten sonra ekleyin.
 
 ## Nasıl Çalışır?
 

@@ -17,6 +17,9 @@ NouTube ietver vietējās pārvaldības funkcijas, kas nav atkarīgas no pieraks
 
 - Skatīšanās saraksta un mūzikas bibliotēkas pārvaldība bez pierakstīšanās
 - Skatīšanās vēstures pārvaldība bez pierakstīšanās
+- Abonementu un atskaņošanas sarakstu importēšana no Google Takeout
+
+Par to izmantošanu lasiet lapā [Bibliotēka un plūsmas](/lv/noutube/library/).
 
 ## Atklāšana un plūsmas
 

@@ -17,6 +17,9 @@ NouTube incluye funciones de gestión local que no dependen del inicio de sesió
 
 - Gestión de la lista de seguimiento y de la biblioteca de música sin iniciar sesión
 - Gestión del historial de reproducciones sin iniciar sesión
+- Importación de suscripciones y listas de reproducción desde Google Takeout
+
+Consulta [Biblioteca y feeds](/es/noutube/library/) para saber cómo usarlas.
 
 ## Descubrimiento y feeds
 

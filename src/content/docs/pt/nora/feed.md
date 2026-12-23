@@ -141,7 +141,7 @@ No Android e no iOS, é o sistema que decide quando são feitas as verificaçõe
 
 ## Utilizar as suas sessões
 
-A opção **Utilizar as minhas sessões**, em **Configurações globais do Feed**, está ativada por predefinição. Se tiver sessão iniciada no X, Instagram, Reddit ou Facebook num [perfil do Nora](/pt/nora/features/#isolamento-de-contas), o Feed utiliza essa conta para verificar as fontes da mesma rede. Assim, as atualizações são mais fiáveis, mas o site pode ver que contas segue.
+A opção **Utilizar as minhas sessões**, em **Configurações globais do Feed**, está ativada por predefinição. Se tiver sessão iniciada no X, Instagram, Reddit ou Facebook num [perfil do Nora](/pt/nora/profiles/), o Feed utiliza essa conta para verificar as fontes da mesma rede. Assim, as atualizações são mais fiáveis, mas o site pode ver que contas segue.
 
 Se tiver mais do que um perfil, pode escolher qual utilizar para cada rede. Desative **Utilizar as minhas sessões** para verificar tudo sem uma conta. O perfil anónimo nunca é utilizado.
 

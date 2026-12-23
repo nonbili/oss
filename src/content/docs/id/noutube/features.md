@@ -17,6 +17,9 @@ NouTube menyertakan fitur manajemen lokal yang tidak bergantung pada masuk (sign
 
 - Manajemen daftar tontonan dan pustaka musik tanpa login
 - Manajemen riwayat tontonan tanpa login
+- Impor langganan dan playlist dari Google Takeout
+
+Lihat [Pustaka dan Feed](/id/noutube/library/) untuk cara menggunakannya.
 
 ## Penemuan dan Feed
 

@@ -141,7 +141,7 @@ Trên Android và iOS, hệ thống quyết định thời điểm kiểm tra tr
 
 ## Dùng tài khoản đã đăng nhập
 
-**Dùng tài khoản đã đăng nhập của tôi** trong **Thiết lập Bảng tin chung** được bật theo mặc định. Nếu bạn đã đăng nhập vào X, Instagram, Reddit hoặc Facebook trong một [hồ sơ Nora](/vi/nora/features/#cô-lập-tài-khoản), Bảng tin sẽ dùng tài khoản đó để kiểm tra các nguồn trên cùng mạng. Cách này giúp cập nhật ổn định hơn, nhưng trang web có thể thấy bạn theo dõi những tài khoản nào.
+**Dùng tài khoản đã đăng nhập của tôi** trong **Thiết lập Bảng tin chung** được bật theo mặc định. Nếu bạn đã đăng nhập vào X, Instagram, Reddit hoặc Facebook trong một [hồ sơ Nora](/vi/nora/profiles/), Bảng tin sẽ dùng tài khoản đó để kiểm tra các nguồn trên cùng mạng. Cách này giúp cập nhật ổn định hơn, nhưng trang web có thể thấy bạn theo dõi những tài khoản nào.
 
 Nếu có nhiều hồ sơ, bạn có thể chọn hồ sơ dùng cho từng mạng. Tắt **Dùng tài khoản đã đăng nhập của tôi** để kiểm tra mọi thứ mà không dùng tài khoản. Hồ sơ ẩn danh không bao giờ được sử dụng.
 

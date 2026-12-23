@@ -10,7 +10,7 @@ NouTube has its own library, channel feeds, and watch history. You don't need to
 
 Open a video, channel, or playlist, then tap the star in the toolbar. In YouTube Music, you can save songs, artists, and playlists the same way. Tap the star again to remove the item.
 
-Open the library from the toolbar to see what you saved. YouTube and YouTube Music each show their own items. Use an item's **⋮** menu to put it in a folder with **Move to…**.
+Open the library from the toolbar to see what you saved. YouTube and YouTube Music each show their own items. Use an item's **⋮** menu to put it in a folder with **Move to**.
 
 ## Follow Channels
 

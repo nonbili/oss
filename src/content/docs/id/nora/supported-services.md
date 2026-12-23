@@ -4,42 +4,51 @@ description: Jejaring sosial yang dirancang untuk bekerja dengan Nora.
 sidebar:
   order: 4
 ---
-Nora ditujukan untuk penggunaan berbasis browser dari layanan jejaring sosial arus utama.
+Nora memiliki pintasan untuk jejaring berikut di halaman tab baru. Anda juga dapat membuka situs lain dengan memasukkan alamatnya.
 
-## Target yang Didokumentasikan
+## Yang Berfungsi di Setiap Jejaring
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Jejaring | Ikuti di Linimasa | Unduhan video | Sembunyikan permintaan masuk |
+| --- | --- | --- | --- |
+| Bluesky | Ya | | |
+| Facebook | Ya | Ya | Ya |
+| Facebook Messenger | | | |
+| Instagram | Ya | Ya | Ya |
+| LinkedIn | | | |
+| Mastodon | Ya | | |
+| Pinterest | | | |
+| Reddit | Ya | | |
+| Threads | Ya | | Ya |
+| TikTok | Ya | Ya | |
+| Tumblr | | | Ya |
+| VK | | | |
+| X | Ya | Ya | Ya |
+| Xueqiu | | | |
 
-## Target Deep Link
+Akun, pemblokiran iklan, zoom, serta gaya dan skrip kustom berfungsi di semua situs.
 
-Konfigurasi aplikasi saat ini secara eksplisit menangani host ini:
+Pinterest dan Xueqiu awalnya nonaktif. Aktifkan di **Pengaturan → Layanan**, tempat Anda juga dapat menyembunyikan jejaring yang tidak Anda gunakan. Mastodon tidak memiliki pintasan, jadi masukkan alamat server Anda.
+
+Pelajari lebih lanjut tentang [Linimasa](/id/nora/feed/), [menjelajah tanpa masuk](/id/nora/profiles/), dan [gaya kustom](/id/nora/customization/).
+
+## Buka Tautan di Nora
+
+Di Android, Nora dapat membuka tautan ke alamat berikut dari aplikasi lain:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` dan subdomainnya
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Perilaku Khusus Layanan
-
-Beberapa layanan memiliki penanganan khusus Nora tambahan untuk alur masuk, pemutaran, unduhan, atau penyesuaian tata letak. Saat ini, hal tersebut didokumentasikan untuk:
-
-- Instagram
-- X
-
-Itu tidak berarti layanan lain tidak didukung. Ini berarti banyak layanan berfungsi melalui fitur browser bersama Nora, sementara set yang lebih kecil mendapatkan perlakuan tambahan khusus situs.
+Jika tautan terbuka di tempat lain, izinkan Nora membuka tautan yang didukung di pengaturan aplikasi Android. Lihat [FAQ](/id/nora/faq/).

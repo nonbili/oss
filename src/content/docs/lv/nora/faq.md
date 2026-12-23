@@ -1,74 +1,48 @@
 ---
 title: BUJ
-description: Biežāk uzdotie jautājumi par Nora no GitHub problēmām.
+description: Atbildes uz biežāk uzdotajiem jautājumiem par Nora.
 sidebar:
   order: 9
 ---
-Šajā lapā ir apkopoti biežāk uzdotie lietotāju jautājumi no publiskā GitHub problēmu izsekotāja.
+## Vai Nora var atvērt Instagram vai Facebook saites no citām lietotnēm?
 
-## Vai Nora var tieši atvērt Instagram vai Facebook saites no citām lietotnēm?
+Jā, Android ierīcēs. Ja saites netiek atvērtas lietotnē Nora:
 
-Jā, tam ir paredzēts darboties. Uzturētājs norādīja, ka var būt nepieciešams:
+- Android lietotņu iestatījumos atveriet Nora lapu, izvēlieties `Open by default` un atļaujiet atbalstītās saites.
+- Ja tās joprojām atver oficiālā lietotne, izslēdziet tās atbalstītās saites vai atspējojiet vai atinstalējiet šo lietotni.
 
-- iespējot Android darbību `Open by default` lietotnei Nora;
-- atinstalēt vai atspējot oficiālo lietotni, ja tā turpina pārņemt tās pašas saites;
-- atjaunināt uz jaunāku Nora laidienu, ja dziļās saites atver lietotni, bet ne pieprasīto ierakstu.
+Skatiet [atbalstītās adreses](/lv/nora/supported-services/).
 
-Avots:
+## Kāpēc nevaru pierakstīties vietnē?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Dažas vietnes bloķē pierakstīšanos lietotnēs, īpaši ar Google kontu. Vispirms mēģiniet ar lietotājvārdu un paroli. Ja tas neizdodas, [pierakstieties ar sīkdatni](/lv/nora/profiles/), kas nokopēta no datora pārlūka.
 
-## Instagram neizdodas atvērt lietotnē Nora
+## Kā vienā vietnē izmantot divus kontus?
 
-Pašreizējā atvērtā problēma rāda, ka daži lietotāji joprojām saskaras ar Instagram kļūdas lapu pat pēc atkārtotas ielādes, datora vietnes režīma un WebView datu notīrīšanas. Tas nozīmē, ka apstiprināta labojuma vēl nav. Ja tas notiek jūsu ierīcē:
+Izveidojiet katram kontam savu profilu. Skatiet lapu [Profili un konti](/lv/nora/profiles/).
 
-- mēģiniet atkārtoti ielādēt;
-- mēģiniet datora vietnes režīmu;
-- notīriet Nora WebView datus;
-- ja joprojām neizdodas, pārbaudiet atjauninājumus vietnē GitHub vai pievienojiet savas ierīces informāciju problēmai.
+## Lapa nedarbojas pareizi vai neielādējas. Ko varu mēģināt?
 
-Avots:
+1. Ielādējiet lapu vēlreiz.
+2. **⋮** izvēlnē izslēdziet **Bloķēt reklāmas šajā vietnē**.
+3. Izslēdziet savus [pielāgotos stilus un skriptus](/lv/nora/customization/).
+4. **⋮** izvēlnē pārslēdzieties uz datora vietni.
+5. Notīriet vietnes datus, izvēloties **⋮ → Rīki → Vietnes dati → Notīrīt vietnes datus**. Tā jūs tiksiet izrakstīts no vietnes.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Daži lietotāji arī pēc šīm darbībām Instagram vietnē redz kļūdas lapu. Jaunumiem sekojiet [problēmā #147](https://github.com/nonbili/Nora/issues/147).
 
-## Multivide turpina atskaņoties pēc iziešanas no lietotnes
+## Kā lejupielādēt attēlus vai video?
 
-Par to tika ziņots saistībā ar Instagram audio, kas turpināja skanēt fonā bez noderīgām vadīklām. Uzturētājs atbildēja, ka tas tiks novērsts nākamajā laidienā, tāpēc vispirms atjauniniet Nora uz jaunāko versiju, kas pieejama jūsu veikalā vai laidienu kanālā.
+Lai redzētu lejupielādes opciju, turiet nospiestu attēlu. Nora var lejupielādēt video no Facebook, Instagram, TikTok un X. Android ierīcēs un datorā varat arī ielīmēt saiti sadaļā **⋮ → Rīki**.
 
-Avots:
+## Vai varu izmantot pārlūka paplašinājumus, piemēram, uBlock Origin vai Dark Reader?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Nē, bet Nora ir sava [reklāmu bloķēšana](/lv/nora/privacy/) un atbalsts [pielāgotiem stiliem un skriptiem](/lv/nora/customization/). Ja vēlaties atvērt sociālo tīklu vietnes savā pārlūkā ar tā paplašinājumiem, izmēģiniet [Nori](/lv/nori/), mūsu grāmatzīmju palaidēju.
 
-## Vai varu lejupielādēt attēlus vai video?
+## Vai varu ierobežot sociālajos tīklos pavadīto laiku?
 
-Jā, vismaz daļa no tā jau tiek atbalstīta:
-
-- ilgi nospiediet attēlu, lai parādītu lejupielādes izvēlni;
-- Facebook un Instagram Reel lejupielādes jau tika atbalstītas, kad šis jautājums tika apspriests;
-- X video lejupielādes atbalsts tika pievienots pēc tam.
-
-Avots:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Kāpēc neizdodas pierakstīties vietnē X?
-
-Diskusija problēmā liecina, ka parastajai pierakstīšanās metodei ar e-pastu/paroli vajadzētu darboties, savukārt Google pierakstīšanās WebView vidē prasīja papildu darbu. Uzturētājs vēlāk norādīja, ka versijā `v0.1.5` tika pievienota izvēlne `Inject cookie` kā pagaidu risinājums skartajiem lietotājiem.
-
-Avots:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Vai lietotnē Nora varu izmantot savus pārlūka paplašinājumus, piemēram, uBlock Origin vai Dark Reader?
-
-Ne tādā pašā veidā kā pilnā pārlūka profilā. Funkcijas pieprasījuma diskusijā uzturētājs norādīja lietotājiem uz Nora paša pielāgotā CSS atbalstu saskarnes izmaiņām, nevis solīja iebūvētu pārlūka paplašinājumu atbalstu.
-
-Avots:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+Jā. Atveriet **Iestatījumi → Lietošanas ierobežojumi**, iestatiet PIN un pievienojiet dienas ierobežojumu noteiktiem tīkliem vai visai lietotnei. Kad laiks ir beidzies, Nora tos bloķē līdz pusnaktij, ja vien neievadāt PIN.
 
 ## Kur ziņot par kļūdām vai pieprasīt funkcijas?
 
-Izmantojiet GitHub repozitoriju:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+Izmantojiet [GitHub problēmu sadaļu](https://github.com/nonbili/Nora/issues).

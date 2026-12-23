@@ -7,8 +7,11 @@ sidebar:
 ## Isolation des comptes
 
 - Plusieurs comptes avec stockage de cookies séparé
+- Session séparée facultative pour chaque site
+- Mode anonyme : masquez les invites de connexion et d'ouverture dans l'application sur Facebook, Instagram, Threads, Tumblr et X, et parcourez les publications et reels d'un profil Instagram sans compte
+- Recherchez des publications publiques sans vous connecter (via DuckDuckGo)
 
-C'est la principale caractéristique structurelle qui rend Nora utile pour les personnes ayant besoin d'une séparation nette entre leurs comptes personnels, professionnels, de créateur ou secondaires.
+Consultez [Profils et comptes](/fr/nora/profiles/) pour savoir comment les configurer.
 
 ## Flux
 
@@ -23,8 +26,10 @@ Consultez [Flux](/fr/nora/feed/) pour savoir comment le configurer.
 - Pas de publicité
 - Prise en charge des listes de blocage EasyList et EasyPrivacy
 - Nettoyage des paramètres de requête URL de suivi
-- Mode anonyme : masquez les invites de connexion et d'ouverture dans l'application sur Facebook, Instagram, Threads, Tumblr et X, et parcourez les publications et reels d'un profil Instagram sans compte
-- Recherchez des publications publiques sans vous connecter (via DuckDuckGo)
+- Protection contre les fuites d'IP WebRTC
+- Proxy HTTP et SOCKS sur Android et iOS
+
+Consultez [Confidentialité et blocage](/fr/nora/privacy/) pour voir les paramètres.
 
 ## Médias et Lecture
 
@@ -35,7 +40,24 @@ Consultez [Flux](/fr/nora/feed/) pour savoir comment le configurer.
 
 ## Personnalisation
 
-- Prise en charge du CSS personnalisé
+- Options pour masquer des éléments de Facebook, Reddit et X
+- CSS et JavaScript personnalisés pour n'importe quel site
+
+Consultez [Styles et scripts personnalisés](/fr/nora/customization/) pour voir des exemples.
+
+## Limites d'utilisation
+
+- Limites de temps quotidiennes pour certains réseaux ou pour toute l'application
+- Un code PIN pour modifier les limites ou débloquer Nora plus tôt
+
+Configurez-les dans **Paramètres → Limites d'utilisation**. Les limites sont réinitialisées à minuit.
+
+## Synchro et sauvegarde
+
+- Sauvegarde gratuite de vos paramètres, favoris, styles, scripts et sources du flux
+- Synchro payante facultative entre appareils
+
+Consultez [Synchro et sauvegarde](/fr/nora/sync/) pour savoir ce qui est inclus.
 
 ## Notes sur les plateformes
 

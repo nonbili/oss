@@ -7,8 +7,11 @@ sidebar:
 ## Isolamento dell'Account
 
 - Account multipli con archiviazione separata dei cookie
+- Sessione separata facoltativa per ogni sito
+- Modalità anonima: nascondi gli inviti ad accedere e ad aprire nell'app su Facebook, Instagram, Threads, Tumblr e X, e scorri i post e i reel di un profilo Instagram senza un account
+- Cerca post pubblici senza accedere (tramite DuckDuckGo)
 
-Questa è la principale caratteristica strutturale che rende Nora utile per le persone che necessitano di una netta separazione tra account personali, di lavoro, di creatore o usa e getta.
+Vedi [Profili e account](/it/nora/profiles/) per sapere come configurarli.
 
 ## Feed
 
@@ -23,8 +26,10 @@ Vedi [Feed](/it/nora/feed/) per sapere come configurarlo.
 - Nessuna pubblicità
 - Supporto per le liste di blocco EasyList e EasyPrivacy
 - Pulizia dei parametri di tracciamento negli URL
-- Modalità anonima: nascondi gli inviti ad accedere e ad aprire nell'app su Facebook, Instagram, Threads, Tumblr e X, e scorri i post e i reel di un profilo Instagram senza un account
-- Cerca post pubblici senza accedere (tramite DuckDuckGo)
+- Protezione dalle fughe di IP tramite WebRTC
+- Proxy HTTP e SOCKS su Android e iOS
+
+Vedi [Privacy e blocco](/it/nora/privacy/) per le impostazioni.
 
 ## Media e Lettura
 
@@ -35,7 +40,24 @@ Vedi [Feed](/it/nora/feed/) per sapere come configurarlo.
 
 ## Personalizzazione
 
-- Supporto CSS personalizzato
+- Interruttori per nascondere parti di Facebook, Reddit e X
+- CSS e JavaScript personalizzati per qualsiasi sito
+
+Vedi [Stili e script personalizzati](/it/nora/customization/) per alcuni esempi.
+
+## Limiti di Utilizzo
+
+- Limiti di tempo giornalieri per alcuni social network o per l'intera app
+- Un PIN per modificare i limiti o sbloccare Nora in anticipo
+
+Configurali in **Impostazioni → Limiti di utilizzo**. I limiti si azzerano a mezzanotte.
+
+## Sincronizzazione e Backup
+
+- Backup gratuito di impostazioni, segnalibri, stili, script e fonti di Feed
+- Sincronizzazione facoltativa a pagamento tra dispositivi
+
+Vedi [Sincronizzazione e backup](/it/nora/sync/) per sapere cosa è incluso.
 
 ## Note sulla Piattaforma
 

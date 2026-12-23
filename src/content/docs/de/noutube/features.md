@@ -17,6 +17,9 @@ NouTube umfasst lokale Verwaltungsfunktionen, die keine Anmeldung erfordern:
 
 - Verwaltung von Merkliste und Musikbibliothek ohne Login
 - Verwaltung des Wiedergabeverlaufs ohne Login
+- Import von Abos und Playlists aus Google Takeout
+
+Wie Sie diese Funktionen verwenden, erfahren Sie unter [Bibliothek und Feeds](/de/noutube/library/).
 
 ## Entdeckung und Feeds
 

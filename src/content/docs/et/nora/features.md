@@ -7,8 +7,11 @@ sidebar:
 ## Kontode eraldamine
 
 - Mitu kontot eraldi küpsiste salvestusruumiga
+- Soovi korral igal saidil eraldi sessioon
+- Anonüümne režiim: peida sisselogimise ja rakenduses avamise viibad Facebookis, Instagramis, Threadsis, Tumblris ja X-is ning keri Instagrami profiili postitusi ja reelse ilma kontota
+- Otsi avalikke postitusi sisse logimata (DuckDuckGo kaudu)
 
-See on peamine struktuurne omadus, mis muudab Nora kasulikuks inimestele, kes vajavad puhast eraldatust isiklike, töö-, looja- või ajutiste kontode vahel.
+Seadistamise kohta loe lehelt [Profiilid ja kontod](/et/nora/profiles/).
 
 ## Voog
 
@@ -23,8 +26,10 @@ Seadistamise kohta loe lehelt [Voog](/et/nora/feed/).
 - Reklaamivaba
 - EasyListi ja EasyPrivacy blokeerimisloendite tugi
 - Jälgivate URL-i päringuparameetrite puhastamine
-- Anonüümne režiim: peida sisselogimise ja rakenduses avamise viibad Facebookis, Instagramis, Threadsis, Tumblris ja X-is ning keri Instagrami profiili postitusi ja reelse ilma kontota
-- Otsi avalikke postitusi sisse logimata (DuckDuckGo kaudu)
+- Kaitse IP-aadressi lekkimise eest WebRTC kaudu
+- HTTP- ja SOCKS-proksiserver Androidis ja iOS-is
+
+Seadistuste kohta loe lehelt [Privaatsus ja blokeerimine](/et/nora/privacy/).
 
 ## Meedia ja lugemine
 
@@ -35,7 +40,24 @@ Seadistamise kohta loe lehelt [Voog](/et/nora/feed/).
 
 ## Kohandamine
 
-- Kohandatud CSS-i tugi
+- Lülitid Facebooki, Redditi ja X-i osade peitmiseks
+- Oma CSS ja JavaScript igale saidile
+
+Näiteid leiad lehelt [Kohandatud stiilid ja skriptid](/et/nora/customization/).
+
+## Kasutuspiirangud
+
+- Päevased ajapiirangud kindlatele võrgustikele või kogu rakendusele
+- PIN-kood piirangute muutmiseks või Nora varasemaks avamiseks
+
+Seadista need jaotises **Seadistused → Kasutuspiirangud**. Piirangud lähtestatakse keskööl.
+
+## Sünkroonimine ja varundus
+
+- Seadistuste, järjehoidjate, stiilide, skriptide ja voo allikate tasuta varundamine
+- Valikuline tasuline sünkroonimine seadmete vahel
+
+Mida see hõlmab, loe lehelt [Sünkroonimine ja varundus](/et/nora/sync/).
 
 ## Platvormi märkused
 

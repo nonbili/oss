@@ -4,42 +4,51 @@ description: Nora가 함께 작동하도록 설계된 소셜 네트워크.
 sidebar:
   order: 4
 ---
-Nora는 주요 소셜 네트워크 서비스의 브라우저 기반 사용을 목표로 합니다.
+Nora의 새 탭 페이지에는 다음 네트워크의 바로가기가 있습니다. 주소를 입력하면 다른 사이트도 열 수 있습니다.
 
-## 문서화된 대상 서비스
+## 네트워크별 지원 기능
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| 네트워크 | 피드에서 팔로우 | 동영상 다운로드 | 로그인 안내 숨기기 |
+| --- | --- | --- | --- |
+| Bluesky | 지원 | | |
+| Facebook | 지원 | 지원 | 지원 |
+| Facebook Messenger | | | |
+| Instagram | 지원 | 지원 | 지원 |
+| LinkedIn | | | |
+| Mastodon | 지원 | | |
+| Pinterest | | | |
+| Reddit | 지원 | | |
+| Threads | 지원 | | 지원 |
+| TikTok | 지원 | 지원 | |
+| Tumblr | | | 지원 |
+| VK | | | |
+| X | 지원 | 지원 | 지원 |
+| Xueqiu | | | |
 
-## 딥링크 대상 호스트
+계정, 광고 차단, 확대/축소, 사용자 지정 스타일 및 스크립트는 모든 사이트에서 작동합니다.
 
-현재 앱 구성은 다음 호스트를 명시적으로 처리합니다:
+Pinterest와 Xueqiu는 처음에 꺼져 있습니다. **설정 → 서비스**에서 켜세요. 사용하지 않는 네트워크도 여기에서 숨길 수 있습니다. Mastodon은 바로가기가 없으므로 서버 주소를 입력하세요.
+
+[피드](/ko/nora/feed/), [로그인 없이 둘러보기](/ko/nora/profiles/), [사용자 지정 스타일](/ko/nora/customization/)에 대해 자세히 알아보세요.
+
+## Nora에서 링크 열기
+
+Android에서는 다른 앱에 있는 다음 주소의 링크를 Nora로 열 수 있습니다.
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` 및 하위 도메인
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## 서비스별 동작
-
-일부 서비스에는 로그인 흐름, 재생, 다운로드 또는 레이아웃 조정을 위한 Nora 전용 추가 처리가 포함되어 있습니다. 현재 문서화된 서비스는 다음과 같습니다:
-
-- Instagram
-- X
-
-다른 서비스가 지원되지 않는다는 의미는 아닙니다. 많은 서비스가 Nora의 공용 브라우저 기능으로 작동하며, 일부 서비스에 추가적인 사이트별 처리가 적용됩니다.
+링크가 다른 곳에서 열리면 Android의 앱 설정에서 Nora가 지원되는 링크를 열도록 허용하세요. [FAQ](/ko/nora/faq/)를 참고하세요.

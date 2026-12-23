@@ -17,6 +17,9 @@ NouTube sisaldab kohalikke haldusfunktsioone, mis ei sõltu sisselogimisest:
 
 - Vaatamisloendi ja muusikateegi haldus ilma sisselogimiseta
 - Vaatamisajaloo haldus ilma sisselogimiseta
+- Tellimuste ja esitusloendite import Google Takeoutist
+
+Kasutamise kohta loe lehelt [Teek ja vood](/et/noutube/library/).
 
 ## Avastamine ja vood
 

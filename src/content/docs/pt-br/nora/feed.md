@@ -141,7 +141,7 @@ No Android e no iOS, é o sistema que decide quando as verificações em segundo
 
 ## Use seus logins
 
-A opção **Usar meus logins**, em **Configurações globais do Feed**, vem ativada por padrão. Se você fez login no X, Instagram, Reddit ou Facebook em um [perfil do Nora](/pt-br/nora/features/#isolamento-de-conta), o Feed usa essa conta para verificar as fontes da mesma rede. Assim as atualizações são mais confiáveis, mas o site pode ver quais contas você segue.
+A opção **Usar meus logins**, em **Configurações globais do Feed**, vem ativada por padrão. Se você fez login no X, Instagram, Reddit ou Facebook em um [perfil do Nora](/pt-br/nora/profiles/), o Feed usa essa conta para verificar as fontes da mesma rede. Assim as atualizações são mais confiáveis, mas o site pode ver quais contas você segue.
 
 Se você tiver mais de um perfil, pode escolher qual usar para cada rede. Desative **Usar meus logins** para verificar tudo sem uma conta. O perfil anônimo nunca é usado.
 

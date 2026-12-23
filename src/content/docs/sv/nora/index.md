@@ -11,17 +11,18 @@ sidebar:
 
 Nora är en webbläsare för Android, iOS och desktop optimerad för sociala nätverkstjänster.
 
-Den behåller de ursprungliga webbplatserna för tjänsterna samtidigt som den lägger till native bekvämligheter som separat kontolagring, blockeringslistor, nedladdningsverktyg, URL-rensning och CSS-anpassning.
+Den behåller de ursprungliga webbplatserna för tjänsterna samtidigt som den lägger till native bekvämligheter som separat kontolagring, blockeringslistor, nedladdningsverktyg, URL-rensning och egna stilar och skript.
 
 ## Höjdpunkter
 
 - Inga annonser
 - Flera konton med separat cookie-lagring
+- [Flöde](/sv/nora/feed/): följ konton från flera nätverk i en tidslinje
 - Stöd för blockeringslistorna EasyList och EasyPrivacy
 - Nedladdning av media
 - Markera text och zooma
 - Ta bort spårningsparametrar från URL:er
-- Stöd för anpassad CSS
+- [Egen CSS och JavaScript](/sv/nora/customization/)
 
 ## Plattformar
 
@@ -32,15 +33,20 @@ Den behåller de ursprungliga webbplatserna för tjänsterna samtidigt som den l
 ## Nätverk Som Stöds
 
 - Bluesky
-- Facebook
+- Facebook och Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Se [Tjänster som stöds](/sv/nora/supported-services/) för vad som fungerar på varje nätverk och vilka länkar Nora kan öppna.
 
 ## Första Körningen
 
@@ -48,25 +54,9 @@ En vettig första inställning är:
 
 1. Öppna den tjänst du använder oftast.
 2. Logga in och verifiera att webbflödet fungerar normalt inuti Nora.
-3. Skapa ytterligare profiler om du vill ha strikt separation mellan konton.
-4. Aktivera blockeringslistor och testa media-nedladdningsbeteende på de tjänster du bryr dig om.
-5. Lägg till anpassad CSS först efter att det grundläggande webbläsarflödet är stabilt.
-
-## Länkar Som Stöds
-
-Appen är konfigurerad för att öppna dessa tjänster direkt:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Skapa ytterligare [profiler](/sv/nora/profiles/) om du vill ha strikt separation mellan konton.
+4. Testa medianedladdning på de tjänster du bryr dig om. Annonsblockering är redan på.
+5. Lägg till egna stilar först efter att det grundläggande webbläsarflödet är stabilt.
 
 ## Hur Det Fungerar
 

@@ -11,17 +11,18 @@ sidebar:
 
 O Nora é um navegador para Android, iOS e computador otimizado para serviços de redes sociais.
 
-Mantém os sites originais dos serviços enquanto adiciona conveniências nativas como armazenamento de contas separado, listas de bloqueio, ferramentas de transferência, limpeza de URLs e personalização de CSS.
+Mantém os sites originais dos serviços enquanto adiciona conveniências nativas como armazenamento de contas separado, listas de bloqueio, ferramentas de transferência, limpeza de URLs e estilos e scripts personalizados.
 
 ## Destaques
 
 - Sem anúncios
 - Múltiplas contas com armazenamento de cookies separado
+- [Feed](/pt/nora/feed/): siga contas de várias redes numa única linha do tempo
 - Suporte às listas de bloqueio EasyList e EasyPrivacy
 - Transferências de multimédia
 - Selecionar texto e ampliar
 - Remover parâmetros de rastreamento dos URLs
-- Suporte para CSS personalizado
+- [CSS e JavaScript personalizados](/pt/nora/customization/)
 
 ## Plataformas
 
@@ -32,15 +33,20 @@ Mantém os sites originais dos serviços enquanto adiciona conveniências nativa
 ## Redes suportadas
 
 - Bluesky
-- Facebook
+- Facebook e Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Consulte [Serviços suportados](/pt/nora/supported-services/) para saber o que funciona em cada uma e que ligações o Nora consegue abrir.
 
 ## Primeira utilização
 
@@ -48,25 +54,9 @@ Uma configuração inicial sensata é:
 
 1. Abra o serviço que utiliza com mais frequência.
 2. Inicie sessão e verifique se o fluxo web funciona normalmente dentro do Nora.
-3. Crie perfis adicionais se pretender uma separação rigorosa entre contas.
-4. Ative as listas de bloqueio e teste o comportamento de transferência de multimédia nos serviços que lhe interessam.
-5. Adicione CSS personalizado apenas depois de o fluxo de navegação base estar estável.
-
-## Ligações suportadas
-
-A aplicação está configurada para abrir estes serviços diretamente:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Crie [perfis](/pt/nora/profiles/) adicionais se pretender uma separação rigorosa entre contas.
+4. Teste as transferências de multimédia nos serviços que lhe interessam. O bloqueio de anúncios já está ativado.
+5. Adicione estilos personalizados apenas depois de o fluxo de navegação base estar estável.
 
 ## Como funciona
 

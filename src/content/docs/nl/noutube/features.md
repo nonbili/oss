@@ -17,6 +17,9 @@ NouTube bevat lokale beheerfuncties die niet afhankelijk zijn van inloggen:
 
 - Beheer van kijklijst en muziekbibliotheek zonder inloggen
 - Beheer van kijkgeschiedenis zonder inloggen
+- Abonnementen en afspeellijsten importeren uit Google Takeout
+
+Zie [Bibliotheek en feeds](/nl/noutube/library/) om te lezen hoe je ze gebruikt.
 
 ## Ontdekken en feeds
 

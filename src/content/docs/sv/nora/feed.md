@@ -141,7 +141,7 @@ På Android och iOS bestämmer systemet när bakgrundskontroller körs, så inl�
 
 ## Använd dina inloggningar
 
-**Använd mina inloggningar** i **Globala flödesinställningar** är på som standard. Om du är inloggad på X, Instagram, Reddit eller Facebook i en [Nora-profil](/sv/nora/features/#kontoisolering) använder Flöde det kontot för att kontrollera källor på samma nätverk. Uppdateringarna blir mer tillförlitliga så, men webbplatsen kan se vilka konton du följer.
+**Använd mina inloggningar** i **Globala flödesinställningar** är på som standard. Om du är inloggad på X, Instagram, Reddit eller Facebook i en [Nora-profil](/sv/nora/profiles/) använder Flöde det kontot för att kontrollera källor på samma nätverk. Uppdateringarna blir mer tillförlitliga så, men webbplatsen kan se vilka konton du följer.
 
 Om du har mer än en profil kan du välja vilken som ska användas för varje nätverk. Stäng av **Använd mina inloggningar** för att kontrollera allt utan konto. Den anonyma profilen används aldrig.
 

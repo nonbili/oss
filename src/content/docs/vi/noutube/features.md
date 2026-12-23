@@ -17,6 +17,9 @@ NouTube bao gồm các tính năng quản lý cục bộ không phụ thuộc v�
 
 - Quản lý danh sách xem sau và thư viện nhạc không cần đăng nhập
 - Quản lý lịch sử xem không cần đăng nhập
+- Nhập kênh đăng ký và danh sách phát từ Google Takeout
+
+Xem [Thư viện và bảng tin](/vi/noutube/library/) để biết cách sử dụng.
 
 ## Khám phá và bảng tin
 

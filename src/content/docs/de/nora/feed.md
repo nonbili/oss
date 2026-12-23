@@ -141,7 +141,7 @@ Unter Android und iOS entscheidet das System, wann im Hintergrund geprüft wird.
 
 ## Eigene Anmeldungen verwenden
 
-**Meine Anmeldungen verwenden** in den **Globale Feed-Einstellungen** ist standardmäßig eingeschaltet. Wenn Sie in einem [Nora-Profil](/de/nora/features/#kontoisolierung) bei X, Instagram, Reddit oder Facebook angemeldet sind, prüft Feed Quellen im selben Netzwerk über dieses Konto. Aktualisierungen sind so zuverlässiger, aber die Website kann sehen, welchen Konten Sie folgen.
+**Meine Anmeldungen verwenden** in den **Globale Feed-Einstellungen** ist standardmäßig eingeschaltet. Wenn Sie in einem [Nora-Profil](/de/nora/profiles/) bei X, Instagram, Reddit oder Facebook angemeldet sind, prüft Feed Quellen im selben Netzwerk über dieses Konto. Aktualisierungen sind so zuverlässiger, aber die Website kann sehen, welchen Konten Sie folgen.
 
 Wenn Sie mehrere Profile haben, können Sie für jedes Netzwerk festlegen, welches verwendet wird. Schalten Sie **Meine Anmeldungen verwenden** aus, um alles ohne Konto zu prüfen. Das anonyme Profil wird nie verwendet.
 

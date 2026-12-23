@@ -11,17 +11,18 @@ sidebar:
 
 Nora ir Android, iOS un datora pārlūks, kas optimizēts sociālo tīklu pakalpojumiem.
 
-Tas saglabā sākotnējās pakalpojumu tīmekļa vietnes, vienlaikus pievienojot tādas ērtības kā atsevišķa kontu krātuve, bloķēšanas saraksti, lejupielādes rīki, URL tīrīšana un CSS pielāgošana.
+Tas saglabā sākotnējās pakalpojumu tīmekļa vietnes, vienlaikus pievienojot tādas ērtības kā atsevišķa kontu krātuve, bloķēšanas saraksti, lejupielādes rīki, URL tīrīšana un pielāgoti stili un skripti.
 
 ## Galvenās iezīmes
 
 - Bez reklāmām
 - Vairāki konti ar atsevišķu sīkfailu krātuvi
+- [Plūsma](/lv/nora/feed/): sekojiet kontiem no vairākiem tīkliem vienā hronikā
 - EasyList un EasyPrivacy bloķēšanas sarakstu atbalsts
 - Multivides lejupielādes
 - Teksta atlase un tālummaiņa
 - Izsekošanas vaicājuma parametru noņemšana no URL
-- Pielāgota CSS atbalsts
+- [Savs CSS un JavaScript](/lv/nora/customization/)
 
 ## Platformas
 
@@ -32,15 +33,20 @@ Tas saglabā sākotnējās pakalpojumu tīmekļa vietnes, vienlaikus pievienojot
 ## Atbalstītie tīkli
 
 - Bluesky
-- Facebook
+- Facebook un Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Lapā [Atbalstītie pakalpojumi](/lv/nora/supported-services/) skatiet, kas darbojas katrā no tiem un kuras saites Nora var atvērt.
 
 ## Pirmā palaišana
 
@@ -48,25 +54,9 @@ Saprātīga sākotnējā iestatīšana ir šāda:
 
 1. Atveriet pakalpojumu, kuru izmantojat visbiežāk.
 2. Pierakstieties un pārliecinieties, ka tīmekļa plūsma lietotnē Nora darbojas normāli.
-3. Izveidojiet papildu profilus, ja vēlaties stingru kontu nodalīšanu.
-4. Iespējojiet bloķēšanas sarakstus un pārbaudiet multivides lejupielādes darbību sev svarīgajos pakalpojumos.
-5. Pievienojiet pielāgotu CSS tikai pēc tam, kad pamata pārlūkošanas plūsma ir stabila.
-
-## Atbalstītās saites
-
-Lietotne ir konfigurēta šo pakalpojumu tiešai atvēršanai:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Izveidojiet papildu [profilus](/lv/nora/profiles/), ja vēlaties stingru kontu nodalīšanu.
+4. Pārbaudiet multivides lejupielādi sev svarīgajos pakalpojumos. Reklāmu bloķēšana jau ir ieslēgta.
+5. Pievienojiet pielāgotus stilus tikai pēc tam, kad pamata pārlūkošanas plūsma ir stabila.
 
 ## Kā tas darbojas
 

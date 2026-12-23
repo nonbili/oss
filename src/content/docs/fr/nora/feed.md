@@ -141,7 +141,7 @@ Sur Android et iOS, c'est le système qui décide du moment des vérifications e
 
 ## Utiliser vos identifiants
 
-L'option **Utiliser mes identifiants**, dans **Paramètres du flux global**, est activée par défaut. Si vous êtes connecté à X, Instagram, Reddit ou Facebook dans un [profil Nora](/fr/nora/features/#isolation-des-comptes), le flux utilise ce compte pour vérifier les sources du même réseau. Les mises à jour sont ainsi plus fiables, mais le site peut voir quels comptes vous suivez.
+L'option **Utiliser mes identifiants**, dans **Paramètres du flux global**, est activée par défaut. Si vous êtes connecté à X, Instagram, Reddit ou Facebook dans un [profil Nora](/fr/nora/profiles/), le flux utilise ce compte pour vérifier les sources du même réseau. Les mises à jour sont ainsi plus fiables, mais le site peut voir quels comptes vous suivez.
 
 Si vous avez plusieurs profils, vous pouvez choisir lequel utiliser pour chaque réseau. Désactivez **Utiliser mes identifiants** pour tout vérifier sans compte. Le profil anonyme n'est jamais utilisé.
 

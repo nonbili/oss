@@ -17,6 +17,9 @@ NouTube zawiera funkcje lokalnego zarządzania, które nie wymagają logowania:
 
 - Zarządzanie listą "do obejrzenia" i biblioteką muzyczną bez logowania
 - Zarządzanie historią oglądania bez logowania
+- Import subskrypcji i playlist z Google Takeout
+
+Jak z nich korzystać, przeczytasz na stronie [Biblioteka i kanały](/pl/noutube/library/).
 
 ## Odkrywanie i Kanały
 

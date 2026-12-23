@@ -11,17 +11,18 @@ sidebar:
 
 Nora is een browser voor Android, iOS en desktop, geoptimaliseerd voor sociale netwerkdiensten.
 
-De app behoudt de oorspronkelijke websites van de diensten en voegt daar native gemakken aan toe zoals gescheiden accountopslag, blokkeerlijsten, downloadtools, URL-opschoning en CSS-aanpassing.
+De app behoudt de oorspronkelijke websites van de diensten en voegt daar native gemakken aan toe zoals gescheiden accountopslag, blokkeerlijsten, downloadtools, URL-opschoning en eigen stijlen en scripts.
 
 ## Hoogtepunten
 
 - Geen advertenties
 - Meerdere accounts met gescheiden cookie-opslag
+- [Feed](/nl/nora/feed/): volg accounts van verschillende netwerken in één tijdlijn
 - Ondersteuning voor EasyList- en EasyPrivacy-blokkeerlijsten
 - Mediadownloads
 - Tekst selecteren en zoomen
 - Tracking-queryparameters uit URL's verwijderen
-- Ondersteuning voor aangepaste CSS
+- [Eigen CSS en JavaScript](/nl/nora/customization/)
 
 ## Platformen
 
@@ -32,15 +33,20 @@ De app behoudt de oorspronkelijke websites van de diensten en voegt daar native 
 ## Ondersteunde netwerken
 
 - Bluesky
-- Facebook
+- Facebook en Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Zie [Ondersteunde diensten](/nl/nora/supported-services/) om te lezen wat er per netwerk werkt en welke links Nora kan openen.
 
 ## Eerste gebruik
 
@@ -48,25 +54,9 @@ Een verstandige eerste configuratie is:
 
 1. Open de dienst die je het vaakst gebruikt.
 2. Log in en controleer of de webstroom normaal werkt in Nora.
-3. Maak extra profielen aan als je een strikte scheiding tussen accounts wilt.
-4. Schakel blokkeerlijsten in en test het downloaden van media op de diensten die je belangrijk vindt.
-5. Voeg pas aangepaste CSS toe nadat de standaard browse-ervaring stabiel is.
-
-## Ondersteunde links
-
-De app is geconfigureerd om deze diensten rechtstreeks te openen:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Maak extra [profielen](/nl/nora/profiles/) aan als je een strikte scheiding tussen accounts wilt.
+4. Test het downloaden van media op de diensten die je belangrijk vindt. Advertentieblokkering staat al aan.
+5. Voeg pas eigen stijlen toe nadat de standaard browse-ervaring stabiel is.
 
 ## Hoe het werkt
 

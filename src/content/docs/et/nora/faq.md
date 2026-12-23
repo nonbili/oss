@@ -1,74 +1,48 @@
 ---
 title: KKK
-description: Levinumad küsimused Nora kohta GitHubi probleemidest.
+description: Vastused levinud küsimustele Nora kohta.
 sidebar:
   order: 9
 ---
-See leht võtab kokku korduvad kasutajate küsimused avalikust GitHubi vigade jälgijast.
+## Kas Nora saab avada Instagrami või Facebooki linke teistest rakendustest?
 
-## Kas Nora saab avada Instagrami või Facebooki linke otse teistest rakendustest?
+Jah, Androidis. Kui lingid Noras ei avane:
 
-Jah, see on mõeldud töötama. Hooldaja märkis, et sul võib olla vaja:
+- Ava Androidi rakenduste seadetes Nora leht, vali `Open by default` ja luba toetatud lingid.
+- Kui ametlik rakendus avab need ikka, lülita selle toetatud lingid välja või keela või desinstalli see rakendus.
 
-- lubada Androidis Nora jaoks vaikimisi avamise (`Open by default`) käitumine
-- desinstallida või keelata ametlik rakendus, kui see jätkuvalt samu linke endale haarab
-- uuendada uuemale Nora väljalaskele, kui süvalingid avavad rakenduse, kuid mitte soovitud postitust
+Vaata [toetatud aadresse](/et/nora/supported-services/).
 
-Allikas:
+## Miks ma ei saa saidile sisse logida?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Mõni sait blokeerib rakendustes sisselogimise, eriti Google'i kontoga. Proovi esmalt kasutajanime ja salasõna. Kui see ei toimi, [logi sisse küpsisega](/et/nora/profiles/), mille oled kopeerinud töölauabrauserist.
 
-## Instagram ei avane Noras
+## Kuidas kasutada samal saidil kahte kontot?
 
-Praegu avatud probleem näitab, et mõned kasutajad jõuavad endiselt Instagrami vealehele isegi pärast uuesti laadimist, töölauasaidi režiimi proovimist ja WebView andmete tühjendamist. See tähendab, et kinnitatud parandust veel pole. Kui see juhtub sinu seadmes:
+Loo iga konto jaoks profiil. Vaata lehte [Profiilid ja kontod](/et/nora/profiles/).
 
-- proovi uuesti laadida
-- proovi töölauasaidi režiimi
-- tühjenda Nora WebView andmed
-- kui see ikka ebaõnnestub, vaata GitHubist uuendusi või lisa oma seadme andmed probleemi juurde
+## Leht on katki või ei laadi. Mida proovida?
 
-Allikas:
+1. Laadi leht uuesti.
+2. Lülita **⋮**-menüüs välja **Blokeeri selle saidi reklaamid**.
+3. Lülita välja oma [kohandatud stiilid ja skriptid](/et/nora/customization/).
+4. Lülitu **⋮**-menüüs töölauasaidile.
+5. Kustuta saidi andmed menüüst **⋮ → Tarvikud → Saidi andmed → Eemalda saidi andmed**. See logib sind saidilt välja.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Mõned inimesed näevad Instagramis ka pärast neid samme vealehte. Uudiseid leiad teemast [issue #147](https://github.com/nonbili/Nora/issues/147).
 
-## Meedia jätkab mängimist pärast rakendusest lahkumist
+## Kuidas pilte või videoid alla laadida?
 
-Sellest teatati Instagrami heli puhul, mis jätkas taustal mängimist ilma kasulike juhtnuppudeta. Hooldaja vastas, et see parandatakse järgmises väljalaskes, seega esimene asi on uuendada Nora uusimale versioonile, mis on saadaval sinu poes või väljalaskekanalis.
+Allalaadimise valiku nägemiseks vajuta pildile pikalt. Nora saab alla laadida videoid Facebookist, Instagramist, TikTokist ja X-ist. Androidis ja töölaual saad lingi kleepida ka menüüsse **⋮ → Tarvikud**.
 
-Allikas:
+## Kas ma saan kasutada brauserilaiendusi, nagu uBlock Origin või Dark Reader?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Ei, kuid Noral on oma [reklaamide blokeerimine](/et/nora/privacy/) ja see toetab [kohandatud stiile ja skripte](/et/nora/customization/). Kui soovid avada sotsiaalvõrgustike saite oma brauseris koos selle laiendustega, proovi meie järjehoidjate käivitit [Nori](/et/nori/).
 
-## Kas ma saan pilte või videoid alla laadida?
+## Kas ma saan piirata sotsiaalvõrgustikes veedetud aega?
 
-Jah, vähemalt osa sellest on juba toetatud:
-
-- vajuta pildile pikalt, et kuvada allalaadimismenüü
-- Facebooki ja Instagrami Reelside allalaadimised olid juba toetatud, kui probleemi arutati
-- X-i videote allalaadimise tugi lisati hiljem
-
-Allikas:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Miks X-i sisselogimine ebaõnnestub?
-
-Probleemi arutelu viitab sellele, et tavaline e-posti/parooliga sisselogimine pidi töötama, samas kui Google'i-põhine sisselogimine WebView's vajas lisatööd. Hooldaja ütles hiljem, et versioonis `v0.1.5` lisati mõjutatud kasutajatele lahendusena menüü `Inject cookie`.
-
-Allikas:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Kas ma saan Noras kasutada oma brauseri laiendusi, nagu uBlock Origin või Dark Reader?
-
-Mitte samal viisil nagu täisbrauseri profiilis. Funktsioonisoovi arutelus suunas hooldaja kasutajad kasutajaliidese muudatuste jaoks Nora enda kohandatud CSS-i toe poole, selle asemel et lubada manustatud brauserilaienduste tuge.
-
-Allikas:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+Jah. Ava **Seadistused → Kasutuspiirangud**, määra PIN-kood ja lisa päevane piirang kindlatele võrgustikele või kogu rakendusele. Kui aeg saab täis, blokeerib Nora need keskööni, kui sa just PIN-koodi ei sisesta.
 
 ## Kuhu peaksin vigadest teatama või funktsioone küsima?
 
-Kasuta GitHubi hoidlat:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+Kasuta [GitHubi probleemide lehte](https://github.com/nonbili/Nora/issues).

@@ -1,74 +1,48 @@
 ---
 title: FAQ
-description: GitHub 이슈에서 모아온 자주 묻는 Nora 질문.
+description: Nora에 대해 자주 묻는 질문과 답변.
 sidebar:
   order: 9
 ---
-이 페이지는 공개 GitHub 이슈 트래커에서 반복적으로 올라오는 사용자 질문을 요약합니다.
+## 다른 앱에 있는 Instagram이나 Facebook 링크를 Nora로 열 수 있나요?
 
-## 다른 앱에서 Instagram이나 Facebook 링크를 Nora로 바로 열 수 있나요?
+네, Android에서 가능합니다. 링크가 Nora에서 열리지 않으면 다음과 같이 하세요.
 
-네, 그렇게 작동하도록 설계되어 있습니다. 관리자에 따르면 다음 설정이 필요할 수 있습니다:
+- Android의 앱 설정에서 Nora 페이지를 열고 `Open by default`를 선택한 다음 지원되는 링크를 허용하세요.
+- 그래도 공식 앱에서 열리면 공식 앱의 지원되는 링크를 끄거나, 공식 앱을 비활성화하거나 제거하세요.
 
-- Android에서 Nora에 대해 `Open by default` 동작 활성화
-- 공식 앱이 계속 같은 링크를 가로챈다면 공식 앱을 제거하거나 비활성화
-- 딥링크가 앱은 열지만 요청한 게시물로 이동하지 않는다면 최신 Nora 릴리스로 업데이트
+[지원되는 주소](/ko/nora/supported-services/)를 참고하세요.
 
-출처:
+## 사이트에 로그인할 수 없는 이유는 무엇인가요?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+일부 사이트는 앱 안에서의 로그인을 차단하며, 특히 Google 계정을 사용할 때 그렇습니다. 먼저 사용자 이름과 비밀번호로 로그인해 보세요. 그래도 안 되면 데스크톱 브라우저에서 복사한 [쿠키로 로그인](/ko/nora/profiles/)하세요.
 
-## Nora 안에서 Instagram이 열리지 않습니다
+## 같은 사이트에서 계정 두 개를 사용하려면 어떻게 하나요?
 
-현재 열려 있는 이슈를 보면 새로고침, 데스크톱 사이트 모드, WebView 데이터 삭제를 시도한 후에도 일부 사용자가 여전히 Instagram 오류 페이지를 마주하는 경우가 있습니다. 아직 확정된 해결책은 없습니다. 기기에서 이 문제가 발생하면:
+계정마다 프로필을 만드세요. [프로필 및 계정](/ko/nora/profiles/)을 참고하세요.
 
-- 새로고침 시도
-- 데스크톱 사이트 모드 시도
-- Nora의 WebView 데이터 삭제
-- 그래도 해결되지 않으면 GitHub에서 업데이트를 확인하거나 해당 이슈에 기기 세부 정보를 추가하세요
+## 페이지가 깨지거나 로드되지 않습니다. 어떻게 해야 하나요?
 
-출처:
+1. 페이지를 새로고침하세요.
+2. **⋮** 메뉴에서 **이 사이트에서 광고 차단**을 끄세요.
+3. [사용자 지정 스타일 및 스크립트](/ko/nora/customization/)를 끄세요.
+4. **⋮** 메뉴에서 데스크톱 사이트로 전환하세요.
+5. **⋮ → 도구 → 사이트 데이터 → 사이트 데이터 삭제**로 사이트의 데이터를 지우세요. 그러면 해당 사이트에서 로그아웃됩니다.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+이 방법을 모두 시도한 뒤에도 Instagram에서 오류 페이지가 표시되는 경우가 있습니다. 새로운 소식은 [이슈 #147](https://github.com/nonbili/Nora/issues/147)에서 확인하세요.
 
-## 앱을 나간 뒤에도 미디어가 계속 재생됩니다
+## 이미지나 동영상은 어떻게 다운로드하나요?
 
-유용한 제어 수단 없이 백그라운드에서 Instagram 오디오가 계속 재생된다는 보고가 있었습니다. 관리자가 다음 릴리스에서 수정하겠다고 답변했으므로, 우선 스토어나 릴리스 채널에서 제공되는 최신 버전으로 Nora를 업데이트하세요.
+이미지를 길게 누르면 다운로드 옵션이 표시됩니다. 동영상은 Facebook, Instagram, TikTok, X에서 다운로드할 수 있습니다. Android와 데스크톱에서는 **⋮ → 도구**에 링크를 붙여넣을 수도 있습니다.
 
-출처:
+## uBlock Origin이나 Dark Reader 같은 브라우저 확장 프로그램을 사용할 수 있나요?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+아니요. 하지만 Nora에는 자체 [광고 차단](/ko/nora/privacy/) 기능이 있으며 [사용자 지정 스타일 및 스크립트](/ko/nora/customization/)를 지원합니다. 원래 쓰던 브라우저에서 확장 프로그램과 함께 소셜 사이트를 열고 싶다면 북마크 런처인 [Nori](/ko/nori/)를 사용해 보세요.
 
-## 이미지나 동영상을 다운로드할 수 있나요?
+## 소셜 네트워크 사용 시간을 제한할 수 있나요?
 
-네, 최소한 일부 기능은 이미 지원됩니다:
-
-- 이미지를 길게 눌러 다운로드 메뉴 표시
-- 해당 이슈가 논의될 당시 이미 Facebook 및 Instagram Reel 다운로드가 지원됨
-- 이후 X 동영상 다운로드 지원이 추가됨
-
-출처:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## X 로그인이 왜 실패하나요?
-
-이슈 논의에 따르면 일반 이메일/비밀번호 로그인은 작동할 것으로 예상되지만, WebView 내 Google 기반 로그인에는 추가 작업이 필요했습니다. 이후 관리자는 영향을 받는 사용자를 위한 우회 방법으로 `v0.1.5`에 `Inject cookie` 메뉴가 추가되었다고 안내했습니다.
-
-출처:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Nora 안에서 uBlock Origin이나 Dark Reader 같은 브라우저 확장 프로그램을 사용할 수 있나요?
-
-전체 브라우저 프로필과 동일한 방식으로는 사용할 수 없습니다. 기능 요청 논의에서 관리자는 내장 브라우저 확장 프로그램 지원을 약속하는 대신 UI 변경을 위해 Nora 자체의 사용자 지정 CSS 지원을 활용하도록 안내했습니다.
-
-출처:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+네. **설정 → 사용 시간 제한**을 열고 PIN을 설정한 다음, 특정 네트워크나 앱 전체에 일일 제한을 추가하세요. 제한 시간을 다 쓰면 PIN을 입력하지 않는 한 자정까지 차단됩니다.
 
 ## 버그를 제보하거나 기능을 요청하려면 어디로 가야 하나요?
 
-GitHub 저장소를 이용해 주세요:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+[GitHub 이슈](https://github.com/nonbili/Nora/issues)를 이용해 주세요.

@@ -1,35 +1,78 @@
 ---
 title: Nora
-description: Presentation de Nora
+description: Présentation de Nora et de son approche de la navigation sur les réseaux sociaux.
 sidebar:
   order: 1
 ---
 <div class="product-overview-header">
-  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />
-  <p class="product-overview-header__meta">Android, iOS et bureau</p>
+  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logo de Nora" />
+  <p class="product-overview-header__meta">Android, iOS et ordinateur</p>
 </div>
 
-Nora est un navigateur Android, iOS et bureau optimise pour les services sociaux.
+Nora est un navigateur pour Android, iOS et ordinateur, optimisé pour les réseaux sociaux.
 
-Il conserve les sites officiels tout en ajoutant la separation des comptes, les blocklists, les telechargements, le nettoyage des URL et la personnalisation CSS.
+Il conserve les sites web d'origine tout en ajoutant des fonctions natives pratiques : stockage séparé pour chaque compte, listes de blocage, outils de téléchargement, nettoyage des URL, et styles et scripts personnalisés.
 
-## Points cles
+## Points clés
 
-- Sans publicite
-- Plusieurs comptes avec cookies separes
-- Telechargement de medias
-- Personnalisation CSS
+- Pas de publicité
+- Plusieurs comptes avec stockage de cookies séparé
+- [Flux](/fr/nora/feed/) : suivez des comptes de plusieurs réseaux dans un seul fil
+- Prise en charge des listes de blocage EasyList et EasyPrivacy
+- Téléchargement de médias
+- Sélection de texte et zoom
+- Suppression des paramètres de suivi des URL
+- [CSS et JavaScript personnalisés](/fr/nora/customization/)
+
+## Plateformes
+
+- Android
+- iOS
+- Ordinateur
+
+## Réseaux pris en charge
+
+- Bluesky
+- Facebook et Facebook Messenger
+- Instagram
+- LinkedIn
+- Mastodon
+- Pinterest
+- Reddit
+- Threads
+- TikTok
+- Tumblr
+- VK
+- X
+- Xueqiu
+
+Consultez [Services pris en charge](/fr/nora/supported-services/) pour savoir ce qui fonctionne sur chacun et quels liens Nora peut ouvrir.
 
 ## Premiers pas
 
-1. Ouvrez d abord le service que vous utilisez le plus
-2. Connectez-vous et verifiez que la navigation fonctionne normalement
-3. Activez la separation des profils et les blocklists si necessaire
+Pour bien commencer :
+
+1. Ouvrez le service que vous utilisez le plus.
+2. Connectez-vous et vérifiez que le site fonctionne normalement dans Nora.
+3. Créez d'autres [profils](/fr/nora/profiles/) si vous voulez séparer strictement vos comptes.
+4. Testez le téléchargement de médias sur les services qui vous intéressent. Le blocage des publicités est déjà activé.
+5. N'ajoutez des styles personnalisés qu'une fois que la navigation de base fonctionne bien.
+
+## Fonctionnement
+
+Nora s'appuie sur les sites web des services au lieu de recréer un client natif pour chaque réseau.
+
+Vous retrouvez ainsi les sites que vous connaissez, et Nora peut y ajouter :
+
+- Le blocage des publicités
+- L'isolation des cookies entre les comptes
+- Le téléchargement de médias
+- Des améliorations propres à chaque service
 
 ## En savoir plus
 
-Releases, issues et mises a jour du projet :
+Pour les versions, le suivi des tickets et les nouvelles du projet, utilisez le dépôt GitHub :
 
-- [Nora](https://github.com/nonbili/Nora)
+- [nonbili/Nora](https://github.com/nonbili/Nora)
 
-Les telechargements et paquets se trouvent sur [Install](/fr/nora/install/).
+Poursuivez avec [Installation](/fr/nora/install/) pour trouver les liens de téléchargement et les paquets disponibles.

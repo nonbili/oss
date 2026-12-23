@@ -5,23 +5,24 @@ sidebar:
   order: 1
 ---
 <div class="product-overview-header">
-  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />
+  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logo di Nora" />
   <p class="product-overview-header__meta">Android, iOS e desktop</p>
 </div>
 
 Nora è un browser per Android, iOS e desktop ottimizzato per i servizi di social network.
 
-Mantiene i siti web originali del servizio aggiungendo comodità native come l'archiviazione separata degli account, liste di blocco, strumenti di download, pulizia degli URL e personalizzazione CSS.
+Mantiene i siti web originali del servizio aggiungendo comodità native come l'archiviazione separata degli account, liste di blocco, strumenti di download, pulizia degli URL e stili e script personalizzati.
 
 ## Punti salienti
 
 - Nessuna pubblicità
 - Account multipli con archiviazione separata dei cookie
+- [Feed](/it/nora/feed/): segui account di diversi social network in un'unica timeline
 - Supporto per le liste di blocco EasyList e EasyPrivacy
 - Download multimediali
 - Selezione del testo e zoom
 - Rimozione dei parametri di tracciamento dagli URL
-- Supporto CSS personalizzato
+- [CSS e JavaScript personalizzati](/it/nora/customization/)
 
 ## Piattaforme
 
@@ -32,15 +33,20 @@ Mantiene i siti web originali del servizio aggiungendo comodità native come l'a
 ## Network Supportati
 
 - Bluesky
-- Facebook
+- Facebook e Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Vedi [Servizi supportati](/it/nora/supported-services/) per sapere cosa funziona su ciascuno e quali link può aprire Nora.
 
 ## Primo Avvio
 
@@ -48,25 +54,9 @@ Una configurazione iniziale sensata è:
 
 1. Apri il servizio che utilizzi più spesso.
 2. Accedi e verifica che il flusso web funzioni normalmente all'interno di Nora.
-3. Crea profili aggiuntivi se desideri una separazione netta tra gli account.
-4. Abilita le liste di blocco e testa il comportamento dei download multimediali sui servizi che ti interessano.
-5. Aggiungi CSS personalizzato solo dopo che il flusso di navigazione di base è stabile.
-
-## Link Supportati
-
-L'app è configurata per aprire direttamente questi servizi:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Crea [profili](/it/nora/profiles/) aggiuntivi se desideri una separazione netta tra gli account.
+4. Prova i download multimediali sui servizi che ti interessano. Il blocco della pubblicità è già attivo.
+5. Aggiungi stili personalizzati solo dopo che il flusso di navigazione di base è stabile.
 
 ## Come Funziona
 

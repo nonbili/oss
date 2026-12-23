@@ -1,74 +1,48 @@
 ---
 title: FAQ
-description: Veelgestelde vragen over Nora uit GitHub-issues.
+description: Antwoorden op veelgestelde vragen over Nora.
 sidebar:
   order: 9
 ---
-Deze pagina vat terugkerende gebruikersvragen samen uit de openbare GitHub-issuetracker.
+## Kan Nora links van Instagram of Facebook uit andere apps openen?
 
-## Kan Nora Instagram- of Facebook-links rechtstreeks vanuit andere apps openen?
+Ja, op Android. Als links niet in Nora worden geopend:
 
-Ja, dat is de bedoeling. De beheerder gaf aan dat je mogelijk het volgende moet doen:
+- Open de pagina van Nora in de app-instellingen van Android, kies `Open by default` en sta de ondersteunde links toe.
+- Als de officiële app ze nog steeds opent, zet je de ondersteunde links van die app uit, of schakel je de app uit of verwijder je die.
 
-- de Android-instelling `Open by default` voor Nora inschakelen
-- de officiële app verwijderen of uitschakelen als die dezelfde links blijft opeisen
-- updaten naar een nieuwere Nora-release als deep links wel de app openen, maar niet het gevraagde bericht
+Zie de [ondersteunde adressen](/nl/nora/supported-services/).
 
-Bron:
+## Waarom kan ik niet inloggen op een site?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Sommige sites blokkeren inloggen binnen apps, vooral met een Google-account. Probeer eerst je gebruikersnaam en wachtwoord. Werkt dat niet, [log dan in met een cookie](/nl/nora/profiles/) die je uit een desktopbrowser hebt gekopieerd.
 
-## Instagram opent niet in Nora
+## Hoe gebruik ik twee accounts op dezelfde site?
 
-Een huidig openstaand issue laat zien dat sommige gebruikers nog steeds een foutpagina van Instagram krijgen, zelfs na het opnieuw laden, inschakelen van de desktopsite-modus en wissen van webview-gegevens. Dat betekent dat er nog geen bevestigde oplossing is. Als dit op jouw apparaat gebeurt:
+Maak voor elk account een profiel. Zie [Profielen en accounts](/nl/nora/profiles/).
 
-- probeer de pagina opnieuw te laden
-- probeer de desktopsite-modus
-- wis de webview-gegevens van Nora
-- als het nog steeds mislukt, controleer GitHub op updates of voeg je apparaatgegevens toe aan het issue
+## Een pagina werkt niet goed of laadt niet. Wat kan ik proberen?
 
-Bron:
+1. Laad de pagina opnieuw.
+2. Zet **Advertenties blokkeren op deze site** uit in het **⋮**-menu.
+3. Zet je [eigen stijlen en scripts](/nl/nora/customization/) uit.
+4. Schakel in het **⋮**-menu over naar de desktopsite.
+5. Wis de gegevens van de site via **⋮ → Hulpmiddelen → Sitegegevens → Sitegegevens wissen**. Hiermee word je uitgelogd op de site.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Sommige mensen zien op Instagram ook na deze stappen nog een foutpagina. Volg [issue #147](https://github.com/nonbili/Nora/issues/147) voor updates.
 
-## Media blijft afspelen nadat ik de app verlaat
+## Hoe download ik afbeeldingen of video's?
 
-Dit werd gemeld voor Instagram-audio die op de achtergrond bleef doorspelen zonder bruikbare bediening. De beheerder antwoordde dat dit in de volgende release zou worden opgelost, dus het eerste wat je moet doen is Nora updaten naar de nieuwste versie die beschikbaar is in je appwinkel of releasekanaal.
+Houd een afbeelding ingedrukt om de downloadoptie te zien. Nora kan video's downloaden van Facebook, Instagram, TikTok en X. Op Android en desktop kun je ook een link plakken in **⋮ → Hulpmiddelen**.
 
-Bron:
+## Kan ik browserextensies zoals uBlock Origin of Dark Reader gebruiken?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Nee, maar Nora heeft een eigen [advertentieblokkering](/nl/nora/privacy/) en ondersteunt [eigen stijlen en scripts](/nl/nora/customization/). Wil je sociale sites openen in je eigen browser, met de extensies daarvan? Probeer dan [Nori](/nl/nori/), onze bladwijzerlauncher.
 
-## Kan ik afbeeldingen of video's downloaden?
+## Kan ik beperken hoeveel tijd ik op sociale netwerken doorbreng?
 
-Ja, in ieder geval een deel hiervan wordt al ondersteund:
-
-- houd een afbeelding lang ingedrukt om het downloadmenu te tonen
-- downloads van Facebook- en Instagram-Reels werden al ondersteund toen het issue werd besproken
-- ondersteuning voor het downloaden van X-video's is daarna toegevoegd
-
-Bron:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Waarom mislukt het inloggen bij X?
-
-De discussie bij het issue suggereert dat normaal inloggen met e-mail/wachtwoord naar verwachting werkte, terwijl inloggen via Google in een webview extra werk vereiste. De beheerder meldde later dat er in `v0.1.5` een menu `Inject cookie` is toegevoegd als tijdelijke oplossing voor getroffen gebruikers.
-
-Bron:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Kan ik browserextensies zoals uBlock Origin of Dark Reader gebruiken in Nora?
-
-Niet op dezelfde manier als in een volledig browserprofiel. In de discussie over het functieverzoek verwees de beheerder gebruikers naar de eigen ondersteuning voor aangepaste CSS van Nora voor UI-aanpassingen, in plaats van ondersteuning voor ingebedde browserextensies te beloven.
-
-Bron:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+Ja. Open **Instellingen → Gebruikslimieten**, stel een PIN in en voeg een daglimiet toe voor bepaalde netwerken of de hele app. Als de tijd om is, blokkeert Nora ze tot middernacht, tenzij je de PIN invoert.
 
 ## Waar kan ik bugs melden of functies aanvragen?
 
-Gebruik de GitHub-repository:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+Gebruik [GitHub-issues](https://github.com/nonbili/Nora/issues).

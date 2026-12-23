@@ -7,8 +7,11 @@ sidebar:
 ## Cô lập tài khoản
 
 - Nhiều tài khoản với bộ nhớ cookie tách biệt
+- Tùy chọn dùng phiên riêng cho từng trang web
+- Chế độ ẩn danh: ẩn lời nhắc đăng nhập và mở trong ứng dụng trên Facebook, Instagram, Threads, Tumblr và X, đồng thời cuộn xem bài viết và reels trên trang cá nhân Instagram mà không cần tài khoản
+- Tìm kiếm bài viết công khai không cần đăng nhập (qua DuckDuckGo)
 
-Đây là tính năng cấu trúc chính giúp Nora hữu ích cho những người cần tách biệt rõ ràng giữa tài khoản cá nhân, công việc, nhà sáng tạo hoặc tài khoản phụ.
+Xem [Hồ sơ và tài khoản](/vi/nora/profiles/) để biết cách thiết lập.
 
 ## Bảng tin
 
@@ -23,8 +26,10 @@ Xem [Bảng tin](/vi/nora/feed/) để biết cách thiết lập.
 - Không quảng cáo
 - Hỗ trợ danh sách chặn EasyList và EasyPrivacy
 - Dọn dẹp tham số truy vấn URL theo dõi
-- Chế độ ẩn danh: ẩn lời nhắc đăng nhập và mở trong ứng dụng trên Facebook, Instagram, Threads, Tumblr và X, đồng thời cuộn xem bài viết và reels trên trang cá nhân Instagram mà không cần tài khoản
-- Tìm kiếm bài viết công khai không cần đăng nhập (qua DuckDuckGo)
+- Chống rò rỉ IP qua WebRTC
+- Proxy HTTP và SOCKS trên Android và iOS
+
+Xem [Quyền riêng tư và chặn](/vi/nora/privacy/) để biết các thiết lập.
 
 ## Phương tiện và đọc nội dung
 
@@ -35,7 +40,24 @@ Xem [Bảng tin](/vi/nora/feed/) để biết cách thiết lập.
 
 ## Tùy chỉnh
 
-- Hỗ trợ CSS tùy chỉnh
+- Công tắc để ẩn bớt các phần của Facebook, Reddit và X
+- CSS và JavaScript tùy chỉnh cho mọi trang web
+
+Xem [Kiểu và script tùy chỉnh](/vi/nora/customization/) để biết ví dụ.
+
+## Giới hạn sử dụng
+
+- Giới hạn thời gian hằng ngày cho một số mạng nhất định hoặc toàn bộ ứng dụng
+- Mã PIN để thay đổi giới hạn hoặc mở khóa Nora sớm
+
+Thiết lập trong **Thiết lập → Giới hạn sử dụng**. Giới hạn được đặt lại vào nửa đêm.
+
+## Đồng bộ và sao lưu
+
+- Sao lưu miễn phí thiết lập, dấu trang, kiểu, script và nguồn Bảng tin của bạn
+- Đồng bộ trả phí tùy chọn giữa các thiết bị
+
+Xem [Đồng bộ và sao lưu](/vi/nora/sync/) để biết những gì được bao gồm.
 
 ## Ghi chú nền tảng
 

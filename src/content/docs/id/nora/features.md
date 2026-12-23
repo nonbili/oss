@@ -7,8 +7,11 @@ sidebar:
 ## Isolasi Akun
 
 - Beberapa akun dengan penyimpanan cookie terpisah
+- Sesi terpisah opsional untuk setiap situs
+- Mode anonim: sembunyikan ajakan masuk dan buka-di-aplikasi di Facebook, Instagram, Threads, Tumblr, dan X, serta gulir postingan dan reel profil Instagram tanpa akun
+- Cari postingan publik tanpa masuk (melalui DuckDuckGo)
 
-Ini adalah fitur struktural utama yang membuat Nora berguna bagi orang yang membutuhkan pemisahan bersih antara akun pribadi, pekerjaan, kreator, atau anonim.
+Lihat [Profil dan Akun](/id/nora/profiles/) untuk cara menyiapkannya.
 
 ## Linimasa
 
@@ -23,8 +26,10 @@ Lihat [Linimasa](/id/nora/feed/) untuk cara menyiapkannya.
 - Tanpa iklan
 - Dukungan blocklist EasyList dan EasyPrivacy
 - Pembersihan parameter kueri URL pelacakan
-- Mode anonim: sembunyikan ajakan masuk dan buka-di-aplikasi di Facebook, Instagram, Threads, Tumblr, dan X, serta gulir postingan dan reel profil Instagram tanpa akun
-- Cari postingan publik tanpa masuk (melalui DuckDuckGo)
+- Perlindungan kebocoran IP WebRTC
+- Proksi HTTP dan SOCKS di Android dan iOS
+
+Lihat [Privasi dan Pemblokiran](/id/nora/privacy/) untuk pengaturannya.
 
 ## Media dan Membaca
 
@@ -35,7 +40,24 @@ Lihat [Linimasa](/id/nora/feed/) untuk cara menyiapkannya.
 
 ## Kustomisasi
 
-- Dukungan CSS kustom
+- Sakelar untuk menyembunyikan bagian tertentu dari Facebook, Reddit, dan X
+- CSS dan JavaScript kustom untuk situs mana pun
+
+Lihat [Gaya dan Skrip Kustom](/id/nora/customization/) untuk contohnya.
+
+## Batas Penggunaan
+
+- Batas waktu harian untuk jejaring tertentu atau seluruh aplikasi
+- PIN untuk mengubah batas atau membuka kunci Nora lebih awal
+
+Atur di **Pengaturan → Batas penggunaan**. Batas direset pada tengah malam.
+
+## Sinkronisasi dan Cadangan
+
+- Cadangan gratis untuk pengaturan, bookmark, gaya, skrip, dan sumber Linimasa Anda
+- Sinkronisasi berbayar opsional antarperangkat
+
+Lihat [Sinkronisasi dan Cadangan](/id/nora/sync/) untuk mengetahui apa saja yang disertakan.
 
 ## Catatan Platform
 

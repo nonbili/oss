@@ -17,6 +17,9 @@ O NouTube inclui recursos de gerenciamento local que não dependem de login:
 
 - Gerenciamento de lista de reprodução e biblioteca de música sem login
 - Gerenciamento de histórico de visualização sem login
+- Importação de inscrições e playlists do Google Takeout
+
+Consulte [Biblioteca e feeds](/pt-br/noutube/library/) para saber como usá-los.
 
 ## Descoberta e Feeds
 

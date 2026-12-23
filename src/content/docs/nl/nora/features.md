@@ -7,8 +7,11 @@ sidebar:
 ## Accountisolatie
 
 - Meerdere accounts met gescheiden cookie-opslag
+- Desgewenst een aparte sessie voor elke site
+- Anonieme modus: verberg meldingen om in te loggen of de app te openen op Facebook, Instagram, Threads, Tumblr en X, en scrol door berichten en reels van een Instagram-profiel zonder account
+- Openbare berichten doorzoeken zonder in te loggen (via DuckDuckGo)
 
-Dit is de belangrijkste structurele functie die Nora nuttig maakt voor mensen die een strikte scheiding nodig hebben tussen privé-, werk-, maker- of wegwerpaccounts.
+Zie [Profielen en accounts](/nl/nora/profiles/) om te lezen hoe je dit instelt.
 
 ## Feed
 
@@ -23,8 +26,10 @@ Zie [Feed](/nl/nora/feed/) om te lezen hoe je dit instelt.
 - Geen advertenties
 - Ondersteuning voor EasyList- en EasyPrivacy-blokkeerlijsten
 - Opschoning van tracking-queryparameters in URL's
-- Anonieme modus: verberg meldingen om in te loggen of de app te openen op Facebook, Instagram, Threads, Tumblr en X, en scrol door berichten en reels van een Instagram-profiel zonder account
-- Openbare berichten doorzoeken zonder in te loggen (via DuckDuckGo)
+- Bescherming tegen IP-lekken via WebRTC
+- HTTP- en SOCKS-proxy op Android en iOS
+
+Zie [Privacy en blokkering](/nl/nora/privacy/) voor de instellingen.
 
 ## Media en lezen
 
@@ -35,7 +40,24 @@ Zie [Feed](/nl/nora/feed/) om te lezen hoe je dit instelt.
 
 ## Aanpassing
 
-- Ondersteuning voor aangepaste CSS
+- Schakelaars om onderdelen van Facebook, Reddit en X te verbergen
+- Eigen CSS en JavaScript voor elke site
+
+Zie [Eigen stijlen en scripts](/nl/nora/customization/) voor voorbeelden.
+
+## Gebruikslimieten
+
+- Dagelijkse tijdslimieten voor bepaalde netwerken of de hele app
+- Een PIN om limieten te wijzigen of Nora eerder te ontgrendelen
+
+Je stelt ze in via **Instellingen → Gebruikslimieten**. De limieten worden om middernacht gereset.
+
+## Synchronisatie en back-up
+
+- Gratis back-up van je instellingen, bladwijzers, stijlen, scripts en feedbronnen
+- Optionele betaalde synchronisatie tussen apparaten
+
+Zie [Synchronisatie en back-up](/nl/nora/sync/) om te lezen wat er wordt meegenomen.
 
 ## Platformopmerkingen
 

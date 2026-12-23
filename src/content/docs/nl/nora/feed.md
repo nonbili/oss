@@ -141,7 +141,7 @@ Op Android en iOS bepaalt het systeem wanneer er op de achtergrond wordt gecontr
 
 ## Je eigen logins gebruiken
 
-**Mijn logins gebruiken** in **Algemene feedinstellingen** staat standaard aan. Ben je in een [Nora-profiel](/nl/nora/features/#accountisolatie) ingelogd bij X, Instagram, Reddit of Facebook, dan gebruikt Feed dat account om bronnen op hetzelfde netwerk te controleren. Updates zijn zo betrouwbaarder, maar de site kan wel zien welke accounts je volgt.
+**Mijn logins gebruiken** in **Algemene feedinstellingen** staat standaard aan. Ben je in een [Nora-profiel](/nl/nora/profiles/) ingelogd bij X, Instagram, Reddit of Facebook, dan gebruikt Feed dat account om bronnen op hetzelfde netwerk te controleren. Updates zijn zo betrouwbaarder, maar de site kan wel zien welke accounts je volgt.
 
 Heb je meer dan één profiel, dan kun je per netwerk kiezen welk profiel wordt gebruikt. Zet **Mijn logins gebruiken** uit om alles zonder account te controleren. Het anonieme profiel wordt nooit gebruikt.
 

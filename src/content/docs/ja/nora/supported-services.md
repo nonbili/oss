@@ -4,42 +4,51 @@ description: Nora が対応しているソーシャルネットワーク。
 sidebar:
   order: 4
 ---
-Nora は、主要なソーシャルネットワークサービスのブラウザベースでの利用を目的としています。
+新しいタブページには、次のネットワークのショートカットがあります。アドレスを入力すれば、他のサイトも開けます。
 
-## 文書化されたターゲット
+## ネットワークごとの対応機能
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| ネットワーク | フィードでフォロー | 動画のダウンロード | ログイン案内を非表示 |
+| --- | --- | --- | --- |
+| Bluesky | 対応 | | |
+| Facebook | 対応 | 対応 | 対応 |
+| Facebook Messenger | | | |
+| Instagram | 対応 | 対応 | 対応 |
+| LinkedIn | | | |
+| Mastodon | 対応 | | |
+| Pinterest | | | |
+| Reddit | 対応 | | |
+| Threads | 対応 | | 対応 |
+| TikTok | 対応 | 対応 | |
+| Tumblr | | | 対応 |
+| VK | | | |
+| X | 対応 | 対応 | 対応 |
+| Xueqiu | | | |
 
-## ディープリンクのターゲット
+アカウント、広告ブロック、ズーム、カスタムスタイルとスクリプトは、すべてのサイトで使えます。
 
-現在のアプリ設定では、以下のホストを明示的に処理します：
+Pinterest と Xueqiu は最初はオフになっています。**設定 → サービス** でオンにしてください。使わないネットワークもここで非表示にできます。Mastodon にはショートカットがないため、サーバーのアドレスを入力してください。
+
+詳しくは、[フィード](/ja/nora/feed/)、[ログインせずに閲覧する方法](/ja/nora/profiles/)、[カスタムスタイル](/ja/nora/customization/)をご覧ください。
+
+## リンクを Nora で開く
+
+Android では、他のアプリにある次のアドレスへのリンクを Nora で開けます。
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` とそのサブドメイン
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## サービス固有の動作
-
-一部のサービスでは、ログインフロー、再生、ダウンロード、またはレイアウト調整のために、Nora 固有の追加処理が行われます。現時点では、以下のサービスについて文書化されています：
-
-- Instagram
-- X
-
-これは、他のサービスがサポートされていないことを意味するものではありません。多くのサービスは Nora の共通ブラウザ機能を通じて動作しますが、一部のサービスにはサイト固有の追加処理が行われることを意味します。
+リンクが別の場所で開く場合は、Android のアプリ設定で、Nora が対応リンクを開くことを許可してください。[よくある質問](/ja/nora/faq/)もご覧ください。

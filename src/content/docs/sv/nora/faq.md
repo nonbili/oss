@@ -1,74 +1,48 @@
 ---
-title: Vanliga frågor (FAQ)
-description: Vanliga frågor om Nora hämtade från GitHub-ärenden.
+title: Vanliga frågor
+description: Svar på vanliga frågor om Nora.
 sidebar:
   order: 9
 ---
-Denna sida sammanfattar återkommande användarfrågor från det offentliga GitHub-ärendesystemet.
+## Kan Nora öppna Instagram- eller Facebook-länkar från andra appar?
 
-## Kan Nora öppna Instagram- eller Facebook-länkar direkt från andra appar?
+Ja, på Android. Om länkar inte öppnas i Nora:
 
-Ja, det är tanken. Utvecklaren sa att du kan behöva:
+- Öppna Noras sida i Androids appinställningar, välj `Open by default` och tillåt de länkar som stöds.
+- Om den officiella appen fortfarande öppnar dem stänger du av dess länkar som stöds, eller inaktiverar eller avinstallerar appen.
 
-- aktivera Androids `Öppna som standard`-beteende för Nora
-- avinstallera eller inaktivera den officiella appen om den fortsätter att ta över samma länkar
-- uppdatera till en nyare Nora-release om deep links öppnar appen men inte det begärda inlägget
+Se [vilka adresser som stöds](/sv/nora/supported-services/).
 
-Källa:
+## Varför kan jag inte logga in på en webbplats?
 
-- [Ärende #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Vissa webbplatser blockerar inloggning inuti appar, särskilt med ett Google-konto. Prova först med användarnamn och lösenord. Om det inte fungerar kan du [logga in med en kaka](/sv/nora/profiles/) som du kopierat från en webbläsare på datorn.
 
-## Instagram går inte att öppna inuti Nora
+## Hur använder jag två konton på samma webbplats?
 
-Ett pågående öppet ärende visar att vissa användare fortfarande möts av en Instagram-felisida även efter att ha försökt ladda om, använda skrivbordsläge och rensa webview-data. Det betyder att det inte finns någon bekräftad lösning än. Om detta händer på din enhet:
+Skapa en profil för varje konto. Se [Profiler och konton](/sv/nora/profiles/).
 
-- försök ladda om
-- försök använda skrivbordsläge
-- rensa Noras webview-data
-- om det fortfarande misslyckas, kontrollera GitHub för uppdateringar eller lägg till dina enhetsuppgifter i ärendet
+## En sida är trasig eller läses inte in. Vad kan jag prova?
 
-Källa:
+1. Läs in sidan igen.
+2. Stäng av **Blockera annonser på den här webbplatsen** i **⋮**-menyn.
+3. Stäng av dina [egna stilar och skript](/sv/nora/customization/).
+4. Växla till datorversionen av webbplatsen i **⋮**-menyn.
+5. Rensa webbplatsens data med **⋮ → Verktyg → Webbplatsdata → Rensa webbplatsdata**. Då loggas du ut från webbplatsen.
 
-- [Ärende #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Vissa ser fortfarande en felsida på Instagram efter de här stegen. Följ [ärende #147](https://github.com/nonbili/Nora/issues/147) för uppdateringar.
 
-## Media fortsätter spelas efter att jag lämnat appen
+## Hur laddar jag ned bilder eller videor?
 
-Detta rapporterades för Instagram-ljud som fortsatte i bakgrunden utan användbara kontroller. Utvecklaren svarade att det skulle åtgärdas i nästa release, så det första du bör göra är att uppdatera Nora till den senaste versionen som finns tillgänglig i din butik eller releasekanal.
+Håll fingret på en bild för att se nedladdningsalternativet. Nora kan ladda ned videor från Facebook, Instagram, TikTok och X. På Android och datorn kan du också klistra in en länk i **⋮ → Verktyg**.
 
-Källa:
+## Kan jag använda webbläsartillägg som uBlock Origin eller Dark Reader?
 
-- [Ärende #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Nej, men Nora har egen [annonsblockering](/sv/nora/privacy/) och stöder [egna stilar och skript](/sv/nora/customization/). Om du vill öppna sociala webbplatser i din egen webbläsare med dess tillägg kan du prova [Nori](/sv/nori/), vår bokmärkesstartare.
 
-## Kan jag ladda ner bilder eller videor?
+## Kan jag begränsa hur mycket tid jag lägger på sociala nätverk?
 
-Ja, åtminstone en del av detta stöds redan:
+Ja. Öppna **Inställningar → Användningsgränser**, skapa en PIN-kod och lägg till en daglig gräns för vissa nätverk eller hela appen. När tiden är slut blockerar Nora dem till midnatt om du inte anger PIN-koden.
 
-- tryck länge på en bild för att visa nedladdningsmenyn
-- nedladdning av Facebook- och Instagram Reels stöddes redan när ärendet diskuterades
-- stöd för videonedladdning från X lades till efteråt
+## Var rapporterar jag fel eller önskar funktioner?
 
-Källa:
-
-- [Ärende #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Varför misslyckas inloggning på X?
-
-Diskussionen i ärendet tyder på att vanlig inloggning med e-post/lösenord förväntades fungera, medan Google-baserad inloggning i en webview behövde extra arbete. Utvecklaren sa senare att en `Inject cookie`-meny lades till i `v0.1.5` som en tillfällig lösning för drabbade användare.
-
-Källa:
-
-- [Ärende #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Kan jag använda min webbläsares tillägg som uBlock Origin eller Dark Reader inuti Nora?
-
-Inte på samma sätt som i en fullständig webbläsarprofil. I diskussionen om funktionsförfrågan hänvisade utvecklaren användare till Noras eget stöd för anpassad CSS för UI-ändringar istället för att lova stöd för inbyggda webbläsartillägg.
-
-Källa:
-
-- [Ärende #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
-
-## Var ska jag rapportera buggar eller föreslå funktioner?
-
-Använd GitHub-repot:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+Använd [ärendena på GitHub](https://github.com/nonbili/Nora/issues).

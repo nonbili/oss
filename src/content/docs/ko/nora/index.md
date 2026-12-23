@@ -11,17 +11,18 @@ sidebar:
 
 Nora는 소셜 네트워크 서비스에 최적화된 Android, iOS 및 데스크톱 브라우저입니다.
 
-원본 서비스 웹사이트를 그대로 유지하면서 분리된 계정 저장소, 차단 목록, 다운로드 도구, URL 정리, CSS 사용자 지정 같은 네이티브 편의 기능을 더했습니다.
+원본 서비스 웹사이트를 그대로 유지하면서 분리된 계정 저장소, 차단 목록, 다운로드 도구, URL 정리, 사용자 지정 스타일 및 스크립트 같은 네이티브 편의 기능을 더했습니다.
 
 ## 주요 특징
 
 - 광고 없음
 - 별도의 쿠키 저장소를 사용하는 다중 계정
+- [피드](/ko/nora/feed/): 여러 네트워크의 계정을 하나의 타임라인에서 팔로우
 - EasyList 및 EasyPrivacy 차단 목록 지원
 - 미디어 다운로드
 - 텍스트 선택 및 확대/축소
 - URL에서 추적 쿼리 매개변수 제거
-- 사용자 지정 CSS 지원
+- [사용자 지정 CSS 및 JavaScript](/ko/nora/customization/)
 
 ## 플랫폼
 
@@ -32,15 +33,20 @@ Nora는 소셜 네트워크 서비스에 최적화된 Android, iOS 및 데스크
 ## 지원 네트워크
 
 - Bluesky
-- Facebook
+- Facebook 및 Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+네트워크별로 사용할 수 있는 기능과 Nora로 열 수 있는 링크는 [지원 서비스](/ko/nora/supported-services/)를 참고하세요.
 
 ## 처음 실행 시
 
@@ -48,25 +54,9 @@ Nora는 소셜 네트워크 서비스에 최적화된 Android, iOS 및 데스크
 
 1. 가장 자주 사용하는 서비스를 엽니다.
 2. 로그인한 뒤 Nora 안에서 웹 흐름이 정상 작동하는지 확인합니다.
-3. 계정을 엄격하게 분리하려면 추가 프로필을 만듭니다.
-4. 차단 목록을 활성화하고 자주 쓰는 서비스에서 미디어 다운로드 동작을 테스트합니다.
-5. 기본 브라우징 흐름이 안정된 후에만 사용자 지정 CSS를 추가합니다.
-
-## 지원 링크
-
-앱은 다음 서비스를 직접 열도록 구성되어 있습니다:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. 계정을 엄격하게 분리하려면 추가 [프로필](/ko/nora/profiles/)을 만듭니다.
+4. 자주 쓰는 서비스에서 미디어 다운로드를 테스트합니다. 광고 차단은 이미 켜져 있습니다.
+5. 기본 브라우징 흐름이 안정된 후에만 사용자 지정 스타일을 추가합니다.
 
 ## 작동 방식
 

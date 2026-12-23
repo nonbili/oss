@@ -1,74 +1,48 @@
 ---
-title: Pertanyaan Sering Diajukan (FAQ)
-description: Pertanyaan umum Nora yang diambil dari issue GitHub.
+title: Pertanyaan Umum (FAQ)
+description: Jawaban atas pertanyaan umum tentang Nora.
 sidebar:
   order: 9
 ---
-Halaman ini merangkum pertanyaan pengguna yang berulang dari pelacak issue GitHub publik.
+## Bisakah Nora membuka tautan Instagram atau Facebook dari aplikasi lain?
 
-## Bisakah Nora membuka tautan Instagram atau Facebook langsung dari aplikasi lain?
+Ya, di Android. Jika tautan tidak terbuka di Nora:
 
-Ya, itu dimaksudkan untuk berfungsi. Pengembang mengatakan Anda mungkin perlu:
+- Buka halaman Nora di pengaturan aplikasi Android, pilih `Open by default` (Buka secara default), dan izinkan tautan yang didukung.
+- Jika tautan masih dibuka oleh aplikasi resmi, nonaktifkan tautan yang didukung di aplikasi itu, atau nonaktifkan maupun hapus instalan aplikasinya.
 
-- aktifkan perilaku Android `Buka secara default` untuk Nora
-- hapus instalan atau nonaktifkan aplikasi resmi jika terus mengklaim tautan yang sama
-- perbarui ke rilis Nora yang lebih baru jika deep link membuka aplikasi tetapi bukan postingan yang diminta
+Lihat [alamat yang didukung](/id/nora/supported-services/).
 
-Sumber:
+## Mengapa saya tidak bisa masuk ke sebuah situs?
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+Beberapa situs memblokir proses masuk di dalam aplikasi, terutama dengan akun Google. Coba nama pengguna dan kata sandi Anda dulu. Jika tidak berhasil, [masuk dengan cookie](/id/nora/profiles/) yang disalin dari browser desktop.
 
-## Instagram gagal dibuka di dalam Nora
+## Bagaimana cara menggunakan dua akun di situs yang sama?
 
-Issue terbuka saat ini menunjukkan beberapa pengguna masih menemui halaman kesalahan Instagram bahkan setelah mencoba muat ulang, mode situs desktop, dan menghapus data webview. Itu berarti belum ada perbaikan yang dikonfirmasi. Jika ini terjadi pada perangkat Anda:
+Buat profil untuk setiap akun. Lihat [Profil dan Akun](/id/nora/profiles/).
 
-- coba muat ulang
-- coba mode situs desktop
-- hapus data webview Nora
-- jika masih gagal, periksa GitHub untuk pembaruan atau tambahkan detail perangkat Anda ke issue tersebut
+## Halaman rusak atau tidak bisa dimuat. Apa yang bisa saya coba?
 
-Sumber:
+1. Muat ulang halaman.
+2. Nonaktifkan **Blokir iklan di situs ini** di menu **⋮**.
+3. Nonaktifkan [gaya dan skrip kustom](/id/nora/customization/) Anda.
+4. Beralih ke situs desktop di menu **⋮**.
+5. Hapus data situs melalui **⋮ → Alat → Data Situs → Hapus data situs**. Tindakan ini mengeluarkan Anda dari situs tersebut.
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+Sebagian orang masih melihat halaman kesalahan di Instagram setelah mencoba langkah-langkah ini. Ikuti [issue #147](https://github.com/nonbili/Nora/issues/147) untuk kabar terbaru.
 
-## Media terus diputar setelah saya keluar dari aplikasi
+## Bagaimana cara mengunduh gambar atau video?
 
-Ini dilaporkan untuk audio Instagram yang terus berlanjut di latar belakang tanpa kontrol yang berguna. Pengembang menjawab bahwa itu akan diperbaiki pada rilis berikutnya, jadi hal pertama yang harus dilakukan adalah memperbarui Nora ke versi terbaru yang tersedia di store atau saluran rilis Anda.
+Tekan lama gambar untuk melihat opsi unduh. Nora dapat mengunduh video dari Facebook, Instagram, TikTok, dan X. Di Android dan desktop, Anda juga dapat menempelkan tautan di **⋮ → Alat**.
 
-Sumber:
+## Bisakah saya menggunakan ekstensi browser seperti uBlock Origin atau Dark Reader?
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+Tidak, tetapi Nora memiliki [pemblokiran iklan](/id/nora/privacy/) sendiri dan mendukung [gaya dan skrip kustom](/id/nora/customization/). Jika Anda ingin membuka situs media sosial di browser Anda sendiri beserta ekstensinya, coba [Nori](/id/nori/), peluncur bookmark kami.
 
-## Bisakah saya mengunduh gambar atau video?
+## Bisakah saya membatasi waktu yang saya habiskan di jejaring sosial?
 
-Ya, setidaknya sebagian dari ini sudah didukung:
-
-- tekan lama pada gambar untuk menampilkan menu unduhan
-- unduhan Facebook dan Instagram Reel sudah didukung saat issue tersebut dibahas
-- dukungan unduhan video X ditambahkan setelahnya
-
-Sumber:
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## Mengapa masuk X gagal?
-
-Diskusi issue menunjukkan bahwa masuk email/kata sandi normal diharapkan berfungsi, sementara masuk berbasis Google di webview memerlukan pekerjaan tambahan. Pengembang kemudian mengatakan menu `Inject cookie` ditambahkan di `v0.1.5` sebagai solusi bagi pengguna yang terdampak.
-
-Sumber:
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## Bisakah saya menggunakan ekstensi browser saya seperti uBlock Origin atau Dark Reader di dalam Nora?
-
-Tidak dengan cara yang sama seperti profil browser lengkap. Dalam diskusi permintaan fitur, pengembang mengarahkan pengguna ke dukungan CSS kustom Nora sendiri untuk perubahan UI alih-alih menjanjikan dukungan ekstensi browser yang disematkan.
-
-Sumber:
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+Ya. Buka **Pengaturan → Batas penggunaan**, atur PIN, dan tambahkan batas harian untuk jejaring tertentu atau seluruh aplikasi. Saat waktunya habis, Nora memblokirnya hingga tengah malam kecuali Anda memasukkan PIN.
 
 ## Di mana saya harus melaporkan bug atau meminta fitur?
 
-Gunakan repo GitHub:
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+Gunakan [issue GitHub](https://github.com/nonbili/Nora/issues).

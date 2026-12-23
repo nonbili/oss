@@ -141,7 +141,7 @@ Android un iOS ierīcēs sistēma nosaka, kad notiek pārbaudes fonā, tāpēc i
 
 ## Izmantojiet savus pieteikumus
 
-**Izmantot manus pieteikumus** sadaļā **Vispārīgie plūsmas iestatījumi** pēc noklusējuma ir ieslēgts. Ja kādā [Nora profilā](/lv/nora/features/#kontu-izolācija) esat pierakstījies X, Instagram, Reddit vai Facebook, plūsma izmanto šo kontu, lai pārbaudītu avotus tajā pašā tīklā. Tā atjauninājumi ir uzticamāki, taču vietne var redzēt, kuriem kontiem sekojat.
+**Izmantot manus pieteikumus** sadaļā **Vispārīgie plūsmas iestatījumi** pēc noklusējuma ir ieslēgts. Ja kādā [Nora profilā](/lv/nora/profiles/) esat pierakstījies X, Instagram, Reddit vai Facebook, plūsma izmanto šo kontu, lai pārbaudītu avotus tajā pašā tīklā. Tā atjauninājumi ir uzticamāki, taču vietne var redzēt, kuriem kontiem sekojat.
 
 Ja jums ir vairāki profili, katram tīklam varat izvēlēties, kuru izmantot. Izslēdziet **Izmantot manus pieteikumus**, lai visu pārbaudītu bez konta. Anonīmais profils nekad netiek izmantots.
 

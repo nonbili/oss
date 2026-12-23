@@ -7,8 +7,11 @@ sidebar:
 ## 帳號隔離
 
 - 多個帳號具備獨立的 Cookie 存儲
+- 可選擇讓每個網站使用獨立的工作階段
+- 匿名模式：隱藏 Facebook、Instagram、Threads、Tumblr 與 X 上的登入及「在應用程式中開啟」提示，無需帳號即可瀏覽 Instagram 個人檔案的貼文與 Reels
+- 無需登入即可搜尋公開貼文（透過 DuckDuckGo）
 
-這是 Nora 的核心結構化功能，對於需要在個人、工作、創作者或免洗帳號之間保持清晰隔離的使用者非常實用。
+設定方式請參閱[設定檔與帳號](/zh-hant/nora/profiles/)。
 
 ## Feed
 
@@ -23,8 +26,10 @@ sidebar:
 - 無廣告
 - 支援 EasyList 與 EasyPrivacy 阻擋清單
 - 清理追蹤 URL 查詢參數
-- 匿名模式：隱藏 Facebook、Instagram、Threads、Tumblr 與 X 上的登入及「在應用程式中開啟」提示，無需帳號即可瀏覽 Instagram 個人檔案的貼文與 Reels
-- 無需登入即可搜尋公開貼文（透過 DuckDuckGo）
+- 防止 WebRTC 洩漏 IP 位址
+- 在 Android 和 iOS 上支援 HTTP 與 SOCKS Proxy
+
+相關設定請參閱[隱私與阻擋](/zh-hant/nora/privacy/)。
 
 ## 媒體與閱讀
 
@@ -35,7 +40,24 @@ sidebar:
 
 ## 自定義
 
-- 支援自定義 CSS
+- 可隱藏 Facebook、Reddit 和 X 部分內容的開關
+- 適用於任何網站的自訂 CSS 和 JavaScript
+
+範例請參閱[自訂樣式與腳本](/zh-hant/nora/customization/)。
+
+## 用量限額
+
+- 為特定網路或整個應用程式設定每日時間限制
+- 用來變更限額或提前解鎖 Nora 的 PIN 碼
+
+在 **設定 → 用量限額** 中設定。限額會在午夜重設。
+
+## 同步與備份
+
+- 免費備份你的設定、書籤、樣式、腳本和 Feed 來源
+- 選用的付費裝置間同步
+
+包含哪些內容請參閱[同步與備份](/zh-hant/nora/sync/)。
 
 ## 平台說明
 

@@ -17,6 +17,9 @@ NouTube inclut des fonctionnalités de gestion locale qui ne dépendent pas de l
 
 - Gestion de la liste de lecture et de la bibliothèque musicale sans connexion
 - Gestion de l'historique de lecture sans connexion
+- Importation des abonnements et des playlists depuis Google Takeout
+
+Consultez [Bibliothèque et flux](/fr/noutube/library/) pour savoir comment les utiliser.
 
 ## Découverte et Flux
 

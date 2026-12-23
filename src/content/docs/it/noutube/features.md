@@ -17,6 +17,9 @@ NouTube include funzionalità di gestione locale che non dipendono dall'effettua
 
 - Gestione della lista di controllo e della libreria musicale senza login
 - Gestione della cronologia delle visualizzazioni senza login
+- Importazione di iscrizioni e playlist da Google Takeout
+
+Vedi [Libreria e feed](/it/noutube/library/) per sapere come usarle.
 
 ## Scoperta e Feed
 

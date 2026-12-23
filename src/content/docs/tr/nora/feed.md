@@ -141,7 +141,7 @@ Android ve iOS'ta arka plan kontrollerinin ne zaman çalışacağına sistem kar
 
 ## Kendi Hesaplarınızı Kullanma
 
-**Küresel Akış ayarları** ekranındaki **Giriş bilgilerimi kullan** ayarı varsayılan olarak açıktır. Bir [Nora profilinde](/tr/nora/features/#hesap-i̇zolasyonu) X, Instagram, Reddit veya Facebook oturumunuz açıksa Akış, aynı ağdaki kaynakları kontrol etmek için o hesabı kullanır. Güncellemeler bu şekilde daha güvenilir olur, ancak site hangi hesapları takip ettiğinizi görebilir.
+**Küresel Akış ayarları** ekranındaki **Giriş bilgilerimi kullan** ayarı varsayılan olarak açıktır. Bir [Nora profilinde](/tr/nora/profiles/) X, Instagram, Reddit veya Facebook oturumunuz açıksa Akış, aynı ağdaki kaynakları kontrol etmek için o hesabı kullanır. Güncellemeler bu şekilde daha güvenilir olur, ancak site hangi hesapları takip ettiğinizi görebilir.
 
 Birden fazla profiliniz varsa her ağ için hangisinin kullanılacağını seçebilirsiniz. Her şeyi hesap kullanmadan kontrol etmek için **Giriş bilgilerimi kullan** ayarını kapatın. Gizli profil hiçbir zaman kullanılmaz.
 

@@ -1,74 +1,48 @@
 ---
 title: 常见问题 (FAQ)
-description: 从 GitHub Issue 中提取的常见 Nora 问题。
+description: 关于 Nora 的常见问题解答。
 sidebar:
   order: 9
 ---
-本页面总结了来自公开 GitHub 问题追踪器的常见用户问题。
+## Nora 能打开其他应用中的 Instagram 或 Facebook 链接吗？
 
-## Nora 能否直接从其他应用打开 Instagram 或 Facebook 链接？
+可以，仅限 Android。如果链接没有在 Nora 中打开：
 
-是的，这正是设计的功能。维护者表示你可能需要：
+- 在 Android 的应用设置中打开 Nora 的页面，选择 `Open by default`，然后允许支持的链接。
+- 如果链接仍由官方应用打开，请关闭官方应用的支持链接，或者停用或卸载它。
 
-- 为 Nora 启用 Android 的“默认打开”行为
-- 如果官方应用持续抢占相同的链接，请卸载或禁用官方应用
-- 如果深度链接打开了应用但没有打开请求的帖子，请更新到较新的 Nora 版本
+请参阅[支持的网址](/zh-hans/nora/supported-services/)。
 
-来源：
+## 为什么我无法登录某个网站？
 
-- [Issue #51: Support opening links in Nora](https://github.com/nonbili/Nora/issues/51)
+有些网站会阻止在应用内登录，使用 Google 账号时尤其如此。请先尝试使用用户名和密码。如果不行，请从桌面浏览器复制 Cookie，然后[使用 Cookie 登录](/zh-hans/nora/profiles/)。
 
-## Instagram 无法在 Nora 中打开
+## 如何在同一个网站上使用两个账号？
 
-目前的一个开放 Issue 显示，部分用户在尝试重新加载、切换到桌面版网站模式以及清除 Webview 数据后，仍然会遇到 Instagram 错误页面。这意味着目前还没有确认的修复方案。如果在你的设备上发生这种情况：
+为每个账号创建一个配置文件。请参阅[配置文件和账号](/zh-hans/nora/profiles/)。
 
-- 尝试重新加载
-- 尝试桌面版网站模式
-- 清除 Nora 的 Webview 数据
-- 如果仍然失败，请检查 GitHub 以获取更新或在 Issue 中添加你的设备详细信息
+## 页面显示异常或无法加载，该怎么办？
 
-来源：
+1. 重新加载页面。
+2. 在 **⋮** 菜单中关闭 **屏蔽此网站上的广告**。
+3. 关闭你的[自定义样式和脚本](/zh-hans/nora/customization/)。
+4. 在 **⋮** 菜单中切换到桌面版网站。
+5. 通过 **⋮ → 工具 → 网站数据 → 清除网站数据** 清除该网站的数据。这会让你退出登录该网站。
 
-- [Issue #147: Issue when trying to open Instagram](https://github.com/nonbili/Nora/issues/147)
+有些用户尝试这些步骤后，仍会在 Instagram 上看到错误页面。请关注 [issue #147](https://github.com/nonbili/Nora/issues/147) 了解最新进展。
 
-## 离开应用后媒体仍在播放
+## 如何下载图片或视频？
 
-据报告，Instagram 的音频在后台继续播放且没有有效的控制。维护者回复说这将在下一个版本中修复，因此首先要做的是将 Nora 更新到应用商店或发布频道中可用的最新版本。
+长按图片即可看到下载选项。Nora 可以下载 Facebook、Instagram、TikTok 和 X 的视频。在 Android 和桌面端，你还可以在 **⋮ → 工具** 中粘贴链接。
 
-来源：
+## 可以使用 uBlock Origin 或 Dark Reader 等浏览器扩展吗？
 
-- [Issue #119: can you make it stop playing in background ? pls](https://github.com/nonbili/Nora/issues/119)
+不可以，但 Nora 自带[广告拦截](/zh-hans/nora/privacy/)，并支持[自定义样式和脚本](/zh-hans/nora/customization/)。如果你想在自己的浏览器中搭配扩展打开社交网站，可以试试我们的书签启动器 [Nori](/zh-hans/nori/)。
 
-## 我可以下载图片或视频吗？
+## 可以限制我使用社交网络的时间吗？
 
-可以，至少部分功能已经支持：
-
-- 长按图片显示下载菜单
-- 在讨论该问题时，已支持 Facebook 和 Instagram Reel 下载
-- 随后增加了 X 视频下载支持
-
-来源：
-
-- [Issue #153: download](https://github.com/nonbili/Nora/issues/153)
-
-## 为什么 X 登录失败？
-
-Issue 讨论表明，普通的邮箱/密码登录应该是可以工作的，而 Webview 中的 Google 登录需要额外的工作。维护者后来表示在 `v0.1.5` 中添加了“注入 Cookie (Inject cookie)”菜单，作为受影响用户的变通方案。
-
-来源：
-
-- [Issue #1: Unable to sign in to X](https://github.com/nonbili/Nora/issues/1)
-
-## 我可以在 Nora 中使用像 uBlock Origin 或 Dark Reader 这样的浏览器扩展吗？
-
-不能像在完整的浏览器配置文件中那样使用。在功能请求的讨论中，维护者引导用户使用 Nora 自身的自定义 CSS 支持来进行 UI 更改，而不是承诺提供嵌入式浏览器扩展支持。
-
-来源：
-
-- [Issue #96: Open the socials in the webview provided by browser](https://github.com/nonbili/Nora/issues/96)
+可以。打开 **设置 → 使用限制**，设置 PIN 码，然后为特定网络或整个应用添加每日限额。时间用完后，Nora 会将其锁定到午夜，除非你输入 PIN 码。
 
 ## 我应该在哪里报告 Bug 或请求功能？
 
-请使用 GitHub 仓库：
-
-- [nonbili/Nora issues](https://github.com/nonbili/Nora/issues)
+请使用 [GitHub Issues](https://github.com/nonbili/Nora/issues)。

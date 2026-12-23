@@ -4,42 +4,51 @@ description: Sociala nätverk som Nora är utformad för att fungera med.
 sidebar:
   order: 4
 ---
-Nora är inriktad på webbläsarbaserad användning av de vanligaste sociala nätverkstjänsterna.
+Nora har genvägar till de här nätverken på sidan Ny flik. Du kan också öppna vilken annan webbplats som helst genom att ange dess adress.
 
-## Dokumenterade Mål
+## Vad som fungerar var
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Nätverk | Följ i Flöde | Videonedladdning | Dölj inloggningsuppmaningar |
+| --- | --- | --- | --- |
+| Bluesky | Ja | | |
+| Facebook | Ja | Ja | Ja |
+| Facebook Messenger | | | |
+| Instagram | Ja | Ja | Ja |
+| LinkedIn | | | |
+| Mastodon | Ja | | |
+| Pinterest | | | |
+| Reddit | Ja | | |
+| Threads | Ja | | Ja |
+| TikTok | Ja | Ja | |
+| Tumblr | | | Ja |
+| VK | | | |
+| X | Ja | Ja | Ja |
+| Xueqiu | | | |
 
-## Deep Link-mål
+Konton, annonsblockering, zoom samt egna stilar och skript fungerar på alla webbplatser.
 
-Den nuvarande appkonfigurationen hanterar uttryckligen dessa värdar:
+Pinterest och Xueqiu är avstängda från början. Slå på dem i **Inställningar → Tjänster**, där du också kan dölja nätverk som du inte använder. Mastodon har ingen genväg, så ange din servers adress.
+
+Läs mer om [Flöde](/sv/nora/feed/), [att surfa utan att logga in](/sv/nora/profiles/) och [egna stilar](/sv/nora/customization/).
+
+## Öppna länkar i Nora
+
+På Android kan Nora öppna länkar till de här adresserna från andra appar:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` och dess underdomäner
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Tjänstespecifikt Beteende
-
-Vissa tjänster har extra Nora-specifik hantering för inloggningsflöden, uppspelning, nedladdningar eller layoutjusteringar. För närvarande är detta dokumenterat för:
-
-- Instagram
-- X
-
-Det betyder inte att andra tjänster inte stöds. Det betyder att många tjänster fungerar via Noras delade webbläsarfunktioner, medan en mindre uppsättning får ytterligare webbplatsspecifik behandling.
+Om en länk öppnas någon annanstans tillåter du Nora att öppna länkar som stöds i Androids appinställningar. Se [Vanliga frågor](/sv/nora/faq/).

@@ -5,23 +5,24 @@ sidebar:
   order: 1
 ---
 <div class="product-overview-header">
-  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />
+  <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logo Nora" />
   <p class="product-overview-header__meta">Android, iOS, dan desktop</p>
 </div>
 
 Nora adalah browser Android, iOS, dan desktop yang dioptimalkan untuk layanan jejaring sosial.
 
-Aplikasi ini mempertahankan situs web layanan asli sambil menambahkan kenyamanan native seperti penyimpanan akun terpisah, blocklist, alat pengunduhan, pembersihan URL, dan kustomisasi CSS.
+Aplikasi ini mempertahankan situs web layanan asli sambil menambahkan kenyamanan native seperti penyimpanan akun terpisah, blocklist, alat pengunduhan, pembersihan URL, serta gaya dan skrip kustom.
 
 ## Sorotan
 
 - Tanpa iklan
 - Beberapa akun dengan penyimpanan cookie terpisah
+- [Linimasa](/id/nora/feed/): ikuti akun dari beberapa jejaring dalam satu linimasa
 - Dukungan blocklist EasyList dan EasyPrivacy
 - Unduhan media
 - Pilih teks dan zoom
 - Hapus parameter kueri pelacakan dari URL
-- Dukungan CSS kustom
+- [CSS dan JavaScript kustom](/id/nora/customization/)
 
 ## Platform
 
@@ -32,15 +33,20 @@ Aplikasi ini mempertahankan situs web layanan asli sambil menambahkan kenyamanan
 ## Jejaring yang Didukung
 
 - Bluesky
-- Facebook
+- Facebook dan Facebook Messenger
 - Instagram
 - LinkedIn
+- Mastodon
+- Pinterest
 - Reddit
 - Threads
 - TikTok
 - Tumblr
 - VK
 - X
+- Xueqiu
+
+Lihat [Layanan yang Didukung](/id/nora/supported-services/) untuk mengetahui apa yang berfungsi di setiap jejaring dan tautan mana yang dapat dibuka Nora.
 
 ## Penggunaan Pertama
 
@@ -48,25 +54,9 @@ Penyiapan awal yang masuk akal adalah:
 
 1. Buka layanan yang paling sering Anda gunakan.
 2. Masuk dan verifikasi bahwa alur web berfungsi normal di dalam Nora.
-3. Buat profil tambahan jika Anda ingin pemisahan ketat antar akun.
-4. Aktifkan blocklist dan uji perilaku unduhan media pada layanan yang Anda pedulikan.
-5. Tambahkan CSS kustom hanya setelah alur penjelajahan dasar stabil.
-
-## Tautan yang Didukung
-
-Aplikasi ini dikonfigurasi untuk membuka layanan ini secara langsung:
-
-- `bsky.app`
-- `www.facebook.com`
-- `m.facebook.com`
-- `www.linkedin.com`
-- `www.instagram.com`
-- `www.reddit.com`
-- `www.threads.com`
-- `www.tiktok.com`
-- `www.tumblr.com`
-- `m.vk.com`
-- `x.com`
+3. Buat [profil](/id/nora/profiles/) tambahan jika Anda ingin pemisahan ketat antar akun.
+4. Uji unduhan media pada layanan yang Anda pedulikan. Pemblokiran iklan sudah aktif.
+5. Tambahkan gaya kustom hanya setelah alur penjelajahan dasar stabil.
 
 ## Cara Kerjanya
 

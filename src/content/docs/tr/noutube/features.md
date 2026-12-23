@@ -17,6 +17,9 @@ NouTube, oturum açmaya bağlı olmayan yerel yönetim özellikleri içerir:
 
 - Giriş yapmadan izleme listesi ve müzik kitaplığı yönetimi
 - Giriş yapmadan izleme geçmişi yönetimi
+- Google Takeout'tan abonelikleri ve oynatma listelerini içe aktarma
+
+Nasıl kullanıldıklarını öğrenmek için [Kitaplık ve Akışlar](/tr/noutube/library/) sayfasına bakın.
 
 ## Keşfetme ve Feed'ler
 

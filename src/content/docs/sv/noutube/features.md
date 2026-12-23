@@ -17,6 +17,9 @@ NouTube innehåller lokala hanteringsfunktioner som inte kräver inloggning:
 
 - Hantering av Watchlist och musikbibliotek utan inloggning
 - Hantering av visningshistorik utan inloggning
+- Import av prenumerationer och spellistor från Google Takeout
+
+Se [Bibliotek och flöden](/sv/noutube/library/) för hur du använder dem.
 
 ## Upptäckt Och Flöden
 

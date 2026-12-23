@@ -4,42 +4,51 @@ description: Soziale Netzwerke, für die Nora konzipiert wurde.
 sidebar:
   order: 4
 ---
-Nora zielt auf die browserbasierte Nutzung gängiger sozialer Netzwerke ab.
+Auf der neuen Tab-Seite hat Nora Verknüpfungen für diese Netzwerke. Jede andere Website können Sie öffnen, indem Sie ihre Adresse eingeben.
 
-## Dokumentierte Ziele
+## Was wo funktioniert
 
-- Bluesky
-- Facebook
-- Instagram
-- LinkedIn
-- Reddit
-- Threads
-- TikTok
-- Tumblr
-- VK
-- X
+| Netzwerk | In Feed folgen | Video-Download | Anmeldeaufforderungen ausblenden |
+| --- | --- | --- | --- |
+| Bluesky | Ja | | |
+| Facebook | Ja | Ja | Ja |
+| Facebook Messenger | | | |
+| Instagram | Ja | Ja | Ja |
+| LinkedIn | | | |
+| Mastodon | Ja | | |
+| Pinterest | | | |
+| Reddit | Ja | | |
+| Threads | Ja | | Ja |
+| TikTok | Ja | Ja | |
+| Tumblr | | | Ja |
+| VK | | | |
+| X | Ja | Ja | Ja |
+| Xueqiu | | | |
 
-## Deep-Link-Ziele
+Konten, Werbeblocker, Zoom sowie eigene Stile und Skripte funktionieren auf jeder Website.
 
-Die aktuelle App-Konfiguration verarbeitet diese Hosts explizit:
+Pinterest und Xueqiu sind anfangs ausgeschaltet. Schalten Sie sie unter **Einstellungen → Dienste** ein. Dort können Sie auch Netzwerke ausblenden, die Sie nicht nutzen. Für Mastodon gibt es keine Verknüpfung, geben Sie also die Adresse Ihres Servers ein.
+
+Mehr erfahren Sie unter [Feed](/de/nora/feed/), [Ohne Anmeldung surfen](/de/nora/profiles/) und [Eigene Stile](/de/nora/customization/).
+
+## Links in Nora öffnen
+
+Unter Android kann Nora Links zu diesen Adressen aus anderen Apps öffnen:
 
 - `bsky.app`
 - `www.facebook.com`
 - `m.facebook.com`
 - `www.linkedin.com`
 - `www.instagram.com`
+- `pinterest.com` und Subdomains
+- `pin.it`
 - `www.reddit.com`
 - `www.threads.com`
 - `www.tiktok.com`
 - `www.tumblr.com`
 - `m.vk.com`
 - `x.com`
+- `xueqiu.com`
+- `www.xueqiu.com`
 
-## Dienstspezifisches Verhalten
-
-Einige Dienste verfügen über eine zusätzliche Nora-spezifische Handhabung für Login-Flows, Wiedergabe, Downloads oder Layout-Anpassungen. Derzeit ist dies dokumentiert für:
-
-- Instagram
-- X
-
-Das bedeutet nicht, dass andere Dienste nicht unterstützt werden. Es bedeutet, dass viele Dienste über die gemeinsamen Browser-Funktionen von Nora funktionieren, während eine kleinere Gruppe zusätzliche standortspezifische Behandlung erhält.
+Wenn ein Link woanders geöffnet wird, erlauben Sie Nora in den App-Einstellungen von Android, unterstützte Links zu öffnen. Siehe die [FAQ](/de/nora/faq/).

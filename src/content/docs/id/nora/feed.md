@@ -141,7 +141,7 @@ Di Android dan iOS, sistem yang menentukan kapan pemeriksaan latar belakang berj
 
 ## Gunakan Akun yang Sudah Masuk
 
-**Gunakan akun yang sudah masuk** di **Pengaturan linimasa global** aktif secara default. Jika Anda sudah masuk ke X, Instagram, Reddit, atau Facebook di sebuah [profil Nora](/id/nora/features/#isolasi-akun), Linimasa memakai akun itu untuk memeriksa sumber di jejaring yang sama. Dengan cara ini pembaruan lebih andal, tetapi situs tersebut dapat melihat akun mana yang Anda ikuti.
+**Gunakan akun yang sudah masuk** di **Pengaturan linimasa global** aktif secara default. Jika Anda sudah masuk ke X, Instagram, Reddit, atau Facebook di sebuah [profil Nora](/id/nora/profiles/), Linimasa memakai akun itu untuk memeriksa sumber di jejaring yang sama. Dengan cara ini pembaruan lebih andal, tetapi situs tersebut dapat melihat akun mana yang Anda ikuti.
 
 Jika Anda punya lebih dari satu profil, Anda dapat memilih profil mana yang dipakai untuk setiap jejaring. Nonaktifkan **Gunakan akun yang sudah masuk** untuk memeriksa semuanya tanpa akun. Profil anonim tidak pernah digunakan.
 

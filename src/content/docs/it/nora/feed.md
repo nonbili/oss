@@ -141,7 +141,7 @@ Su Android e iOS è il sistema a decidere quando eseguire i controlli in backgro
 
 ## Usa i tuoi accessi
 
-**Usa i miei accessi** in **Impostazioni globali del feed** è attivo per impostazione predefinita. Se hai effettuato l'accesso a X, Instagram, Reddit o Facebook in un [profilo di Nora](/it/nora/features/#isolamento-dellaccount), Feed usa quell'account per controllare le fonti dello stesso social network. In questo modo gli aggiornamenti sono più affidabili, ma il sito può vedere quali account segui.
+**Usa i miei accessi** in **Impostazioni globali del feed** è attivo per impostazione predefinita. Se hai effettuato l'accesso a X, Instagram, Reddit o Facebook in un [profilo di Nora](/it/nora/profiles/), Feed usa quell'account per controllare le fonti dello stesso social network. In questo modo gli aggiornamenti sono più affidabili, ma il sito può vedere quali account segui.
 
 Se hai più di un profilo, puoi scegliere quale usare per ogni social network. Disattiva **Usa i miei accessi** per controllare tutto senza un account. Il profilo anonimo non viene mai usato.
 
