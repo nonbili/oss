@@ -16,27 +16,8 @@ Nora hat Schalter, mit denen Sie häufige Ablenkungen ausblenden. Außerdem kön
 
 Nach der Installation von Nora ist nur **X-Navigationsleiste unten beim Scrollen ausblenden** eingeschaltet. Sie können hier auch eine Website ausschalten, um sie von der neuen Tab-Seite zu entfernen.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dienste</h2>
-    <p class="screenshot-card__body">
-      Optionen für jede Website. X hat die meisten.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Noras Einstellungen für Dienste mit den Schaltern für X, darunter „Grok-Oberfläche in X ausblenden“ und „X-Interaktionszahlen ausblenden“" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Benutzerstile und Skripte</h2>
-    <p class="screenshot-card__body">
-      Schalten Sie Ihre eigenen Stile und Skripte ein oder aus.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Noras Seite „Benutzerstile und Skripte“ mit Beispielen für eigene Stile und Skripte, jeweils mit einem Schalter" />
-    </div>
-  </figure>
-</div>
+![Noras Einstellungen für Dienste mit den Schaltern für X, darunter „Grok-Oberfläche in X ausblenden“ und „X-Interaktionszahlen ausblenden“](/screenshots/nora/customization/services.webp "Optionen für jede Website. X hat die meisten.")
+![Noras Seite „Benutzerstile und Skripte“ mit Beispielen für eigene Stile und Skripte, jeweils mit einem Schalter](/screenshots/nora/customization/styles.webp "Schalten Sie Ihre eigenen Stile und Skripte ein oder aus.")
 
 ## Stil hinzufügen
 
@@ -53,17 +34,7 @@ Dieses Beispiel blendet die Bilder in Beiträgen auf X aus:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Benutzerdefinierten Stil bearbeiten</h2>
-    <p class="screenshot-card__body">
-      Wählen Sie die Websites aus, überspringen Sie einzelne Seiten und sehen Sie sich das Ergebnis in der Vorschau an.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Noras Editor für benutzerdefinierte Stile mit Feldern für Name, Host-Globs, ausgeschlossene Pfade und CSS" />
-    </div>
-  </figure>
-</div>
+![Noras Editor für benutzerdefinierte Stile mit Feldern für Name, Host-Globs, ausgeschlossene Pfade und CSS](/screenshots/nora/customization/style-editor.webp "Wählen Sie die Websites aus, überspringen Sie einzelne Seiten und sehen Sie sich das Ergebnis in der Vorschau an.")
 
 ## Festlegen, wo etwas gilt
 

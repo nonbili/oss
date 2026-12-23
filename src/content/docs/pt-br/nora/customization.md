@@ -16,27 +16,8 @@ Abra **Configurações → Serviços**. As opções de cada site aparecem abaixo
 
 Quando você instala o Nora, só a opção **Ocultar a barra de navegação inferior do X ao rolar** vem ativada. Aqui você também pode desativar um site para removê-lo da página de nova aba.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Serviços</h2>
-    <p class="screenshot-card__body">
-      Opções para cada site. O X é o que tem mais.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Configurações de Serviços do Nora com as opções do X, incluindo Ocultar a interface do Grok no X e Ocultar contagens de engajamento do X" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Estilos e scripts do usuário</h2>
-    <p class="screenshot-card__body">
-      Ative ou desative seus próprios estilos e scripts.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Página Estilos e scripts do usuário do Nora com exemplos de estilos e scripts personalizados, cada um com seu botão de ativação" />
-    </div>
-  </figure>
-</div>
+![Configurações de Serviços do Nora com as opções do X, incluindo Ocultar a interface do Grok no X e Ocultar contagens de engajamento do X](/screenshots/nora/customization/services.webp "Opções para cada site. O X é o que tem mais.")
+![Página Estilos e scripts do usuário do Nora com exemplos de estilos e scripts personalizados, cada um com seu botão de ativação](/screenshots/nora/customization/styles.webp "Ative ou desative seus próprios estilos e scripts.")
 
 ## Adicione um estilo
 
@@ -53,17 +34,7 @@ Por exemplo, este código oculta as imagens dos posts no X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Editar estilo personalizado</h2>
-    <p class="screenshot-card__body">
-      Escolha os sites, ignore algumas páginas e veja uma prévia do resultado.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Editor de estilos personalizados do Nora com campos para nome, padrões de host, caminhos excluídos e CSS" />
-    </div>
-  </figure>
-</div>
+![Editor de estilos personalizados do Nora com campos para nome, padrões de host, caminhos excluídos e CSS](/screenshots/nora/customization/style-editor.webp "Escolha os sites, ignore algumas páginas e veja uma prévia do resultado.")
 
 ## Escolha onde ele se aplica
 

@@ -17,27 +17,8 @@ Menu **⋮** di samping setiap profil memiliki tindakan berikut:
 - **Hapus data:** Keluar dari semua situs di profil ini dan tutup tab-tabnya.
 - **Hapus:** Hapus profil, data, dan tab-tabnya. Profil Default tidak dapat dihapus.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profil & Sesi</h2>
-    <p class="screenshot-card__body">
-      Profil Anda, dengan pengaturan sesi di bawahnya.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Pengaturan Profil & Sesi Nora dengan empat profil, Satu profil per situs, dan Sembunyikan permintaan masuk" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pilih profil</h2>
-    <p class="screenshot-card__body">
-      Pilih profil di bagian atas tab baru, lalu buka situs.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Halaman tab baru Nora dengan profil Otomatis, Default, Work, dan Personal di atas daftar situs" />
-    </div>
-  </figure>
-</div>
+![Pengaturan Profil & Sesi Nora dengan empat profil, Satu profil per situs, dan Sembunyikan permintaan masuk](/screenshots/nora/profiles/settings.webp "Profil Anda, dengan pengaturan sesi di bawahnya.")
+![Halaman tab baru Nora dengan profil Otomatis, Default, Work, dan Personal di atas daftar situs](/screenshots/nora/profiles/new-tab.webp "Pilih profil di bagian atas tab baru, lalu buka situs.")
 
 ## Pilih Profil untuk Tab
 
@@ -47,17 +28,7 @@ Menu **⋮** di samping setiap profil memiliki tindakan berikut:
 
 Tautan yang Anda buka dari sebuah tab tetap berada di profil tab tersebut.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Buka kembali di profil</h2>
-    <p class="screenshot-card__body">
-      Alihkan halaman saat ini ke akun lain.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Jendela Buka kembali tab di profil di Nora, dengan Default dipilih untuk halaman Bluesky" />
-    </div>
-  </figure>
-</div>
+![Jendela Buka kembali tab di profil di Nora, dengan Default dipilih untuk halaman Bluesky](/screenshots/nora/profiles/reopen.webp "Alihkan halaman saat ini ke akun lain.")
 
 ## Pisahkan Setiap Situs Secara Otomatis
 
@@ -88,14 +59,4 @@ Beberapa situs menolak proses masuk di dalam aplikasi. Jika itu terjadi, salin s
 
 Siapa pun yang memiliki cookie ini dapat menggunakan akun Anda. Jangan bagikan, dan hapus salinannya setelah selesai.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Data Situs</h2>
-    <p class="screenshot-card__body">
-      Ekspor, suntikkan, atau hapus cookie untuk situs yang sedang terbuka.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Alat Data Situs Nora dengan tombol Ekspor cookies.txt, Suntik cookie, dan Hapus data situs" />
-    </div>
-  </figure>
-</div>
+![Alat Data Situs Nora dengan tombol Ekspor cookies.txt, Suntik cookie, dan Hapus data situs](/screenshots/nora/profiles/site-data.webp "Ekspor, suntikkan, atau hapus cookie untuk situs yang sedang terbuka.")

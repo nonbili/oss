@@ -16,27 +16,8 @@ sidebar:
 
 Одразу після встановлення Nora ввімкнено лише параметр **Приховати нижню панель Х при прокрутці**. Тут також можна вимкнути сайт, щоб прибрати його зі сторінки нової вкладки.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Сервіси</h2>
-    <p class="screenshot-card__body">
-      Параметри для кожного сайту. Найбільше їх у X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Розділ «Сервіси» в налаштуваннях Nora з перемикачами для X, зокрема «Приховати X Grok UI» та «Приховати лічильники взаємодій X»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Стилі і скрипти користувача</h2>
-    <p class="screenshot-card__body">
-      Вмикайте та вимикайте власні стилі й скрипти.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Сторінка «Стилі і скрипти користувача» в Nora з прикладами власних стилів і скриптів, кожен має перемикач" />
-    </div>
-  </figure>
-</div>
+![Розділ «Сервіси» в налаштуваннях Nora з перемикачами для X, зокрема «Приховати X Grok UI» та «Приховати лічильники взаємодій X»](/screenshots/nora/customization/services.webp "Параметри для кожного сайту. Найбільше їх у X.")
+![Сторінка «Стилі і скрипти користувача» в Nora з прикладами власних стилів і скриптів, кожен має перемикач](/screenshots/nora/customization/styles.webp "Вмикайте та вимикайте власні стилі й скрипти.")
 
 ## Додавання стилю
 
@@ -53,17 +34,7 @@ sidebar:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Редагувати власний стиль</h2>
-    <p class="screenshot-card__body">
-      Виберіть сайти, пропустіть окремі сторінки та перевірте результат.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Редактор власного стилю в Nora з полями для назви, масок хостів, виключених шляхів і CSS" />
-    </div>
-  </figure>
-</div>
+![Редактор власного стилю в Nora з полями для назви, масок хостів, виключених шляхів і CSS](/screenshots/nora/customization/style-editor.webp "Виберіть сайти, пропустіть окремі сторінки та перевірте результат.")
 
 ## Де діє стиль або скрипт
 

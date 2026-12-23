@@ -17,27 +17,8 @@ Menu **⋮** bên cạnh mỗi hồ sơ có các thao tác sau:
 - **Xóa dữ liệu:** Đăng xuất khỏi mọi trang web trong hồ sơ này và đóng các tab của hồ sơ.
 - **Xóa:** Xóa hồ sơ cùng dữ liệu và các tab của hồ sơ. Không thể xóa hồ sơ Default.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Hồ sơ & Phiên</h2>
-    <p class="screenshot-card__body">
-      Các hồ sơ của bạn, bên dưới là thiết lập phiên.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Thiết lập “Hồ sơ & Phiên” của Nora với bốn hồ sơ, “Mỗi trang web một hồ sơ” và “Ẩn lời nhắc đăng nhập”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Chọn hồ sơ</h2>
-    <p class="screenshot-card__body">
-      Chọn một hồ sơ ở đầu tab mới, rồi mở một trang web.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Trang tab mới của Nora với các hồ sơ “Tự động”, Default, Work và Personal phía trên danh sách trang web" />
-    </div>
-  </figure>
-</div>
+![Thiết lập “Hồ sơ & Phiên” của Nora với bốn hồ sơ, “Mỗi trang web một hồ sơ” và “Ẩn lời nhắc đăng nhập”](/screenshots/nora/profiles/settings.webp "Các hồ sơ của bạn, bên dưới là thiết lập phiên.")
+![Trang tab mới của Nora với các hồ sơ “Tự động”, Default, Work và Personal phía trên danh sách trang web](/screenshots/nora/profiles/new-tab.webp "Chọn một hồ sơ ở đầu tab mới, rồi mở một trang web.")
 
 ## Chọn hồ sơ cho tab
 
@@ -47,17 +28,7 @@ Menu **⋮** bên cạnh mỗi hồ sơ có các thao tác sau:
 
 Các liên kết bạn mở từ một tab sẽ giữ nguyên hồ sơ của tab đó.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Mở lại trong hồ sơ</h2>
-    <p class="screenshot-card__body">
-      Chuyển trang hiện tại sang tài khoản khác.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Cửa sổ “Mở lại tab trong hồ sơ” của Nora, với Default được chọn cho một trang Bluesky" />
-    </div>
-  </figure>
-</div>
+![Cửa sổ “Mở lại tab trong hồ sơ” của Nora, với Default được chọn cho một trang Bluesky](/screenshots/nora/profiles/reopen.webp "Chuyển trang hiện tại sang tài khoản khác.")
 
 ## Tự động tách riêng từng trang web
 
@@ -88,14 +59,4 @@ Một số trang web không cho bạn đăng nhập bên trong ứng dụng. Tro
 
 Bất kỳ ai có các cookie này đều có thể dùng tài khoản của bạn. Đừng chia sẻ chúng, và hãy xóa các bản sao khi bạn đã xong.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dữ liệu trang web</h2>
-    <p class="screenshot-card__body">
-      Xuất, chèn hoặc xóa cookie của trang web đang mở.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Công cụ “Dữ liệu trang web” của Nora với các nút “Xuất cookies.txt”, “Chèn cookie” và “Xóa dữ liệu trang web”" />
-    </div>
-  </figure>
-</div>
+![Công cụ “Dữ liệu trang web” của Nora với các nút “Xuất cookies.txt”, “Chèn cookie” và “Xóa dữ liệu trang web”](/screenshots/nora/profiles/site-data.webp "Xuất, chèn hoặc xóa cookie của trang web đang mở.")

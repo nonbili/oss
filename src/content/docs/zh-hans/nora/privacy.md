@@ -12,17 +12,7 @@ Nora 默认会拦截广告和追踪器、清理链接，并防止 WebRTC IP 泄�
 
 如果某个页面无法正常使用，请在它的 **⋮** 菜单中关闭 **屏蔽此网站上的广告**。在桌面端，该选项位于标签页的菜单中。其他网站的拦截仍会保持开启。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">偏好设置</h2>
-    <p class="screenshot-card__body">
-      屏蔽列表、WebRTC 和代理设置位于页面末尾。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora 的“偏好设置”，其中“启用网络屏蔽列表”和“防止 WebRTC IP 泄漏”已开启，“启用代理”已关闭" />
-    </div>
-  </figure>
-</div>
+![Nora 的“偏好设置”，其中“启用网络屏蔽列表”和“防止 WebRTC IP 泄漏”已开启，“启用代理”已关闭](/screenshots/nora/privacy/blocklist.webp "屏蔽列表、WebRTC 和代理设置位于页面末尾。")
 
 ## 移除链接中的跟踪参数
 
@@ -42,17 +32,7 @@ WebRTC 是浏览器通话背后的技术。即使你使用代理或 VPN，网站
 - 在 Android 上，设置了用户名和密码期间，设备上的其他应用可以使用该代理连接。
 - iOS 16 仅支持 HTTP 代理，而且只适用于“动态”。其他情况都需要 iOS 17 或更高版本。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">代理</h2>
-    <p class="screenshot-card__body">
-      输入主机和端口。用户名和密码为选填。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora 的代理设置，包含 HTTP 和 SOCKS 类型，以及主机、端口、用户名和密码输入框" />
-    </div>
-  </figure>
-</div>
+![Nora 的代理设置，包含 HTTP 和 SOCKS 类型，以及主机、端口、用户名和密码输入框](/screenshots/nora/privacy/proxy.webp "输入主机和端口。用户名和密码为选填。")
 
 ## 清除网站数据
 

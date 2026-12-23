@@ -16,27 +16,8 @@ sidebar:
 
 عند تثبيت Nora، يكون خيار **إخفاء شريط التنقل السفلي في X عند التمرير** وحده مفعّلًا. يمكنك أيضًا إيقاف موقع من هنا لإزالته من صفحة علامة التبويب الجديدة.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">الخدمات</h2>
-    <p class="screenshot-card__body">
-      خيارات كل موقع، وأكثرها لموقع X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="إعدادات «الخدمات» في Nora تعرض مفاتيح X، ومنها «إخفاء واجهة Grok في X» و«إخفاء أعداد التفاعل في X»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">أنماط المستخدم والنصوص البرمجية</h2>
-    <p class="screenshot-card__body">
-      فعّل أنماطك ونصوصك البرمجية أو أوقفها.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="صفحة «أنماط المستخدم والنصوص البرمجية» في Nora وفيها أمثلة على أنماط ونصوص برمجية مخصصة، لكل منها مفتاح" />
-    </div>
-  </figure>
-</div>
+![إعدادات «الخدمات» في Nora تعرض مفاتيح X، ومنها «إخفاء واجهة Grok في X» و«إخفاء أعداد التفاعل في X»](/screenshots/nora/customization/services.webp "خيارات كل موقع، وأكثرها لموقع X.")
+![صفحة «أنماط المستخدم والنصوص البرمجية» في Nora وفيها أمثلة على أنماط ونصوص برمجية مخصصة، لكل منها مفتاح](/screenshots/nora/customization/styles.webp "فعّل أنماطك ونصوصك البرمجية أو أوقفها.")
 
 ## إضافة نمط
 
@@ -53,17 +34,7 @@ sidebar:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">تعديل النمط المخصص</h2>
-    <p class="screenshot-card__body">
-      اختر المواقع، واستثنِ بعض الصفحات، وعاين النتيجة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="محرر النمط المخصص في Nora وفيه حقول الاسم وأنماط مطابقة المضيفين واستثناء المسارات و CSS" />
-    </div>
-  </figure>
-</div>
+![محرر النمط المخصص في Nora وفيه حقول الاسم وأنماط مطابقة المضيفين واستثناء المسارات و CSS](/screenshots/nora/customization/style-editor.webp "اختر المواقع، واستثنِ بعض الصفحات، وعاين النتيجة.")
 
 ## اختيار مكان التطبيق
 

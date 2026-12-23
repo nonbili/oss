@@ -12,17 +12,7 @@ Nora blockiert standardmäßig Werbung und Tracker, bereinigt Links und verhinde
 
 Wenn eine Seite nicht funktioniert, schalten Sie **Werbung auf dieser Website blockieren** in ihrem **⋮**-Menü aus. Auf dem Desktop finden Sie die Option im Menü des Tabs. Auf anderen Websites wird weiterhin blockiert.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Einstellungen</h2>
-    <p class="screenshot-card__body">
-      Die Einstellungen für Blockierliste, WebRTC und Proxy stehen am Ende der Seite.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Noras Einstellungen, in denen „Aktiviere Netzwerk-Blockierliste“ und „WebRTC-IP-Lecks verhindern“ eingeschaltet sind und „Proxy aktivieren“ ausgeschaltet ist" />
-    </div>
-  </figure>
-</div>
+![Noras Einstellungen, in denen „Aktiviere Netzwerk-Blockierliste“ und „WebRTC-IP-Lecks verhindern“ eingeschaltet sind und „Proxy aktivieren“ ausgeschaltet ist](/screenshots/nora/privacy/blocklist.webp "Die Einstellungen für Blockierliste, WebRTC und Proxy stehen am Ende der Seite.")
 
 ## Tracking aus Links entfernen
 
@@ -42,17 +32,7 @@ Schalten Sie unter Android und iOS **Proxy aktivieren** unter **Einstellungen �
 - Unter Android können andere Apps auf Ihrem Gerät die Proxy-Verbindung nutzen, solange Benutzername und Passwort eingetragen sind.
 - iOS 16 unterstützt nur einen HTTP-Proxy, und nur für Feed. Alles andere erfordert iOS 17 oder neuer.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Geben Sie Host und Port ein. Benutzername und Passwort sind optional.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Noras Proxy-Einstellungen mit den Typen HTTP und SOCKS und Feldern für Host, Port, Benutzername und Passwort" />
-    </div>
-  </figure>
-</div>
+![Noras Proxy-Einstellungen mit den Typen HTTP und SOCKS und Feldern für Host, Port, Benutzername und Passwort](/screenshots/nora/privacy/proxy.webp "Geben Sie Host und Port ein. Benutzername und Passwort sind optional.")
 
 ## Website-Daten löschen
 

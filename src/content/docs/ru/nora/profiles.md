@@ -17,27 +17,8 @@ sidebar:
 - **Очистить данные:** выйти из всех аккаунтов в этом профиле и закрыть его вкладки.
 - **Удалить:** удалить профиль, его данные и вкладки. Профиль Default удалить нельзя.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Профили и сессии</h2>
-    <p class="screenshot-card__body">
-      Ваши профили, а под ними — настройки сессий.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Раздел «Профили и сессии» в настройках Nora с четырьмя профилями и параметрами «Один профиль на один сайт» и «Скрывать предложения войти»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Выбор профиля</h2>
-    <p class="screenshot-card__body">
-      Выберите профиль вверху новой вкладки, а затем откройте сайт.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Страница новой вкладки в Nora: профили «Авто», Default, Work и Personal над списком сайтов" />
-    </div>
-  </figure>
-</div>
+![Раздел «Профили и сессии» в настройках Nora с четырьмя профилями и параметрами «Один профиль на один сайт» и «Скрывать предложения войти»](/screenshots/nora/profiles/settings.webp "Ваши профили, а под ними — настройки сессий.")
+![Страница новой вкладки в Nora: профили «Авто», Default, Work и Personal над списком сайтов](/screenshots/nora/profiles/new-tab.webp "Выберите профиль вверху новой вкладки, а затем откройте сайт.")
 
 ## Выбор профиля для вкладки
 
@@ -47,17 +28,7 @@ sidebar:
 
 Ссылки, которые вы открываете из вкладки, остаются в ее профиле.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Открыть заново в профиле</h2>
-    <p class="screenshot-card__body">
-      Откройте текущую страницу в другом аккаунте.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Окно Nora «Открыть вкладку заново в профиле», для страницы Bluesky выбран профиль Default" />
-    </div>
-  </figure>
-</div>
+![Окно Nora «Открыть вкладку заново в профиле», для страницы Bluesky выбран профиль Default](/screenshots/nora/profiles/reopen.webp "Откройте текущую страницу в другом аккаунте.")
 
 ## Автоматическое разделение сайтов
 
@@ -88,14 +59,4 @@ Instagram в этом профиле открывается в версии дл
 
 Любой, у кого есть эти куки, может пользоваться вашим аккаунтом. Никому их не передавайте и удалите копии, когда закончите.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Данные сайта</h2>
-    <p class="screenshot-card__body">
-      Экспортируйте, внедряйте или удаляйте куки открытого сайта.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Инструменты «Данные сайта» в Nora с кнопками «Экспортировать cookies.txt», «Внедрить cookie-файлы» и «Удалить данные сайта»" />
-    </div>
-  </figure>
-</div>
+![Инструменты «Данные сайта» в Nora с кнопками «Экспортировать cookies.txt», «Внедрить cookie-файлы» и «Удалить данные сайта»](/screenshots/nora/profiles/site-data.webp "Экспортируйте, внедряйте или удаляйте куки открытого сайта.")

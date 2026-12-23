@@ -16,27 +16,8 @@ Nora에는 주의를 분산시키는 요소를 숨기는 스위치가 있습니�
 
 Nora를 설치하면 **스크롤 시 X 하단 네비게이션 바 숨기기**만 켜져 있습니다. 여기에서 사이트를 꺼서 새 탭 페이지에서 제거할 수도 있습니다.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">서비스</h2>
-    <p class="screenshot-card__body">
-      사이트별 옵션입니다. X의 옵션이 가장 많습니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="‘X의 Grok UI 숨기기’와 ‘X 반응 수 숨기기’를 비롯한 X용 스위치가 표시된 Nora의 ‘서비스’ 설정" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">사용자 스타일 및 스크립트</h2>
-    <p class="screenshot-card__body">
-      직접 추가한 스타일과 스크립트를 켜거나 끕니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="예시 사용자 지정 스타일과 스크립트가 각각 스위치와 함께 표시된 Nora의 ‘사용자 스타일 및 스크립트’ 페이지" />
-    </div>
-  </figure>
-</div>
+![‘X의 Grok UI 숨기기’와 ‘X 반응 수 숨기기’를 비롯한 X용 스위치가 표시된 Nora의 ‘서비스’ 설정](/screenshots/nora/customization/services.webp "사이트별 옵션입니다. X의 옵션이 가장 많습니다.")
+![예시 사용자 지정 스타일과 스크립트가 각각 스위치와 함께 표시된 Nora의 ‘사용자 스타일 및 스크립트’ 페이지](/screenshots/nora/customization/styles.webp "직접 추가한 스타일과 스크립트를 켜거나 끕니다.")
 
 ## 스타일 추가하기
 
@@ -53,17 +34,7 @@ Nora를 설치하면 **스크롤 시 X 하단 네비게이션 바 숨기기**만
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">사용자 지정 스타일 편집</h2>
-    <p class="screenshot-card__body">
-      사이트를 고르고, 일부 페이지를 제외하고, 결과를 미리 볼 수 있습니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="이름, 호스트 글롭, 제외 경로, CSS 입력란이 있는 Nora의 사용자 지정 스타일 편집기" />
-    </div>
-  </figure>
-</div>
+![이름, 호스트 글롭, 제외 경로, CSS 입력란이 있는 Nora의 사용자 지정 스타일 편집기](/screenshots/nora/customization/style-editor.webp "사이트를 고르고, 일부 페이지를 제외하고, 결과를 미리 볼 수 있습니다.")
 
 ## 적용할 위치 선택하기
 

@@ -16,27 +16,8 @@ Ava **Seadistused → Teenused**. Saidi valikud on selle nime all:
 
 Nora paigaldamisel on sisse lülitatud ainult **Peida kerimisel X-i alumine navigeerimisriba**. Siin saad ka saidi välja lülitada, et eemaldada see uue vahekaardi lehelt.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Teenused</h2>
-    <p class="screenshot-card__body">
-      Iga saidi valikud. Kõige rohkem on neid X-il.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora teenuste seadistused, kus on näha X-i lülitid, sealhulgas „Peida X-i Groki liides“ ja „Peida X-i reageerimiste arvud“" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kasutajastiilid ja skriptid</h2>
-    <p class="screenshot-card__body">
-      Lülita oma stiile ja skripte sisse või välja.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Nora leht „Kasutajastiilid ja skriptid“ kohandatud stiilide ja skriptide näidetega, igaühel oma lüliti" />
-    </div>
-  </figure>
-</div>
+![Nora teenuste seadistused, kus on näha X-i lülitid, sealhulgas „Peida X-i Groki liides“ ja „Peida X-i reageerimiste arvud“](/screenshots/nora/customization/services.webp "Iga saidi valikud. Kõige rohkem on neid X-il.")
+![Nora leht „Kasutajastiilid ja skriptid“ kohandatud stiilide ja skriptide näidetega, igaühel oma lüliti](/screenshots/nora/customization/styles.webp "Lülita oma stiile ja skripte sisse või välja.")
 
 ## Lisa stiil
 
@@ -53,17 +34,7 @@ Näiteks see peidab X-i postitustes olevad pildid:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Muuda kohandatud stiili</h2>
-    <p class="screenshot-card__body">
-      Vali saidid, jäta mõned lehed vahele ja vaata tulemuse eelvaadet.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora kohandatud stiili redaktor nime, serverite mustrite, välistatud asukohtade ja CSS-i väljadega" />
-    </div>
-  </figure>
-</div>
+![Nora kohandatud stiili redaktor nime, serverite mustrite, välistatud asukohtade ja CSS-i väljadega](/screenshots/nora/customization/style-editor.webp "Vali saidid, jäta mõned lehed vahele ja vaata tulemuse eelvaadet.")
 
 ## Vali, kus see kehtib
 

@@ -8,17 +8,7 @@ sidebar:
 
 Лента работает на Android, iOS и компьютерах. Откройте ее со страницы новой вкладки или из меню **⋮** в Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Лента</h2>
-    <p class="screenshot-card__body">
-      Посты из всех источников вместе. Точкой отмечены посты, которые вы еще не видели.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Лента в Nora с постами из аккаунтов Bluesky и Mastodon в одном списке" />
-    </div>
-  </figure>
-</div>
+![Лента в Nora с постами из аккаунтов Bluesky и Mastodon в одном списке](/screenshots/nora/feed/timeline.webp "Посты из всех источников вместе. Точкой отмечены посты, которые вы еще не видели.")
 
 ## За чем можно следить
 
@@ -41,27 +31,8 @@ sidebar:
 
 **Из файла:** откройте **Управление источниками** в том же меню и выберите **⋮ → Импортировать источники...**. Можно импортировать файл OPML или файл `.txt`, где в каждой строке указана одна ссылка на профиль. Папки OPML станут подборками. Импортируются только ссылки на перечисленные выше сети, остальные RSS-каналы пропускаются.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Отслеживание</h2>
-    <p class="screenshot-card__body">
-      Следите за профилем, открытым в текущей вкладке.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Меню Nora с тремя точками на профиле Bluesky, пункт «Отслеживать @bsky.app» выключен" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Добавить источники</h2>
-    <p class="screenshot-card__body">
-      Вставьте сразу несколько ссылок на профили.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Окно «Добавить источники» с тремя вставленными ссылками, распознанными как источники Bluesky, Mastodon и Reddit" />
-    </div>
-  </figure>
-</div>
+![Меню Nora с тремя точками на профиле Bluesky, пункт «Отслеживать @bsky.app» выключен](/screenshots/nora/feed/watch-menu.webp "Следите за профилем, открытым в текущей вкладке.")
+![Окно «Добавить источники» с тремя вставленными ссылками, распознанными как источники Bluesky, Mastodon и Reddit](/screenshots/nora/feed/add-sources.webp "Вставьте сразу несколько ссылок на профили.")
 
 ## Распределение источников по подборкам
 
@@ -73,27 +44,8 @@ sidebar:
 
 Чтобы открывать подборку прямо со страницы новой вкладки, переключитесь на нее и выберите **Закрепить на странице новой вкладки** в меню подборок.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Меню подборок</h2>
-    <p class="screenshot-card__body">
-      Переключайте подборки, добавляйте источники и открывайте настройки.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Меню подборок в Ленте: пункты «Все источники», Design, Tech и Visuals, ниже — действия с источниками и настройки" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Настройки подборки</h2>
-    <p class="screenshot-card__body">
-      Отметьте источники, которые должны входить в подборку.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Окно «Настройки подборки» для подборки Design: уведомления включены, проверка каждые 30 минут, отмечены три источника" />
-    </div>
-  </figure>
-</div>
+![Меню подборок в Ленте: пункты «Все источники», Design, Tech и Visuals, ниже — действия с источниками и настройки](/screenshots/nora/feed/timeline-menu.webp "Переключайте подборки, добавляйте источники и открывайте настройки.")
+![Окно «Настройки подборки» для подборки Design: уведомления включены, проверка каждые 30 минут, отмечены три источника](/screenshots/nora/feed/timeline-settings.webp "Отметьте источники, которые должны входить в подборку.")
 
 ## Чтение постов и просмотр медиа
 
@@ -103,27 +55,8 @@ sidebar:
 - **Сохранить медиа:** откройте фото или видео на весь экран и сохраните его либо выберите **Сохранить медиа** в меню **⋮** поста.
 - **Масштаб:** на мобильном устройстве сведите или разведите пальцы, на компьютере прокручивайте, удерживая `Ctrl`/`Cmd`.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Фото и видео</h2>
-    <p class="screenshot-card__body">
-      В сетке показаны только посты с медиа.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Лента с постами, содержащими фото и видео, в виде сетки из трех столбцов" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Один источник</h2>
-    <p class="screenshot-card__body">
-      Нажмите на стрелку рядом с именем пользователя, чтобы узнать, когда источник проверялся в последний раз.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Лента с постами одного источника Bluesky: последняя проверка, самый новый пост, интервал проверки, аккаунт и состояние уведомлений" />
-    </div>
-  </figure>
-</div>
+![Лента с постами, содержащими фото и видео, в виде сетки из трех столбцов](/screenshots/nora/feed/media-grid.webp "В сетке показаны только посты с медиа.")
+![Лента с постами одного источника Bluesky: последняя проверка, самый новый пост, интервал проверки, аккаунт и состояние уведомлений](/screenshots/nora/feed/source-details.webp "Нажмите на стрелку рядом с именем пользователя, чтобы узнать, когда источник проверялся в последний раз.")
 
 ## Частота проверки и уведомления
 
@@ -145,17 +78,7 @@ sidebar:
 
 Если у вас несколько профилей, для каждой сети можно выбрать, какой из них использовать. Чтобы проверять всё без аккаунта, выключите **Использовать мои аккаунты**. Анонимный профиль никогда не используется.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Общие настройки ленты</h2>
-    <p class="screenshot-card__body">
-      Значения по умолчанию для всех источников и аккаунт для каждой сети.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Окно «Общие настройки ленты»: интервал проверки, число хранимых постов на источник, параметр «Использовать мои аккаунты» и выбор аккаунта для каждой сети" />
-    </div>
-  </figure>
-</div>
+![Окно «Общие настройки ленты»: интервал проверки, число хранимых постов на источник, параметр «Использовать мои аккаунты» и выбор аккаунта для каждой сети](/screenshots/nora/feed/feed-settings.webp "Значения по умолчанию для всех источников и аккаунт для каждой сети.")
 
 ## Если источник перестал обновляться
 
@@ -178,17 +101,7 @@ sidebar:
 - **Резервная копия настроек:** источники и подборки включаются в экспорт из раздела **Настройки → Резервное копирование**.
 - **Синхронизация:** если включить в Nora необязательную синхронизацию, источники и подборки будут синхронизироваться между устройствами. Настройки уведомлений остаются отдельными на каждом устройстве.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Управление источниками</h2>
-    <p class="screenshot-card__body">
-      В каждой строке указаны последний пост и последняя успешная проверка.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Экран «Управление источниками» с восемью источниками, поиском, сортировкой и фильтрами по сети" />
-    </div>
-  </figure>
-</div>
+![Экран «Управление источниками» с восемью источниками, поиском, сортировкой и фильтрами по сети](/screenshots/nora/feed/manage-sources.webp "В каждой строке указаны последний пост и последняя успешная проверка.")
 
 ## Хранилище и другие настройки
 

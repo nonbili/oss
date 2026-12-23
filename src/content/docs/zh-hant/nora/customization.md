@@ -16,27 +16,8 @@ Nora 提供了一些開關，可隱藏常見的干擾內容。你也可以為任
 
 安裝 Nora 後，只有 **捲動時隱藏 X 底部導覽列** 是開啟的。你也可以在這裡關閉某個網站，將它從新分頁中移除。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">服務</h2>
-    <p class="screenshot-card__body">
-      各個網站的選項，其中 X 的選項最多。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora 的「服務」設定，顯示 X 的各項開關，包括「隱藏 X 的 Grok 介面」和「隱藏 X 的互動次數」" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">使用者樣式與腳本</h2>
-    <p class="screenshot-card__body">
-      開啟或關閉你自己的樣式和腳本。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Nora 的「使用者樣式與腳本」頁面，列出範例自訂樣式和腳本，每一項都有開關" />
-    </div>
-  </figure>
-</div>
+![Nora 的「服務」設定，顯示 X 的各項開關，包括「隱藏 X 的 Grok 介面」和「隱藏 X 的互動次數」](/screenshots/nora/customization/services.webp "各個網站的選項，其中 X 的選項最多。")
+![Nora 的「使用者樣式與腳本」頁面，列出範例自訂樣式和腳本，每一項都有開關](/screenshots/nora/customization/styles.webp "開啟或關閉你自己的樣式和腳本。")
 
 ## 新增樣式
 
@@ -53,17 +34,7 @@ Nora 提供了一些開關，可隱藏常見的干擾內容。你也可以為任
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">編輯自訂樣式</h2>
-    <p class="screenshot-card__body">
-      選擇網站、略過部分頁面，並預覽結果。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora 的自訂樣式編輯器，包含名稱、主機比對規則、排除路徑和 CSS 欄位" />
-    </div>
-  </figure>
-</div>
+![Nora 的自訂樣式編輯器，包含名稱、主機比對規則、排除路徑和 CSS 欄位](/screenshots/nora/customization/style-editor.webp "選擇網站、略過部分頁面，並預覽結果。")
 
 ## 選擇適用範圍
 

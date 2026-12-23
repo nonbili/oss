@@ -12,17 +12,7 @@ sidebar:
 
 Если страница не работает, выключите **Блокировать рекламу на этом сайте** в ее меню **⋮**. На компьютере этот пункт находится в меню вкладки. На других сайтах блокировка останется включенной.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Предпочтения</h2>
-    <p class="screenshot-card__body">
-      Параметры списков фильтрации, WebRTC и прокси находятся в конце страницы.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Раздел «Предпочтения» в Nora: параметры «Включить списки фильтрации» и «Предотвращать утечку IP через WebRTC» включены, «Включить прокси» выключен" />
-    </div>
-  </figure>
-</div>
+![Раздел «Предпочтения» в Nora: параметры «Включить списки фильтрации» и «Предотвращать утечку IP через WebRTC» включены, «Включить прокси» выключен](/screenshots/nora/privacy/blocklist.webp "Параметры списков фильтрации, WebRTC и прокси находятся в конце страницы.")
 
 ## Удаление параметров отслеживания из ссылок
 
@@ -42,17 +32,7 @@ sidebar:
 - На Android, пока заданы имя пользователя и пароль, подключением к прокси могут пользоваться и другие приложения на устройстве.
 - iOS 16 поддерживает только HTTP-прокси и только для Ленты. Для всего остального нужна iOS 17 или новее.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Прокси</h2>
-    <p class="screenshot-card__body">
-      Введите хост и порт. Имя пользователя и пароль необязательны.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Настройки прокси в Nora с типами HTTP и SOCKS и полями для хоста, порта, имени пользователя и пароля" />
-    </div>
-  </figure>
-</div>
+![Настройки прокси в Nora с типами HTTP и SOCKS и полями для хоста, порта, имени пользователя и пароля](/screenshots/nora/privacy/proxy.webp "Введите хост и порт. Имя пользователя и пароль необязательны.")
 
 ## Удаление данных сайта
 

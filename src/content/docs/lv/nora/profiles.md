@@ -17,27 +17,8 @@ Atveriet **Iestatījumi → Profili un sesijas** un pieskarieties **+**. Piešķ
 - **Notīrīt datus:** Izrakstieties no visām vietnēm šajā profilā un aizveriet tā cilnes.
 - **Dzēst:** Noņemiet profilu, tā datus un cilnes. Profilu Default nevar izdzēst.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profili un sesijas</h2>
-    <p class="screenshot-card__body">
-      Jūsu profili, zem tiem sesiju iestatījumi.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora iestatījumi “Profili un sesijas” ar četriem profiliem, “Viens profils katrai vietnei” un “Paslēpt pieteikšanās uzvednes”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Izvēlieties profilu</h2>
-    <p class="screenshot-card__body">
-      Jaunas cilnes augšdaļā izvēlieties profilu un pēc tam atveriet vietni.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora jaunas cilnes lapa ar profiliem Automātisks, Default, Work un Personal virs vietņu saraksta" />
-    </div>
-  </figure>
-</div>
+![Nora iestatījumi “Profili un sesijas” ar četriem profiliem, “Viens profils katrai vietnei” un “Paslēpt pieteikšanās uzvednes”](/screenshots/nora/profiles/settings.webp "Jūsu profili, zem tiem sesiju iestatījumi.")
+![Nora jaunas cilnes lapa ar profiliem Automātisks, Default, Work un Personal virs vietņu saraksta](/screenshots/nora/profiles/new-tab.webp "Jaunas cilnes augšdaļā izvēlieties profilu un pēc tam atveriet vietni.")
 
 ## Cilnes profila izvēle
 
@@ -47,17 +28,7 @@ Atveriet **Iestatījumi → Profili un sesijas** un pieskarieties **+**. Piešķ
 
 Saites, kuras atverat no cilnes, paliek šīs cilnes profilā.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Atkārtoti atvērt profilā</h2>
-    <p class="screenshot-card__body">
-      Pārslēdziet pašreizējo lapu uz citu kontu.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora logs “Atkārtoti atvērt cilni profilā” Bluesky lapai, kurā atlasīts Default" />
-    </div>
-  </figure>
-</div>
+![Nora logs “Atkārtoti atvērt cilni profilā” Bluesky lapai, kurā atlasīts Default](/screenshots/nora/profiles/reopen.webp "Pārslēdziet pašreizējo lapu uz citu kontu.")
 
 ## Automātiska visu vietņu nošķiršana
 
@@ -88,14 +59,4 @@ Dažas vietnes neļauj pierakstīties lietotnē. Tādā gadījumā nokopējiet s
 
 Ikviens, kam ir šīs sīkdatnes, var izmantot jūsu kontu. Nekopīgojiet tās un, kad esat pabeidzis, izdzēsiet kopijas.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Vietnes dati</h2>
-    <p class="screenshot-card__body">
-      Eksportējiet, injicējiet vai notīriet atvērtās vietnes sīkdatnes.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora vietnes datu rīki ar pogām “Eksportēt cookies.txt”, “Injicēt sīkdatni” un “Notīrīt vietnes datus”" />
-    </div>
-  </figure>
-</div>
+![Nora vietnes datu rīki ar pogām “Eksportēt cookies.txt”, “Injicēt sīkdatni” un “Notīrīt vietnes datus”](/screenshots/nora/profiles/site-data.webp "Eksportējiet, injicējiet vai notīriet atvērtās vietnes sīkdatnes.")

@@ -16,27 +16,8 @@ Buka **Pengaturan → Layanan**. Opsi untuk setiap situs muncul di bawah namanya
 
 Saat Nora dipasang, hanya **Sembunyikan bilah nav bawah X saat menggulir** yang aktif. Di sini Anda juga dapat menonaktifkan situs untuk menghapusnya dari halaman tab baru.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Layanan</h2>
-    <p class="screenshot-card__body">
-      Opsi untuk setiap situs. X punya paling banyak.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Pengaturan Layanan Nora yang menampilkan sakelar untuk X, termasuk Sembunyikan antarmuka Grok di X dan Sembunyikan jumlah interaksi di X" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Gaya & Skrip Pengguna</h2>
-    <p class="screenshot-card__body">
-      Aktifkan atau nonaktifkan gaya dan skrip Anda sendiri.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Halaman Gaya & Skrip Pengguna Nora dengan contoh gaya dan skrip kustom, masing-masing dengan sakelar" />
-    </div>
-  </figure>
-</div>
+![Pengaturan Layanan Nora yang menampilkan sakelar untuk X, termasuk Sembunyikan antarmuka Grok di X dan Sembunyikan jumlah interaksi di X](/screenshots/nora/customization/services.webp "Opsi untuk setiap situs. X punya paling banyak.")
+![Halaman Gaya & Skrip Pengguna Nora dengan contoh gaya dan skrip kustom, masing-masing dengan sakelar](/screenshots/nora/customization/styles.webp "Aktifkan atau nonaktifkan gaya dan skrip Anda sendiri.")
 
 ## Tambahkan Gaya
 
@@ -53,17 +34,7 @@ Misalnya, kode ini menyembunyikan gambar dalam postingan di X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Edit gaya kustom</h2>
-    <p class="screenshot-card__body">
-      Pilih situs, lewati beberapa halaman, dan pratinjau hasilnya.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Editor gaya kustom Nora dengan kolom untuk nama, glob host, jalur yang dikecualikan, dan CSS" />
-    </div>
-  </figure>
-</div>
+![Editor gaya kustom Nora dengan kolom untuk nama, glob host, jalur yang dikecualikan, dan CSS](/screenshots/nora/customization/style-editor.webp "Pilih situs, lewati beberapa halaman, dan pratinjau hasilnya.")
 
 ## Tentukan Tempat Penerapannya
 

@@ -8,17 +8,7 @@ Akış, seçtiğiniz hesapların yeni gönderilerini sekiz sosyal ağdan toplar 
 
 Akış; Android, iOS ve masaüstünde çalışır. Yeni sekme sayfasından veya Nora'nın **⋮** menüsünden açabilirsiniz.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Akış</h2>
-    <p class="screenshot-card__body">
-      Tüm kaynaklardan gelen gönderiler bir arada. Henüz görmediğiniz gönderiler noktayla işaretlenir.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Bluesky ve Mastodon hesaplarının gönderilerini tek bir zaman çizelgesinde gösteren Nora Akış ekranı" />
-    </div>
-  </figure>
-</div>
+![Bluesky ve Mastodon hesaplarının gönderilerini tek bir zaman çizelgesinde gösteren Nora Akış ekranı](/screenshots/nora/feed/timeline.webp "Tüm kaynaklardan gelen gönderiler bir arada. Henüz görmediğiniz gönderiler noktayla işaretlenir.")
 
 ## Neleri Takip Edebilirsiniz?
 
@@ -41,27 +31,8 @@ Nora, takip ettiğiniz her hesaba veya topluluğa **kaynak** der.
 
 **Dosyadan:** Aynı menüden **Kaynakları yönet** ekranını açın, ardından **⋮ → Kaynakları içe aktar…** seçeneğini belirleyin. Bir OPML dosyasını veya her satırında bir profil bağlantısı bulunan bir `.txt` dosyasını içe aktarabilirsiniz. OPML klasörleri zaman çizelgesine dönüşür. Yalnızca yukarıdaki ağlara ait bağlantılar içe aktarılır, diğer RSS akışları atlanır.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">İzleme</h2>
-    <p class="screenshot-card__body">
-      Geçerli sekmede açık olan profili izleyin.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Bir Bluesky profilinde Nora'nın üç nokta menüsü, “@bsky.app'u izle” seçeneği kapalı" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kaynak ekle</h2>
-    <p class="screenshot-card__body">
-      Birden fazla profil bağlantısını tek seferde yapıştırın.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Yapıştırılan üç bağlantının Bluesky, Mastodon ve Reddit kaynağı olarak tanındığı “Kaynak ekle” penceresi" />
-    </div>
-  </figure>
-</div>
+![Bir Bluesky profilinde Nora'nın üç nokta menüsü, “@bsky.app'u izle” seçeneği kapalı](/screenshots/nora/feed/watch-menu.webp "Geçerli sekmede açık olan profili izleyin.")
+![Yapıştırılan üç bağlantının Bluesky, Mastodon ve Reddit kaynağı olarak tanındığı “Kaynak ekle” penceresi](/screenshots/nora/feed/add-sources.webp "Birden fazla profil bağlantısını tek seferde yapıştırın.")
 
 ## Kaynakları Zaman Çizelgelerine Ayırma
 
@@ -73,27 +44,8 @@ Bir kaynak aynı anda yalnızca bir zaman çizelgesinde bulunur. Başka bir zama
 
 Bir zaman çizelgesini doğrudan yeni sekme sayfasından açmak için o zaman çizelgesine geçin ve zaman çizelgesi menüsünden **Yeni sekme sayfasına sabitle** seçeneğini belirleyin.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Zaman Çizelgesi Menüsü</h2>
-    <p class="screenshot-card__body">
-      Zaman çizelgeleri arasında geçiş yapın, kaynak ekleyin veya ayarları açın.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Kaynak ve ayar işlemlerinin üzerinde “Tüm kaynaklar”, Design, Tech ve Visuals seçeneklerini listeleyen Akış zaman çizelgesi menüsü" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Zaman çizelgesi ayarları</h2>
-    <p class="screenshot-card__body">
-      Zaman çizelgesinde yer alacak kaynakları işaretleyin.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Design zaman çizelgesi için “Zaman çizelgesi ayarları” ekranı: bildirimler açık, kontrol aralığı 30 dakika ve üç kaynak işaretli" />
-    </div>
-  </figure>
-</div>
+![Kaynak ve ayar işlemlerinin üzerinde “Tüm kaynaklar”, Design, Tech ve Visuals seçeneklerini listeleyen Akış zaman çizelgesi menüsü](/screenshots/nora/feed/timeline-menu.webp "Zaman çizelgeleri arasında geçiş yapın, kaynak ekleyin veya ayarları açın.")
+![Design zaman çizelgesi için “Zaman çizelgesi ayarları” ekranı: bildirimler açık, kontrol aralığı 30 dakika ve üç kaynak işaretli](/screenshots/nora/feed/timeline-settings.webp "Zaman çizelgesinde yer alacak kaynakları işaretleyin.")
 
 ## Gönderileri Okuma ve Medyaya Göz Atma
 
@@ -103,27 +55,8 @@ Bir zaman çizelgesini doğrudan yeni sekme sayfasından açmak için o zaman ç
 - **Medyayı kaydedin:** Bir fotoğrafı veya videoyu tam ekran açıp kaydedin ya da gönderinin **⋮** menüsünden **Medyayı kaydet** seçeneğini belirleyin.
 - **Yakınlaştırın:** Mobilde iki parmağınızı kullanın, masaüstünde `Ctrl`/`Cmd` tuşunu basılı tutarak kaydırın.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Fotoğraflar ve Videolar</h2>
-    <p class="screenshot-card__body">
-      Izgara yalnızca medya içeren gönderileri gösterir.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Fotoğraf ve video gönderilerini üç sütunlu ızgarada gösteren Akış" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tek Kaynak</h2>
-    <p class="screenshot-card__body">
-      Kaynağın en son ne zaman kontrol edildiğini görmek için kullanıcı adının yanındaki oka dokunun.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Tek bir Bluesky kaynağına göre filtrelenmiş Akış: son kontrol, en yeni gönderi, kontrol aralığı, hesap ve bildirim durumu" />
-    </div>
-  </figure>
-</div>
+![Fotoğraf ve video gönderilerini üç sütunlu ızgarada gösteren Akış](/screenshots/nora/feed/media-grid.webp "Izgara yalnızca medya içeren gönderileri gösterir.")
+![Tek bir Bluesky kaynağına göre filtrelenmiş Akış: son kontrol, en yeni gönderi, kontrol aralığı, hesap ve bildirim durumu](/screenshots/nora/feed/source-details.webp "Kaynağın en son ne zaman kontrol edildiğini görmek için kullanıcı adının yanındaki oka dokunun.")
 
 ## Kontrol Sıklığını ve Bildirimleri Ayarlama
 
@@ -145,17 +78,7 @@ Android ve iOS'ta arka plan kontrollerinin ne zaman çalışacağına sistem kar
 
 Birden fazla profiliniz varsa her ağ için hangisinin kullanılacağını seçebilirsiniz. Her şeyi hesap kullanmadan kontrol etmek için **Giriş bilgilerimi kullan** ayarını kapatın. Gizli profil hiçbir zaman kullanılmaz.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Küresel Akış ayarları</h2>
-    <p class="screenshot-card__body">
-      Tüm kaynaklar için varsayılanlar ve her ağda kullanılacak hesap.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="“Küresel Akış ayarları” ekranı: kontrol aralığı, kaynak başına saklanan gönderiler, “Giriş bilgilerimi kullan” ayarı ve her ağ için hesap seçimi" />
-    </div>
-  </figure>
-</div>
+![“Küresel Akış ayarları” ekranı: kontrol aralığı, kaynak başına saklanan gönderiler, “Giriş bilgilerimi kullan” ayarı ve her ağ için hesap seçimi](/screenshots/nora/feed/feed-settings.webp "Tüm kaynaklar için varsayılanlar ve her ağda kullanılacak hesap.")
 
 ## Bir Kaynak Güncellenmeyi Bırakırsa
 
@@ -178,17 +101,7 @@ Kaynaklarınızı başka bir yere taşımak için:
 - **Ayar yedeği:** **Ayarlar → Yedekleme** bölümünden dışa aktardığınızda kaynaklar ve zaman çizelgeleri de dahil edilir.
 - **Senkronizasyon:** Nora'nın isteğe bağlı senkronizasyonu açıkken kaynaklar ve zaman çizelgeleri cihazlar arasında senkronize edilir. Bildirim tercihleri her cihazda ayrı kalır.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kaynakları yönet</h2>
-    <p class="screenshot-card__body">
-      Her satırda en son gönderi ve son başarılı kontrol gösterilir.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Sekiz kaynağı arama, sıralama ve ağ filtreleriyle listeleyen “Kaynakları yönet” ekranı" />
-    </div>
-  </figure>
-</div>
+![Sekiz kaynağı arama, sıralama ve ağ filtreleriyle listeleyen “Kaynakları yönet” ekranı](/screenshots/nora/feed/manage-sources.webp "Her satırda en son gönderi ve son başarılı kontrol gösterilir.")
 
 ## Depolama ve Diğer Ayarlar
 

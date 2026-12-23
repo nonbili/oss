@@ -12,17 +12,7 @@ L'option **Activer la liste de blocage réseau**, dans **Paramètres → Préfé
 
 Si une page ne fonctionne pas, désactivez **Bloquer les publicités sur ce site** dans son menu **⋮**. Sur ordinateur, l'option se trouve dans le menu de l'onglet. Le blocage reste actif sur les autres sites.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Préférences</h2>
-    <p class="screenshot-card__body">
-      Les paramètres de la liste de blocage, de WebRTC et du proxy se trouvent en bas de la page.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Les Préférences de Nora avec Activer la liste de blocage réseau et Empêcher les fuites d'IP WebRTC activés, et Activer le proxy désactivé" />
-    </div>
-  </figure>
-</div>
+![Les Préférences de Nora avec Activer la liste de blocage réseau et Empêcher les fuites d'IP WebRTC activés, et Activer le proxy désactivé](/screenshots/nora/privacy/blocklist.webp "Les paramètres de la liste de blocage, de WebRTC et du proxy se trouvent en bas de la page.")
 
 ## Supprimer le suivi des liens
 
@@ -42,17 +32,7 @@ Sur Android et iOS, activez **Activer le proxy** dans **Paramètres → Préfér
 - Sur Android, les autres applications de votre appareil peuvent utiliser la connexion au proxy tant qu'un nom d'utilisateur et un mot de passe sont définis.
 - iOS 16 ne prend en charge qu'un proxy HTTP, et uniquement pour le flux. Tout le reste nécessite iOS 17 ou une version ultérieure.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Saisissez un hôte et un port. Le nom d'utilisateur et le mot de passe sont facultatifs.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Les paramètres de proxy de Nora avec les types HTTP et SOCKS et des champs pour l'hôte, le port, le nom d'utilisateur et le mot de passe" />
-    </div>
-  </figure>
-</div>
+![Les paramètres de proxy de Nora avec les types HTTP et SOCKS et des champs pour l'hôte, le port, le nom d'utilisateur et le mot de passe](/screenshots/nora/privacy/proxy.webp "Saisissez un hôte et un port. Le nom d'utilisateur et le mot de passe sont facultatifs.")
 
 ## Effacer les données d'un site
 

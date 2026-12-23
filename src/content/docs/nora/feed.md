@@ -8,17 +8,7 @@ Feed collects new posts from the accounts you choose, across eight social networ
 
 Feed works on Android, iOS, and desktop. Open it from the new tab page or from Nora's **⋮** menu.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      Posts from every source together. A dot marks posts you haven't seen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Nora's Feed showing posts from Bluesky and Mastodon accounts in one timeline" />
-    </div>
-  </figure>
-</div>
+![Nora's Feed showing posts from Bluesky and Mastodon accounts in one timeline](/screenshots/nora/feed/timeline.webp "Posts from every source together. A dot marks posts you haven't seen.")
 
 ## What You Can Follow
 
@@ -41,27 +31,8 @@ Most Facebook profiles, and all groups, only show their posts to a logged-in acc
 
 **From a file:** Open **Manage sources** from the same menu, then choose **⋮ → Import sources…**. You can import an OPML file or a `.txt` file with one profile link per line. OPML folders become timelines. Only links to the networks above are imported, so other RSS feeds are skipped.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Watch</h2>
-    <p class="screenshot-card__body">
-      Watch the profile that's open in the current tab.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Nora's three-dot menu on a Bluesky profile, with Watch @bsky.app switched off" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Add Sources</h2>
-    <p class="screenshot-card__body">
-      Paste several profile links at once.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Add sources dialog with three pasted links recognized as Bluesky, Mastodon, and Reddit sources" />
-    </div>
-  </figure>
-</div>
+![Nora's three-dot menu on a Bluesky profile, with Watch @bsky.app switched off](/screenshots/nora/feed/watch-menu.webp "Watch the profile that's open in the current tab.")
+![Add sources dialog with three pasted links recognized as Bluesky, Mastodon, and Reddit sources](/screenshots/nora/feed/add-sources.webp "Paste several profile links at once.")
 
 ## Organize Sources Into Timelines
 
@@ -73,27 +44,8 @@ In **Timeline settings**, you can change a timeline's name, emoji, sources, noti
 
 To open a timeline straight from the new tab page, switch to it and choose **Pin to new tab page** from the timeline menu.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Timeline Menu</h2>
-    <p class="screenshot-card__body">
-      Switch timelines, add sources, or open settings.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Feed's timeline menu listing All sources, Design, Tech, and Visuals above the source and settings actions" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Timeline Settings</h2>
-    <p class="screenshot-card__body">
-      Tick the sources that belong in the timeline.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Timeline settings for a Design timeline with notifications on, a 30-minute check interval, and three sources ticked" />
-    </div>
-  </figure>
-</div>
+![Feed's timeline menu listing All sources, Design, Tech, and Visuals above the source and settings actions](/screenshots/nora/feed/timeline-menu.webp "Switch timelines, add sources, or open settings.")
+![Timeline settings for a Design timeline with notifications on, a 30-minute check interval, and three sources ticked](/screenshots/nora/feed/timeline-settings.webp "Tick the sources that belong in the timeline.")
 
 ## Read Posts and Browse Media
 
@@ -103,27 +55,8 @@ To open a timeline straight from the new tab page, switch to it and choose **Pin
 - **Save media:** Open a photo or video full screen to save it, or choose **Save media** from the post's **⋮** menu.
 - **Zoom:** Pinch on mobile, or hold `Ctrl`/`Cmd` and scroll on desktop.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Photos and Videos</h2>
-    <p class="screenshot-card__body">
-      The grid shows only posts with media.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Feed showing photo and video posts in a three-column grid" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">One Source</h2>
-    <p class="screenshot-card__body">
-      Tap the arrow beside the handle to see when it was last checked.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Feed filtered to one Bluesky source, with its last check, newest post, check interval, account, and notification status" />
-    </div>
-  </figure>
-</div>
+![Feed showing photo and video posts in a three-column grid](/screenshots/nora/feed/media-grid.webp "The grid shows only posts with media.")
+![Feed filtered to one Bluesky source, with its last check, newest post, check interval, account, and notification status](/screenshots/nora/feed/source-details.webp "Tap the arrow beside the handle to see when it was last checked.")
 
 ## Choose When Nora Checks and Notifies
 
@@ -145,17 +78,7 @@ On Android and iOS, the system decides when background checks run, so posts and 
 
 If you have more than one profile, you can choose which one to use for each network. Turn **Use my logins** off to check everything without an account. The Anonymous profile is never used.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Global Feed Settings</h2>
-    <p class="screenshot-card__body">
-      Defaults for every source, and the account to use for each network.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Global feed settings with check interval, posts kept per source, Use my logins, and an account choice for each network" />
-    </div>
-  </figure>
-</div>
+![Global feed settings with check interval, posts kept per source, Use my logins, and an account choice for each network](/screenshots/nora/feed/feed-settings.webp "Defaults for every source, and the account to use for each network.")
 
 ## If a Source Stops Updating
 
@@ -178,17 +101,7 @@ To move your sources elsewhere:
 - **Settings backup:** Sources and timelines are included when you export from **Settings → Backup**.
 - **Sync:** With Nora's optional sync on, sources and timelines sync across devices. Notification choices stay on each device.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Manage Sources</h2>
-    <p class="screenshot-card__body">
-      Each row shows the latest post and the last successful check.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Manage sources screen listing eight sources with search, sorting, and network filters" />
-    </div>
-  </figure>
-</div>
+![Manage sources screen listing eight sources with search, sorting, and network filters](/screenshots/nora/feed/manage-sources.webp "Each row shows the latest post and the last successful check.")
 
 ## Storage and Other Settings
 

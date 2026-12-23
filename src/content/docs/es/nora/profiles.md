@@ -17,27 +17,8 @@ El menú **⋮** junto a cada perfil tiene estas acciones:
 - **Limpiar datos:** Cierra todas las sesiones de este perfil y también sus pestañas.
 - **Eliminar:** Elimina el perfil, sus datos y sus pestañas. El perfil Default no se puede eliminar.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Perfiles y Sesiones</h2>
-    <p class="screenshot-card__body">
-      Tus perfiles, con los ajustes de sesión debajo.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Ajustes de Perfiles y Sesiones de Nora con cuatro perfiles, Un perfil por sitio y Ocultar las solicitudes de inicio de sesión" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Elige un perfil</h2>
-    <p class="screenshot-card__body">
-      Elige un perfil en la parte superior de una nueva pestaña y abre un sitio.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Página de nueva pestaña de Nora con los perfiles Auto, Default, Work y Personal encima de la lista de sitios" />
-    </div>
-  </figure>
-</div>
+![Ajustes de Perfiles y Sesiones de Nora con cuatro perfiles, Un perfil por sitio y Ocultar las solicitudes de inicio de sesión](/screenshots/nora/profiles/settings.webp "Tus perfiles, con los ajustes de sesión debajo.")
+![Página de nueva pestaña de Nora con los perfiles Auto, Default, Work y Personal encima de la lista de sitios](/screenshots/nora/profiles/new-tab.webp "Elige un perfil en la parte superior de una nueva pestaña y abre un sitio.")
 
 ## Elige el perfil de una pestaña
 
@@ -47,17 +28,7 @@ El menú **⋮** junto a cada perfil tiene estas acciones:
 
 Los enlaces que abres desde una pestaña se quedan en el perfil de esa pestaña.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Reabrir en perfil</h2>
-    <p class="screenshot-card__body">
-      Cambia la página actual a otra cuenta.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Ventana Reabrir pestaña en perfil de Nora, con Default seleccionado para una página de Bluesky" />
-    </div>
-  </figure>
-</div>
+![Ventana Reabrir pestaña en perfil de Nora, con Default seleccionado para una página de Bluesky](/screenshots/nora/profiles/reopen.webp "Cambia la página actual a otra cuenta.")
 
 ## Separa cada sitio automáticamente
 
@@ -88,14 +59,4 @@ Algunos sitios no permiten iniciar sesión dentro de una aplicación. Si te ocur
 
 Cualquiera que tenga estas cookies puede usar tu cuenta. No las compartas y borra las copias cuando termines.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Datos del sitio</h2>
-    <p class="screenshot-card__body">
-      Exporta, inyecta o borra las cookies del sitio que está abierto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Herramientas de Datos del sitio de Nora con botones para Exportar cookies.txt, Inyectar cookie y Limpiar datos del sitio" />
-    </div>
-  </figure>
-</div>
+![Herramientas de Datos del sitio de Nora con botones para Exportar cookies.txt, Inyectar cookie y Limpiar datos del sitio](/screenshots/nora/profiles/site-data.webp "Exporta, inyecta o borra las cookies del sitio que está abierto.")

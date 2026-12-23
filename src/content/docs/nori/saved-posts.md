@@ -6,17 +6,7 @@ sidebar:
 ---
 When you bookmark a social post, Nori saves a copy of it on your device. You can still read the copy when you're offline or after the original is deleted. This is on by default in the mobile app, desktop app, and browser extension.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Saved post</h2>
-    <p class="screenshot-card__body">
-      The post appears in full in your list.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/saved-post.webp" width="1080" height="2220" alt="A saved Bluesky post in Nori with the author, date, text, and image" />
-    </div>
-  </figure>
-</div>
+![A saved Bluesky post in Nori with the author, date, text, and image](/screenshots/nori/saved-posts/saved-post.webp "The post appears in full in your list.")
 
 ## See Your Saved Posts
 
@@ -27,27 +17,8 @@ Saved posts appear only in the **Preview** view. Nori starts in **Compact**, whi
 
 Tap a saved post to open the original.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Bookmark view</h2>
-    <p class="screenshot-card__body">
-      Choose Preview to see saved posts.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/bookmark-view.webp" width="1080" height="2220" alt="Nori's Appearance settings with Preview selected under Bookmark view" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Save social posts offline</h2>
-    <p class="screenshot-card__body">
-      Automatic saving is on by default.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/setting.webp" width="1080" height="2220" alt="Nori's settings with Save social posts offline switched on under General" />
-    </div>
-  </figure>
-</div>
+![Nori's Appearance settings with Preview selected under Bookmark view](/screenshots/nori/saved-posts/bookmark-view.webp "Choose Preview to see saved posts.")
+![Nori's settings with Save social posts offline switched on under General](/screenshots/nori/saved-posts/setting.webp "Automatic saving is on by default.")
 
 ## What Nori Saves
 
@@ -73,27 +44,8 @@ If Facebook, Instagram, Threads, or TikTok refuses, the mobile app opens the pos
 - **Get the latest version:** Choose **Edit**, then tap **Refresh** next to **Saved post**. If the site now returns less than you have, Nori keeps your copy.
 - **Delete the copy:** Delete the bookmark. If you bookmarked the same post more than once, delete them all.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Post menu</h2>
-    <p class="screenshot-card__body">
-      Long-press a post to copy its text or share it.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/menu.webp" width="1080" height="2220" alt="The menu for a saved post in Nori, with Copy text and Share as image" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Refresh</h2>
-    <p class="screenshot-card__body">
-      See when the copy was saved, and update it.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/refresh.webp" width="1080" height="2220" alt="Nori's Edit bookmark window showing the date a post was saved and a Refresh button" />
-    </div>
-  </figure>
-</div>
+![The menu for a saved post in Nori, with Copy text and Share as image](/screenshots/nori/saved-posts/menu.webp "Long-press a post to copy its text or share it.")
+![Nori's Edit bookmark window showing the date a post was saved and a Refresh button](/screenshots/nori/saved-posts/refresh.webp "See when the copy was saved, and update it.")
 
 ## Share A Post As An Image
 
@@ -101,17 +53,7 @@ In the mobile app, long-press a post and choose **Share as image**. Pick a light
 
 This also works for bookmarks that aren't social posts.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Share as image</h2>
-    <p class="screenshot-card__body">
-      Preview the picture before you send it.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nori/saved-posts/share-as-image.webp" width="1080" height="2220" alt="Nori's Share as image window with a Bluesky post, light and dark backgrounds, and a Share button" />
-    </div>
-  </figure>
-</div>
+![Nori's Share as image window with a Bluesky post, light and dark backgrounds, and a Share button](/screenshots/nori/saved-posts/share-as-image.webp "Preview the picture before you send it.")
 
 ## Sync And Backup
 

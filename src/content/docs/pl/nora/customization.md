@@ -16,27 +16,8 @@ Otwórz **Ustawienia → Serwisy**. Opcje każdej witryny znajdują się pod jej
 
 Po zainstalowaniu Nora włączona jest tylko opcja **Ukrywaj dolny pasek nawigacji X przy przewijaniu**. Możesz tu również wyłączyć witrynę, aby usunąć ją ze strony nowej karty.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Serwisy</h2>
-    <p class="screenshot-card__body">
-      Opcje poszczególnych witryn. Najwięcej ma ich X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Ustawienia „Serwisy” w Nora z przełącznikami dla X, w tym „Ukryj interfejs Grok na X” i „Ukryj liczniki interakcji na X”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Style i skrypty użytkownika</h2>
-    <p class="screenshot-card__body">
-      Włączaj i wyłączaj własne style i skrypty.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Strona „Style i skrypty użytkownika” w Nora z przykładowymi stylami i skryptami, każdy z własnym przełącznikiem" />
-    </div>
-  </figure>
-</div>
+![Ustawienia „Serwisy” w Nora z przełącznikami dla X, w tym „Ukryj interfejs Grok na X” i „Ukryj liczniki interakcji na X”](/screenshots/nora/customization/services.webp "Opcje poszczególnych witryn. Najwięcej ma ich X.")
+![Strona „Style i skrypty użytkownika” w Nora z przykładowymi stylami i skryptami, każdy z własnym przełącznikiem](/screenshots/nora/customization/styles.webp "Włączaj i wyłączaj własne style i skrypty.")
 
 ## Dodawanie stylu
 
@@ -53,17 +34,7 @@ Ten przykład ukrywa obrazy w postach na X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Edytuj własny styl</h2>
-    <p class="screenshot-card__body">
-      Wybierz witryny, pomiń niektóre strony i sprawdź efekt.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Edytor własnego stylu w Nora z polami na nazwę, wzorce hostów, wykluczone ścieżki i CSS" />
-    </div>
-  </figure>
-</div>
+![Edytor własnego stylu w Nora z polami na nazwę, wzorce hostów, wykluczone ścieżki i CSS](/screenshots/nora/customization/style-editor.webp "Wybierz witryny, pomiń niektóre strony i sprawdź efekt.")
 
 ## Wybór miejsca działania
 

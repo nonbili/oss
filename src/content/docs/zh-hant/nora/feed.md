@@ -8,17 +8,7 @@ Feed 會從八個社群網路收集你所選帳號的新貼文，並由新到舊
 
 Feed 可在 Android、iOS 和桌面版上使用。你可以從新分頁或 Nora 的 **⋮** 選單開啟。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      集中顯示所有來源的貼文。圓點表示你還沒看過的貼文。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Nora 的 Feed 在一條時間軸中顯示來自 Bluesky 和 Mastodon 帳號的貼文" />
-    </div>
-  </figure>
-</div>
+![Nora 的 Feed 在一條時間軸中顯示來自 Bluesky 和 Mastodon 帳號的貼文](/screenshots/nora/feed/timeline.webp "集中顯示所有來源的貼文。圓點表示你還沒看過的貼文。")
 
 ## 可以追蹤的內容
 
@@ -41,27 +31,8 @@ Feed 可在 Android、iOS 和桌面版上使用。你可以從新分頁或 Nora 
 
 **從檔案新增：** 從同一個選單開啟 **管理來源**，然後選擇 **⋮ → 匯入來源…**。你可以匯入 OPML 檔案，或每行包含一個個人檔案連結的 `.txt` 檔案。OPML 資料夾會變成時間軸。只會匯入上述網路的連結，其他 RSS 訂閱來源會略過。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">追蹤</h2>
-    <p class="screenshot-card__body">
-      追蹤目前分頁中開啟的個人檔案。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Bluesky 個人檔案上的 Nora 三點選單，其中「追蹤 @bsky.app」為關閉狀態" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">新增來源</h2>
-    <p class="screenshot-card__body">
-      一次貼上多個個人檔案連結。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="「新增來源」對話框，貼上的三個連結已辨識為 Bluesky、Mastodon 和 Reddit 來源" />
-    </div>
-  </figure>
-</div>
+![Bluesky 個人檔案上的 Nora 三點選單，其中「追蹤 @bsky.app」為關閉狀態](/screenshots/nora/feed/watch-menu.webp "追蹤目前分頁中開啟的個人檔案。")
+![「新增來源」對話框，貼上的三個連結已辨識為 Bluesky、Mastodon 和 Reddit 來源](/screenshots/nora/feed/add-sources.webp "一次貼上多個個人檔案連結。")
 
 ## 用時間軸整理來源
 
@@ -73,27 +44,8 @@ Feed 可在 Android、iOS 和桌面版上使用。你可以從新分頁或 Nora 
 
 若要從新分頁直接開啟某條時間軸，請先切換到該時間軸，再從時間軸選單選擇 **釘選至新分頁**。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">時間軸選單</h2>
-    <p class="screenshot-card__body">
-      切換時間軸、新增來源或開啟設定。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Feed 的時間軸選單，列出「所有來源」、Design、Tech 和 Visuals，下方是來源和設定操作" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">時間軸設定</h2>
-    <p class="screenshot-card__body">
-      勾選要放進這條時間軸的來源。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Design 時間軸的「時間軸設定」，通知已開啟，檢查間隔為 30 分鐘，並勾選了三個來源" />
-    </div>
-  </figure>
-</div>
+![Feed 的時間軸選單，列出「所有來源」、Design、Tech 和 Visuals，下方是來源和設定操作](/screenshots/nora/feed/timeline-menu.webp "切換時間軸、新增來源或開啟設定。")
+![Design 時間軸的「時間軸設定」，通知已開啟，檢查間隔為 30 分鐘，並勾選了三個來源](/screenshots/nora/feed/timeline-settings.webp "勾選要放進這條時間軸的來源。")
 
 ## 閱讀貼文與瀏覽媒體
 
@@ -103,27 +55,8 @@ Feed 可在 Android、iOS 和桌面版上使用。你可以從新分頁或 Nora 
 - **儲存媒體：** 以全螢幕開啟相片或影片來儲存，或從貼文的 **⋮** 選單選擇 **儲存媒體**。
 - **縮放：** 在行動版上以雙指縮放，在桌面版上按住 `Ctrl`/`Cmd` 並捲動。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">相片和影片</h2>
-    <p class="screenshot-card__body">
-      格狀檢視只會顯示含有媒體的貼文。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Feed 以三欄格狀檢視顯示相片和影片貼文" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">單一來源</h2>
-    <p class="screenshot-card__body">
-      點一下帳號名稱旁的箭頭，查看上次檢查的時間。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="只顯示一個 Bluesky 來源的 Feed，其中列出上次檢查、最新貼文、檢查間隔、帳號和通知狀態" />
-    </div>
-  </figure>
-</div>
+![Feed 以三欄格狀檢視顯示相片和影片貼文](/screenshots/nora/feed/media-grid.webp "格狀檢視只會顯示含有媒體的貼文。")
+![只顯示一個 Bluesky 來源的 Feed，其中列出上次檢查、最新貼文、檢查間隔、帳號和通知狀態](/screenshots/nora/feed/source-details.webp "點一下帳號名稱旁的箭頭，查看上次檢查的時間。")
 
 ## 選擇檢查和通知的時機
 
@@ -145,17 +78,7 @@ Nora 預設每小時檢查一次各個來源。你可以透過 **檢查間隔** 
 
 如果你有多個設定檔，可以為每個網路選擇要使用的設定檔。關閉 **使用我的登入帳號** 後，所有檢查都不會使用帳號。匿名設定檔一律不會使用。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">全域 Feed 設定</h2>
-    <p class="screenshot-card__body">
-      所有來源的預設值，以及每個網路要使用的帳號。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="「全域 Feed 設定」，包含檢查間隔、每個來源保留的貼文數、「使用我的登入帳號」，以及每個網路的帳號選擇" />
-    </div>
-  </figure>
-</div>
+![「全域 Feed 設定」，包含檢查間隔、每個來源保留的貼文數、「使用我的登入帳號」，以及每個網路的帳號選擇](/screenshots/nora/feed/feed-settings.webp "所有來源的預設值，以及每個網路要使用的帳號。")
 
 ## 如果某個來源停止更新
 
@@ -178,17 +101,7 @@ Nora 預設每小時檢查一次各個來源。你可以透過 **檢查間隔** 
 - **設定備份：** 從 **設定 → 備份** 匯出時，會包含來源和時間軸。
 - **同步：** 開啟 Nora 的選用同步功能後，來源和時間軸會在裝置之間同步。通知設定只會保留在各自的裝置上。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">管理來源</h2>
-    <p class="screenshot-card__body">
-      每一列顯示最新貼文和上次成功檢查的時間。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="「管理來源」畫面，列出八個來源，並提供搜尋、排序和網路篩選功能" />
-    </div>
-  </figure>
-</div>
+![「管理來源」畫面，列出八個來源，並提供搜尋、排序和網路篩選功能](/screenshots/nora/feed/manage-sources.webp "每一列顯示最新貼文和上次成功檢查的時間。")
 
 ## 儲存空間和其他設定
 

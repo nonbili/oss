@@ -1,8 +1,13 @@
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const blogContent = new URL('../content/blog/', import.meta.url).href;
-const blogAssets = new URL('../../public/blog/', import.meta.url);
+const publicDir = new URL('../../public/', import.meta.url);
+/** Where captioned images become screenshot cards, and the public folder those images live in. */
+const sections = [
+	{ content: new URL('../content/blog/', import.meta.url).href, assets: '/blog/' },
+	{ content: new URL('../content/docs/', import.meta.url).href, assets: '/screenshots/' },
+];
+const blogContent = sections[0].content;
 const richGalleryClass = 'blog-screenshot-group';
 
 /** @type {NonNullable<import('@astrojs/markdown-satteri').SatteriProcessorOptions['mdastPlugins']>[number]} */
@@ -36,14 +41,17 @@ function content(nodes) {
 	return nodes.filter((node) => node.type !== 'text' || node.value.trim() !== '');
 }
 
-/** @param {import('hast').Element} block */
-function screenshotImages(block) {
+/**
+ * @param {import('hast').Element} block
+ * @param {string} assets
+ */
+function screenshotImages(block, assets) {
 	if (block.tagName !== 'p') return [];
 	const children = content(block.children);
 	const images = children.filter((node) => node.type === 'element').filter(
 		({ tagName, properties: { src, title } }) =>
 			tagName === 'img' &&
-			typeof src === 'string' && src.startsWith('/blog/') &&
+			typeof src === 'string' && src.startsWith(assets) &&
 			typeof title === 'string' && title.trim() !== '',
 	);
 	return images.length === children.length ? images : [];
@@ -51,13 +59,14 @@ function screenshotImages(block) {
 
 /**
  * @param {import('hast').Element} image
+ * @param {string} assets
  * @param {import('hast').ElementContent[]} heading
  */
-async function screenshotCard(image, heading = []) {
+async function screenshotCard(image, assets, heading = []) {
 	const { src, alt, title } = image.properties;
-	const asset = new URL(String(src).slice('/blog/'.length), blogAssets);
-	if (!asset.href.startsWith(blogAssets.href)) {
-		throw new Error(`Invalid blog screenshot path: ${src}`);
+	const asset = new URL(String(src).slice(1), publicDir);
+	if (!asset.href.startsWith(new URL(assets.slice(1), publicDir).href)) {
+		throw new Error(`Invalid screenshot path: ${src}`);
 	}
 	const { autoOrient } = await sharp(fileURLToPath(asset)).metadata();
 	return element('figure', { className: ['screenshot-card'] }, [
@@ -76,13 +85,14 @@ async function screenshotCard(image, heading = []) {
 /**
  * @param {import('hast').Element} block
  * @param {URL} fileURL
+ * @param {string} assets
  */
-function titledCards(block, fileURL) {
+function titledCards(block, fileURL, assets) {
 	const children = content(block.children);
 	const cards = [];
 	for (let i = 0; i < children.length; i += 3) {
 		const [title, label, imageBlock] = children.slice(i, i + 3);
-		const images = imageBlock?.type === 'element' ? screenshotImages(imageBlock) : [];
+		const images = imageBlock?.type === 'element' ? screenshotImages(imageBlock, assets) : [];
 		if (title?.type !== 'element' || title.tagName !== 'h2' ||
 			label?.type !== 'element' || label.tagName !== 'p' || images.length !== 1) {
 			throw new Error(`Each screenshots card needs an H2, a label, and a captioned image in ${fileURL.pathname}`);
@@ -93,23 +103,25 @@ function titledCards(block, fileURL) {
 		];
 		cards.push({ image: images[0], heading });
 	}
-	return cards.map(({ image, heading }) => screenshotCard(image, heading));
+	return cards.map(({ image, heading }) => screenshotCard(image, assets, heading));
 }
 
 /** @type {NonNullable<import('@astrojs/markdown-satteri').SatteriProcessorOptions['hastPlugins']>[number]} */
-export const blogScreenshots = ({ fileURL }) => {
-	if (!fileURL?.href.startsWith(blogContent)) return;
+export const screenshots = ({ fileURL }) => {
+	const section = sections.find(({ content }) => fileURL?.href.startsWith(content));
+	if (!fileURL || !section) return;
+	const { assets } = section;
 
 	return {
-		name: 'blog-screenshots',
+		name: 'screenshots',
 		async before(root, context) {
 			await Promise.all(root.children.map(async (block) => {
 				if (block.type !== 'element') return;
 				const classes = block.properties.className;
 				const cards = await Promise.all(
 					Array.isArray(classes) && classes.includes(richGalleryClass)
-						? titledCards(block, fileURL)
-						: screenshotImages(block).map((image) => screenshotCard(image)),
+						? titledCards(block, fileURL, assets)
+						: screenshotImages(block, assets).map((image) => screenshotCard(image, assets)),
 				);
 				if (!cards.length) return;
 

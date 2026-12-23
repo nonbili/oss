@@ -8,17 +8,7 @@ sidebar:
 
 يعمل الموجز على Android و iOS وسطح المكتب. افتحه من صفحة علامة التبويب الجديدة أو من قائمة **⋮** في Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">الموجز</h2>
-    <p class="screenshot-card__body">
-      منشورات جميع المصادر معًا. تشير النقطة إلى المنشورات التي لم ترها بعد.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="الموجز في Nora يعرض منشورات من حسابات Bluesky و Mastodon في خط زمني واحد" />
-    </div>
-  </figure>
-</div>
+![الموجز في Nora يعرض منشورات من حسابات Bluesky و Mastodon في خط زمني واحد](/screenshots/nora/feed/timeline.webp "منشورات جميع المصادر معًا. تشير النقطة إلى المنشورات التي لم ترها بعد.")
 
 ## ما يمكنك متابعته
 
@@ -41,27 +31,8 @@ sidebar:
 
 **من ملف:** افتح **إدارة المصادر** من القائمة نفسها، ثم اختر **⋮ → استيراد المصادر…**. يمكنك استيراد ملف OPML أو ملف `.txt` يحتوي على رابط ملف شخصي واحد في كل سطر. تتحول مجلدات OPML إلى خطوط زمنية. لا تُستورد إلا روابط الشبكات المذكورة أعلاه، لذا يتم تخطي خلاصات RSS الأخرى.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">المتابعة</h2>
-    <p class="screenshot-card__body">
-      تابع الملف الشخصي المفتوح في علامة التبويب الحالية.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="قائمة النقاط الثلاث في Nora على ملف شخصي في Bluesky، وخيار «متابعة @bsky.app» غير مفعّل" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">إضافة مصادر</h2>
-    <p class="screenshot-card__body">
-      الصق عدة روابط لملفات شخصية دفعة واحدة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="نافذة «إضافة مصادر» وفيها ثلاثة روابط ملصقة تم التعرف عليها كمصادر من Bluesky و Mastodon و Reddit" />
-    </div>
-  </figure>
-</div>
+![قائمة النقاط الثلاث في Nora على ملف شخصي في Bluesky، وخيار «متابعة @bsky.app» غير مفعّل](/screenshots/nora/feed/watch-menu.webp "تابع الملف الشخصي المفتوح في علامة التبويب الحالية.")
+![نافذة «إضافة مصادر» وفيها ثلاثة روابط ملصقة تم التعرف عليها كمصادر من Bluesky و Mastodon و Reddit](/screenshots/nora/feed/add-sources.webp "الصق عدة روابط لملفات شخصية دفعة واحدة.")
 
 ## تنظيم المصادر في خطوط زمنية
 
@@ -73,27 +44,8 @@ sidebar:
 
 لفتح خط زمني مباشرة من صفحة علامة التبويب الجديدة، انتقل إليه واختر **تثبيت في صفحة علامة التبويب الجديدة** من قائمة الخطوط الزمنية.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">قائمة الخطوط الزمنية</h2>
-    <p class="screenshot-card__body">
-      بدّل بين الخطوط الزمنية أو أضف مصادر أو افتح الإعدادات.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="قائمة الخطوط الزمنية في الموجز تعرض «جميع المصادر» و Design و Tech و Visuals فوق خيارات المصادر والإعدادات" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">إعدادات الخط الزمني</h2>
-    <p class="screenshot-card__body">
-      حدّد المصادر التي تنتمي إلى الخط الزمني.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="شاشة «إعدادات الخط الزمني» للخط الزمني Design مع تفعيل الإشعارات والتحقق كل 30 دقيقة وتحديد ثلاثة مصادر" />
-    </div>
-  </figure>
-</div>
+![قائمة الخطوط الزمنية في الموجز تعرض «جميع المصادر» و Design و Tech و Visuals فوق خيارات المصادر والإعدادات](/screenshots/nora/feed/timeline-menu.webp "بدّل بين الخطوط الزمنية أو أضف مصادر أو افتح الإعدادات.")
+![شاشة «إعدادات الخط الزمني» للخط الزمني Design مع تفعيل الإشعارات والتحقق كل 30 دقيقة وتحديد ثلاثة مصادر](/screenshots/nora/feed/timeline-settings.webp "حدّد المصادر التي تنتمي إلى الخط الزمني.")
 
 ## قراءة المنشورات وتصفح الوسائط
 
@@ -103,27 +55,8 @@ sidebar:
 - **حفظ الوسائط:** افتح صورة أو فيديو بملء الشاشة لحفظه، أو اختر **حفظ الوسائط** من قائمة **⋮** الخاصة بالمنشور.
 - **التكبير والتصغير:** استخدم إصبعين على الهاتف المحمول، أو اضغط باستمرار على `Ctrl`/`Cmd` مع التمرير على سطح المكتب.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">الصور والفيديوهات</h2>
-    <p class="screenshot-card__body">
-      لا تعرض الشبكة إلا المنشورات التي تحتوي على وسائط.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="الموجز يعرض منشورات الصور والفيديو في شبكة من ثلاثة أعمدة" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">مصدر واحد</h2>
-    <p class="screenshot-card__body">
-      اضغط على السهم بجانب اسم المستخدم لمعرفة وقت آخر تحقق من المصدر.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="الموجز بعد تصفيته على مصدر واحد من Bluesky، مع آخر تحقق وأحدث منشور والفاصل الزمني للتحقق والحساب وحالة الإشعارات" />
-    </div>
-  </figure>
-</div>
+![الموجز يعرض منشورات الصور والفيديو في شبكة من ثلاثة أعمدة](/screenshots/nora/feed/media-grid.webp "لا تعرض الشبكة إلا المنشورات التي تحتوي على وسائط.")
+![الموجز بعد تصفيته على مصدر واحد من Bluesky، مع آخر تحقق وأحدث منشور والفاصل الزمني للتحقق والحساب وحالة الإشعارات](/screenshots/nora/feed/source-details.webp "اضغط على السهم بجانب اسم المستخدم لمعرفة وقت آخر تحقق من المصدر.")
 
 ## اختيار وقت التحقق والإشعارات
 
@@ -145,17 +78,7 @@ sidebar:
 
 إذا كان لديك أكثر من ملف شخصي، يمكنك اختيار الملف المستخدم لكل شبكة. أوقف **استخدام حساباتي المسجّلة** للتحقق من كل شيء دون حساب. لا يُستخدم الملف الشخصي المجهول أبدًا.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">إعدادات الموجز العامة</h2>
-    <p class="screenshot-card__body">
-      الإعدادات الافتراضية لجميع المصادر، والحساب المستخدم لكل شبكة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="شاشة «إعدادات الموجز العامة» وفيها الفاصل الزمني للتحقق وعدد المنشورات المحفوظة لكل مصدر وخيار «استخدام حساباتي المسجّلة» واختيار الحساب لكل شبكة" />
-    </div>
-  </figure>
-</div>
+![شاشة «إعدادات الموجز العامة» وفيها الفاصل الزمني للتحقق وعدد المنشورات المحفوظة لكل مصدر وخيار «استخدام حساباتي المسجّلة» واختيار الحساب لكل شبكة](/screenshots/nora/feed/feed-settings.webp "الإعدادات الافتراضية لجميع المصادر، والحساب المستخدم لكل شبكة.")
 
 ## إذا توقف أحد المصادر عن التحديث
 
@@ -178,17 +101,7 @@ sidebar:
 - **النسخة الاحتياطية للإعدادات:** تُضمَّن المصادر والخطوط الزمنية عند التصدير من **الإعدادات → النسخ الاحتياطي**.
 - **المزامنة:** عند تفعيل المزامنة الاختيارية في Nora، تتم مزامنة المصادر والخطوط الزمنية بين الأجهزة. أما خيارات الإشعارات فتبقى خاصة بكل جهاز.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">إدارة المصادر</h2>
-    <p class="screenshot-card__body">
-      يعرض كل صف أحدث منشور وآخر تحقق ناجح.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="شاشة «إدارة المصادر» تعرض ثمانية مصادر مع البحث والترتيب والتصفية حسب الشبكة" />
-    </div>
-  </figure>
-</div>
+![شاشة «إدارة المصادر» تعرض ثمانية مصادر مع البحث والترتيب والتصفية حسب الشبكة](/screenshots/nora/feed/manage-sources.webp "يعرض كل صف أحدث منشور وآخر تحقق ناجح.")
 
 ## التخزين وإعدادات أخرى
 

@@ -16,27 +16,8 @@ Nora には、気が散りやすい要素を非表示にするスイッチがあ
 
 Nora のインストール時にオンになっているのは **スクロール時に X の下部ナビゲーションバーを非表示** だけです。ここでサイトをオフにすると、新しいタブページから取り除けます。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">サービス</h2>
-    <p class="screenshot-card__body">
-      サイトごとの設定です。X の項目が最も多くあります。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora の「サービス」設定。「X の Grok UI を非表示」や「X のエンゲージメント数を非表示」など、X 用のスイッチが並んでいる" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">ユーザースタイルとスクリプト</h2>
-    <p class="screenshot-card__body">
-      自分で追加したスタイルとスクリプトのオンとオフを切り替えます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Nora の「ユーザースタイルとスクリプト」ページ。カスタムスタイルとスクリプトの例が、それぞれスイッチ付きで並んでいる" />
-    </div>
-  </figure>
-</div>
+![Nora の「サービス」設定。「X の Grok UI を非表示」や「X のエンゲージメント数を非表示」など、X 用のスイッチが並んでいる](/screenshots/nora/customization/services.webp "サイトごとの設定です。X の項目が最も多くあります。")
+![Nora の「ユーザースタイルとスクリプト」ページ。カスタムスタイルとスクリプトの例が、それぞれスイッチ付きで並んでいる](/screenshots/nora/customization/styles.webp "自分で追加したスタイルとスクリプトのオンとオフを切り替えます。")
 
 ## スタイルを追加する
 
@@ -53,17 +34,7 @@ Nora のインストール時にオンになっているのは **スクロール
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">カスタムスタイルを編集</h2>
-    <p class="screenshot-card__body">
-      対象のサイトや除外するページを指定し、結果をプレビューできます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora のカスタムスタイル編集画面。名前、ホストの glob パターン、除外パス、CSS の入力欄がある" />
-    </div>
-  </figure>
-</div>
+![Nora のカスタムスタイル編集画面。名前、ホストの glob パターン、除外パス、CSS の入力欄がある](/screenshots/nora/customization/style-editor.webp "対象のサイトや除外するページを指定し、結果をプレビューできます。")
 
 ## 適用する場所を選ぶ
 

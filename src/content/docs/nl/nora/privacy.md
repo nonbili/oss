@@ -12,17 +12,7 @@ Nora blokkeert standaard advertenties en trackers, schoont links op en voorkomt 
 
 Als een pagina niet werkt, zet je **Advertenties blokkeren op deze site** uit in het **⋮**-menu ervan. Op desktop staat dit in het menu van het tabblad. Op andere sites blijft de blokkering aan.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Voorkeuren</h2>
-    <p class="screenshot-card__body">
-      De instellingen voor de blokkeerlijst, WebRTC en de proxy staan onderaan de pagina.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Voorkeuren in Nora met ‘Netwerkblokkeerlijst inschakelen’ en ‘IP-lekken via WebRTC voorkomen’ aan en ‘Proxy inschakelen’ uit" />
-    </div>
-  </figure>
-</div>
+![Voorkeuren in Nora met ‘Netwerkblokkeerlijst inschakelen’ en ‘IP-lekken via WebRTC voorkomen’ aan en ‘Proxy inschakelen’ uit](/screenshots/nora/privacy/blocklist.webp "De instellingen voor de blokkeerlijst, WebRTC en de proxy staan onderaan de pagina.")
 
 ## Tracking uit links verwijderen
 
@@ -42,17 +32,7 @@ Zet op Android en iOS **Proxy inschakelen** aan in **Instellingen → Voorkeuren
 - Op Android kunnen andere apps op je apparaat de proxyverbinding gebruiken zolang er een gebruikersnaam en wachtwoord zijn ingesteld.
 - iOS 16 ondersteunt alleen een HTTP-proxy, en alleen voor Feed. Voor al het andere is iOS 17 of nieuwer nodig.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Vul een host en poort in. Een gebruikersnaam en wachtwoord zijn optioneel.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="De proxy-instellingen van Nora met de typen HTTP en SOCKS en velden voor host, poort, gebruikersnaam en wachtwoord" />
-    </div>
-  </figure>
-</div>
+![De proxy-instellingen van Nora met de typen HTTP en SOCKS en velden voor host, poort, gebruikersnaam en wachtwoord](/screenshots/nora/privacy/proxy.webp "Vul een host en poort in. Een gebruikersnaam en wachtwoord zijn optioneel.")
 
 ## Sitegegevens wissen
 

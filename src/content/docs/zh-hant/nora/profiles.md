@@ -17,27 +17,8 @@ sidebar:
 - **清除資料：** 登出這個設定檔中的所有網站，並關閉它的分頁。
 - **刪除：** 移除設定檔及其資料和分頁。Default 設定檔無法刪除。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">設定檔與工作階段</h2>
-    <p class="screenshot-card__body">
-      你的設定檔，下方是工作階段設定。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora 的「設定檔與工作階段」設定，顯示四個設定檔、「一站一設定檔」和「隱藏登入提示」" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">選擇設定檔</h2>
-    <p class="screenshot-card__body">
-      在新分頁頂端選擇設定檔，然後開啟網站。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora 的新分頁，網站清單上方顯示「自動」、Default、Work 和 Personal 設定檔" />
-    </div>
-  </figure>
-</div>
+![Nora 的「設定檔與工作階段」設定，顯示四個設定檔、「一站一設定檔」和「隱藏登入提示」](/screenshots/nora/profiles/settings.webp "你的設定檔，下方是工作階段設定。")
+![Nora 的新分頁，網站清單上方顯示「自動」、Default、Work 和 Personal 設定檔](/screenshots/nora/profiles/new-tab.webp "在新分頁頂端選擇設定檔，然後開啟網站。")
 
 ## 為分頁選擇設定檔
 
@@ -47,17 +28,7 @@ sidebar:
 
 從分頁開啟的連結會繼續使用該分頁的設定檔。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">在設定檔中重新開啟</h2>
-    <p class="screenshot-card__body">
-      將目前頁面切換到另一個帳號。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora 的「在設定檔中重新開啟分頁」視窗，為一個 Bluesky 頁面選取了 Default" />
-    </div>
-  </figure>
-</div>
+![Nora 的「在設定檔中重新開啟分頁」視窗，為一個 Bluesky 頁面選取了 Default](/screenshots/nora/profiles/reopen.webp "將目前頁面切換到另一個帳號。")
 
 ## 自動隔離每個網站
 
@@ -88,14 +59,4 @@ sidebar:
 
 任何取得這些 Cookie 的人都能使用你的帳號。請勿分享它們，並在用完後刪除副本。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">網站資料</h2>
-    <p class="screenshot-card__body">
-      匯出、注入或清除目前開啟網站的 Cookie。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora 的「網站資料」工具，包含「匯出 cookies.txt」、「注入 Cookie」和「清除網站資料」按鈕" />
-    </div>
-  </figure>
-</div>
+![Nora 的「網站資料」工具，包含「匯出 cookies.txt」、「注入 Cookie」和「清除網站資料」按鈕](/screenshots/nora/profiles/site-data.webp "匯出、注入或清除目前開啟網站的 Cookie。")

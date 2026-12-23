@@ -8,17 +8,7 @@ sidebar:
 
 Стрічка працює на Android, iOS і комп'ютерах. Відкрийте її зі сторінки нової вкладки або з меню **⋮** у Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Стрічка</h2>
-    <p class="screenshot-card__body">
-      Дописи з усіх джерел разом. Крапкою позначено дописи, яких ви ще не бачили.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Стрічка в Nora з дописами облікових записів Bluesky і Mastodon в одному списку" />
-    </div>
-  </figure>
-</div>
+![Стрічка в Nora з дописами облікових записів Bluesky і Mastodon в одному списку](/screenshots/nora/feed/timeline.webp "Дописи з усіх джерел разом. Крапкою позначено дописи, яких ви ще не бачили.")
 
 ## За чим можна стежити
 
@@ -41,27 +31,8 @@ sidebar:
 
 **З файлу:** відкрийте **Керувати джерелами** у тому самому меню та виберіть **⋮ → Імпорт джерел…**. Можна імпортувати файл OPML або файл `.txt`, у кожному рядку якого є одне посилання на профіль. Папки OPML стануть добірками. Імпортуються лише посилання на перелічені вище мережі, тож інші RSS-канали буде пропущено.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Стеження</h2>
-    <p class="screenshot-card__body">
-      Стежте за профілем, відкритим у поточній вкладці.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Меню Nora з трьома крапками на профілі Bluesky, пункт «Стежити за @bsky.app» вимкнено" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Додати джерела</h2>
-    <p class="screenshot-card__body">
-      Вставте одразу кілька посилань на профілі.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Вікно «Додати джерела» із трьома вставленими посиланнями, розпізнаними як джерела Bluesky, Mastodon і Reddit" />
-    </div>
-  </figure>
-</div>
+![Меню Nora з трьома крапками на профілі Bluesky, пункт «Стежити за @bsky.app» вимкнено](/screenshots/nora/feed/watch-menu.webp "Стежте за профілем, відкритим у поточній вкладці.")
+![Вікно «Додати джерела» із трьома вставленими посиланнями, розпізнаними як джерела Bluesky, Mastodon і Reddit](/screenshots/nora/feed/add-sources.webp "Вставте одразу кілька посилань на профілі.")
 
 ## Розподіл джерел за добірками
 
@@ -73,27 +44,8 @@ sidebar:
 
 Щоб відкривати добірку просто зі сторінки нової вкладки, перейдіть до неї та виберіть **Закріпити на новій вкладці** у меню добірок.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Меню добірок</h2>
-    <p class="screenshot-card__body">
-      Перемикайте добірки, додавайте джерела та відкривайте налаштування.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Меню добірок у Стрічці: пункти «Всі джерела», Design, Tech і Visuals, нижче — дії з джерелами та налаштування" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Налаштування добірки</h2>
-    <p class="screenshot-card__body">
-      Позначте джерела, які мають входити до добірки.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Вікно «Налаштування добірки» для добірки Design: сповіщення ввімкнено, перевірка кожні 30 хвилин, позначено три джерела" />
-    </div>
-  </figure>
-</div>
+![Меню добірок у Стрічці: пункти «Всі джерела», Design, Tech і Visuals, нижче — дії з джерелами та налаштування](/screenshots/nora/feed/timeline-menu.webp "Перемикайте добірки, додавайте джерела та відкривайте налаштування.")
+![Вікно «Налаштування добірки» для добірки Design: сповіщення ввімкнено, перевірка кожні 30 хвилин, позначено три джерела](/screenshots/nora/feed/timeline-settings.webp "Позначте джерела, які мають входити до добірки.")
 
 ## Читання дописів і перегляд медіа
 
@@ -103,27 +55,8 @@ sidebar:
 - **Зберегти медіа:** відкрийте фото або відео на весь екран і збережіть його або виберіть **Зберегти медіа** у меню **⋮** допису.
 - **Масштаб:** на мобільному пристрої зведіть або розведіть пальці, на комп'ютері прокручуйте, утримуючи `Ctrl`/`Cmd`.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Фото та відео</h2>
-    <p class="screenshot-card__body">
-      У сітці показано лише дописи з медіа.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Стрічка з дописами, що містять фото й відео, у вигляді сітки з трьох стовпців" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Одне джерело</h2>
-    <p class="screenshot-card__body">
-      Натисніть стрілку біля імені користувача, щоб дізнатися, коли джерело перевірялося востаннє.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Стрічка з дописами одного джерела Bluesky: остання перевірка, найновіший допис, інтервал перевірки, обліковий запис і стан сповіщень" />
-    </div>
-  </figure>
-</div>
+![Стрічка з дописами, що містять фото й відео, у вигляді сітки з трьох стовпців](/screenshots/nora/feed/media-grid.webp "У сітці показано лише дописи з медіа.")
+![Стрічка з дописами одного джерела Bluesky: остання перевірка, найновіший допис, інтервал перевірки, обліковий запис і стан сповіщень](/screenshots/nora/feed/source-details.webp "Натисніть стрілку біля імені користувача, щоб дізнатися, коли джерело перевірялося востаннє.")
 
 ## Частота перевірки та сповіщення
 
@@ -145,17 +78,7 @@ sidebar:
 
 Якщо у вас кілька профілів, для кожної мережі можна вибрати, який із них використовувати. Щоб перевіряти все без облікового запису, вимкніть **Використовувати мої акаунти**. Анонімний профіль ніколи не використовується.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Налаштування глобальної стрічки</h2>
-    <p class="screenshot-card__body">
-      Типові значення для всіх джерел і обліковий запис для кожної мережі.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Вікно «Налаштування глобальної стрічки»: інтервал перевірки, кількість збережених дописів для джерела, параметр «Використовувати мої акаунти» і вибір облікового запису для кожної мережі" />
-    </div>
-  </figure>
-</div>
+![Вікно «Налаштування глобальної стрічки»: інтервал перевірки, кількість збережених дописів для джерела, параметр «Використовувати мої акаунти» і вибір облікового запису для кожної мережі](/screenshots/nora/feed/feed-settings.webp "Типові значення для всіх джерел і обліковий запис для кожної мережі.")
 
 ## Якщо джерело перестало оновлюватися
 
@@ -178,17 +101,7 @@ sidebar:
 - **Резервна копія налаштувань:** джерела й добірки входять до експорту з розділу **Налаштування → Резервна копія**.
 - **Синхронізація:** якщо ввімкнути в Nora необов'язкову синхронізацію, джерела й добірки синхронізуватимуться між пристроями. Налаштування сповіщень залишаються окремими на кожному пристрої.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Керувати джерелами</h2>
-    <p class="screenshot-card__body">
-      У кожному рядку вказано останній допис і останню успішну перевірку.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Екран «Керувати джерелами» із вісьмома джерелами, пошуком, сортуванням і фільтрами за мережею" />
-    </div>
-  </figure>
-</div>
+![Екран «Керувати джерелами» із вісьмома джерелами, пошуком, сортуванням і фільтрами за мережею](/screenshots/nora/feed/manage-sources.webp "У кожному рядку вказано останній допис і останню успішну перевірку.")
 
 ## Сховище та інші налаштування
 

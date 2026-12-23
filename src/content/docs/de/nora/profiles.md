@@ -17,27 +17,8 @@ Das **⋮**-Menü neben jedem Profil enthält diese Aktionen:
 - **Daten löschen:** In diesem Profil überall abmelden und seine Tabs schließen.
 - **Löschen:** Das Profil, seine Daten und seine Tabs entfernen. Das Profil Default kann nicht gelöscht werden.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profile & Sitzungen</h2>
-    <p class="screenshot-card__body">
-      Ihre Profile, darunter die Sitzungseinstellungen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Noras Einstellungen „Profile & Sitzungen“ mit vier Profilen, „Ein Profil je Seite“ und „Anmeldeaufforderungen ausblenden“" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profil auswählen</h2>
-    <p class="screenshot-card__body">
-      Wählen Sie oben in einem neuen Tab ein Profil aus und öffnen Sie dann eine Website.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Noras neue Tab-Seite mit den Profilen Automatisch, Default, Work und Personal über der Liste der Websites" />
-    </div>
-  </figure>
-</div>
+![Noras Einstellungen „Profile & Sitzungen“ mit vier Profilen, „Ein Profil je Seite“ und „Anmeldeaufforderungen ausblenden“](/screenshots/nora/profiles/settings.webp "Ihre Profile, darunter die Sitzungseinstellungen.")
+![Noras neue Tab-Seite mit den Profilen Automatisch, Default, Work und Personal über der Liste der Websites](/screenshots/nora/profiles/new-tab.webp "Wählen Sie oben in einem neuen Tab ein Profil aus und öffnen Sie dann eine Website.")
 
 ## Profil für einen Tab auswählen
 
@@ -47,17 +28,7 @@ Das **⋮**-Menü neben jedem Profil enthält diese Aktionen:
 
 Links, die Sie aus einem Tab öffnen, bleiben im Profil dieses Tabs.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Im Profil neu öffnen</h2>
-    <p class="screenshot-card__body">
-      Wechseln Sie auf der aktuellen Seite zu einem anderen Konto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Noras Fenster „Tab im Profil neu öffnen“ für eine Bluesky-Seite, Default ist ausgewählt" />
-    </div>
-  </figure>
-</div>
+![Noras Fenster „Tab im Profil neu öffnen“ für eine Bluesky-Seite, Default ist ausgewählt](/screenshots/nora/profiles/reopen.webp "Wechseln Sie auf der aktuellen Seite zu einem anderen Konto.")
 
 ## Alle Websites automatisch trennen
 
@@ -88,14 +59,4 @@ Manche Websites verweigern die Anmeldung innerhalb einer App. Kopieren Sie in di
 
 Wer diese Cookies hat, kann Ihr Konto benutzen. Geben Sie sie nicht weiter und löschen Sie die Kopien, wenn Sie fertig sind.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Website-Daten</h2>
-    <p class="screenshot-card__body">
-      Cookies der geöffneten Website exportieren, einfügen oder löschen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Noras Werkzeuge für Website-Daten mit den Schaltflächen „cookies.txt exportieren“, „Cookie einfügen“ und „Seiten-Daten löschen“" />
-    </div>
-  </figure>
-</div>
+![Noras Werkzeuge für Website-Daten mit den Schaltflächen „cookies.txt exportieren“, „Cookie einfügen“ und „Seiten-Daten löschen“](/screenshots/nora/profiles/site-data.webp "Cookies der geöffneten Website exportieren, einfügen oder löschen.")

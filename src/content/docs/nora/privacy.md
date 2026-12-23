@@ -12,17 +12,7 @@ Nora blocks ads and trackers, cleans links, and prevents WebRTC IP leaks by defa
 
 If a page doesn't work, turn off **Block ads on this site** in its **⋮** menu. On desktop, it's in the tab's menu. Blocking stays on for other sites.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Preferences</h2>
-    <p class="screenshot-card__body">
-      The blocklist, WebRTC, and proxy settings are at the end of the page.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora's Preferences with Enable network blocklist and Prevent WebRTC IP leaks switched on and Enable proxy switched off" />
-    </div>
-  </figure>
-</div>
+![Nora's Preferences with Enable network blocklist and Prevent WebRTC IP leaks switched on and Enable proxy switched off](/screenshots/nora/privacy/blocklist.webp "The blocklist, WebRTC, and proxy settings are at the end of the page.")
 
 ## Remove Tracking From Links
 
@@ -42,17 +32,7 @@ On Android and iOS, turn on **Enable proxy** in **Settings → Preferences** and
 - On Android, other apps on your device can use the proxy connection while a username and password are set.
 - iOS 16 supports only an HTTP proxy, and only for Feed. Everything else needs iOS 17 or later.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Enter a host and port. A username and password are optional.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora's proxy settings with HTTP and SOCKS types and fields for host, port, username, and password" />
-    </div>
-  </figure>
-</div>
+![Nora's proxy settings with HTTP and SOCKS types and fields for host, port, username, and password](/screenshots/nora/privacy/proxy.webp "Enter a host and port. A username and password are optional.")
 
 ## Clear Site Data
 

@@ -8,17 +8,7 @@ O Feed reúne as novas publicações das contas que escolher, em oito redes soci
 
 O Feed funciona no Android, no iOS e no computador. Abra-o a partir da página de nova guia ou do menu **⋮** do Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      As publicações de todas as fontes, juntas. Um ponto assinala as que ainda não viu.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="O Feed do Nora com publicações de contas do Bluesky e do Mastodon numa única linha do tempo" />
-    </div>
-  </figure>
-</div>
+![O Feed do Nora com publicações de contas do Bluesky e do Mastodon numa única linha do tempo](/screenshots/nora/feed/timeline.webp "As publicações de todas as fontes, juntas. Um ponto assinala as que ainda não viu.")
 
 ## O que pode seguir
 
@@ -41,27 +31,8 @@ A maioria dos perfis do Facebook, e todos os grupos, só mostram as publicaçõe
 
 **A partir de um ficheiro:** Abra **Gerir fontes** no mesmo menu e escolha **⋮ → Importar fontes…**. Pode importar um ficheiro OPML ou um ficheiro `.txt` com uma ligação de perfil por linha. As pastas do OPML tornam-se linhas do tempo. Só são importadas ligações para as redes acima, pelo que os outros feeds RSS são ignorados.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Acompanhar</h2>
-    <p class="screenshot-card__body">
-      Acompanhe o perfil que está aberto na guia atual.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="O menu de três pontos do Nora num perfil do Bluesky, com a opção Acompanhar @bsky.app desativada" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Adicionar fontes</h2>
-    <p class="screenshot-card__body">
-      Cole várias ligações de perfil de uma só vez.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Janela Adicionar fontes com três ligações coladas, reconhecidas como fontes do Bluesky, do Mastodon e do Reddit" />
-    </div>
-  </figure>
-</div>
+![O menu de três pontos do Nora num perfil do Bluesky, com a opção Acompanhar @bsky.app desativada](/screenshots/nora/feed/watch-menu.webp "Acompanhe o perfil que está aberto na guia atual.")
+![Janela Adicionar fontes com três ligações coladas, reconhecidas como fontes do Bluesky, do Mastodon e do Reddit](/screenshots/nora/feed/add-sources.webp "Cole várias ligações de perfil de uma só vez.")
 
 ## Organizar as fontes em linhas do tempo
 
@@ -73,27 +44,8 @@ Em **Configurações da linha do tempo**, pode alterar o nome, o emoji, as fonte
 
 Para abrir uma linha do tempo diretamente a partir da página de nova guia, mude para ela e escolha **Fixar na página de nova guia** no menu da linha do tempo.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Menu das linhas do tempo</h2>
-    <p class="screenshot-card__body">
-      Mude de linha do tempo, adicione fontes ou abra as configurações.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="O menu das linhas do tempo do Feed, com Todas as fontes, Design, Tech e Visuals acima das ações de fontes e configurações" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Configurações da linha do tempo</h2>
-    <p class="screenshot-card__body">
-      Assinale as fontes que devem fazer parte da linha do tempo.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Configurações da linha do tempo Design, com notificações ativadas, verificação a cada 30 minutos e três fontes assinaladas" />
-    </div>
-  </figure>
-</div>
+![O menu das linhas do tempo do Feed, com Todas as fontes, Design, Tech e Visuals acima das ações de fontes e configurações](/screenshots/nora/feed/timeline-menu.webp "Mude de linha do tempo, adicione fontes ou abra as configurações.")
+![Configurações da linha do tempo Design, com notificações ativadas, verificação a cada 30 minutos e três fontes assinaladas](/screenshots/nora/feed/timeline-settings.webp "Assinale as fontes que devem fazer parte da linha do tempo.")
 
 ## Ler publicações e ver multimédia
 
@@ -103,27 +55,8 @@ Para abrir uma linha do tempo diretamente a partir da página de nova guia, mude
 - **Gravar multimédia:** Abra uma foto ou um vídeo em ecrã inteiro para gravar, ou escolha **Gravar multimédia** no menu **⋮** da publicação.
 - **Ampliar:** Junte ou afaste os dedos no telemóvel, ou mantenha premida a tecla `Ctrl`/`Cmd` e desloque no computador.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Fotos e vídeos</h2>
-    <p class="screenshot-card__body">
-      A grelha mostra apenas publicações com multimédia.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="O Feed com publicações de fotos e vídeos numa grelha de três colunas" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Uma só fonte</h2>
-    <p class="screenshot-card__body">
-      Toque na seta ao lado do nome de utilizador para ver quando foi feita a última verificação.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="O Feed filtrado por uma fonte do Bluesky, com a última verificação, a publicação mais recente, o intervalo de verificação, a conta e o estado das notificações" />
-    </div>
-  </figure>
-</div>
+![O Feed com publicações de fotos e vídeos numa grelha de três colunas](/screenshots/nora/feed/media-grid.webp "A grelha mostra apenas publicações com multimédia.")
+![O Feed filtrado por uma fonte do Bluesky, com a última verificação, a publicação mais recente, o intervalo de verificação, a conta e o estado das notificações](/screenshots/nora/feed/source-details.webp "Toque na seta ao lado do nome de utilizador para ver quando foi feita a última verificação.")
 
 ## Escolher quando o Nora verifica e notifica
 
@@ -145,17 +78,7 @@ A opção **Utilizar as minhas sessões**, em **Configurações globais do Feed*
 
 Se tiver mais do que um perfil, pode escolher qual utilizar para cada rede. Desative **Utilizar as minhas sessões** para verificar tudo sem uma conta. O perfil anónimo nunca é utilizado.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Configurações globais do Feed</h2>
-    <p class="screenshot-card__body">
-      As predefinições de todas as fontes e a conta a utilizar em cada rede.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Configurações globais do Feed, com o intervalo de verificação, as publicações mantidas por fonte, a opção Utilizar as minhas sessões e a escolha de conta para cada rede" />
-    </div>
-  </figure>
-</div>
+![Configurações globais do Feed, com o intervalo de verificação, as publicações mantidas por fonte, a opção Utilizar as minhas sessões e a escolha de conta para cada rede](/screenshots/nora/feed/feed-settings.webp "As predefinições de todas as fontes e a conta a utilizar em cada rede.")
 
 ## Se uma fonte deixar de atualizar
 
@@ -178,17 +101,7 @@ Para levar as suas fontes para outro local:
 - **Cópia das configurações:** As fontes e as linhas do tempo são incluídas quando exporta a partir de **Configurações → Cópia de segurança**.
 - **Sincronização:** Com a sincronização opcional do Nora ativada, as fontes e as linhas do tempo são sincronizadas entre dispositivos. As escolhas de notificações ficam em cada dispositivo.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Gerir fontes</h2>
-    <p class="screenshot-card__body">
-      Cada linha mostra a publicação mais recente e a última verificação bem-sucedida.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Ecrã Gerir fontes com oito fontes, pesquisa, ordenação e filtros por rede" />
-    </div>
-  </figure>
-</div>
+![Ecrã Gerir fontes com oito fontes, pesquisa, ordenação e filtros por rede](/screenshots/nora/feed/manage-sources.webp "Cada linha mostra a publicação mais recente e a última verificação bem-sucedida.")
 
 ## Armazenamento e outras configurações
 

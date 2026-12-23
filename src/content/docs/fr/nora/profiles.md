@@ -17,27 +17,8 @@ Le menu **⋮** à côté de chaque profil propose ces actions :
 - **Effacer les données :** Déconnectez-vous de tous les sites dans ce profil et fermez ses onglets.
 - **Supprimer :** Supprimez le profil, ses données et ses onglets. Le profil Default ne peut pas être supprimé.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profils et sessions</h2>
-    <p class="screenshot-card__body">
-      Vos profils, avec les paramètres de session en dessous.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Les paramètres Profils et sessions de Nora avec quatre profils, Un profil par site et Masquer les invites de connexion" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Choisir un profil</h2>
-    <p class="screenshot-card__body">
-      Choisissez un profil en haut d'un nouvel onglet, puis ouvrez un site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="La page Nouvel onglet de Nora avec les profils Auto, Default, Work et Personal au-dessus de la liste des sites" />
-    </div>
-  </figure>
-</div>
+![Les paramètres Profils et sessions de Nora avec quatre profils, Un profil par site et Masquer les invites de connexion](/screenshots/nora/profiles/settings.webp "Vos profils, avec les paramètres de session en dessous.")
+![La page Nouvel onglet de Nora avec les profils Auto, Default, Work et Personal au-dessus de la liste des sites](/screenshots/nora/profiles/new-tab.webp "Choisissez un profil en haut d'un nouvel onglet, puis ouvrez un site.")
 
 ## Choisir le profil d'un onglet
 
@@ -47,17 +28,7 @@ Le menu **⋮** à côté de chaque profil propose ces actions :
 
 Les liens que vous ouvrez depuis un onglet restent dans le profil de cet onglet.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Rouvrir dans le profil</h2>
-    <p class="screenshot-card__body">
-      Passez à un autre compte pour la page actuelle.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="La fenêtre Rouvrir l'onglet dans le profil de Nora, avec Default sélectionné pour une page Bluesky" />
-    </div>
-  </figure>
-</div>
+![La fenêtre Rouvrir l'onglet dans le profil de Nora, avec Default sélectionné pour une page Bluesky](/screenshots/nora/profiles/reopen.webp "Passez à un autre compte pour la page actuelle.")
 
 ## Séparer automatiquement chaque site
 
@@ -88,14 +59,4 @@ Certains sites refusent la connexion dans une application. Dans ce cas, copiez v
 
 Toute personne qui possède ces cookies peut utiliser votre compte. Ne les partagez pas et supprimez les copies quand vous avez terminé.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Données du site</h2>
-    <p class="screenshot-card__body">
-      Exportez, injectez ou effacez les cookies du site ouvert.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Les outils Données du site de Nora avec les boutons Exporter cookies.txt, Injecter un cookie et Effacer les données du site" />
-    </div>
-  </figure>
-</div>
+![Les outils Données du site de Nora avec les boutons Exporter cookies.txt, Injecter un cookie et Effacer les données du site](/screenshots/nora/profiles/site-data.webp "Exportez, injectez ou effacez les cookies du site ouvert.")

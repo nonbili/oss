@@ -17,27 +17,8 @@ sidebar:
 - **데이터 삭제:** 이 프로필의 모든 사이트에서 로그아웃하고 프로필의 탭을 닫습니다.
 - **삭제:** 프로필과 그 데이터 및 탭을 제거합니다. Default 프로필은 삭제할 수 없습니다.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">프로필 및 세션</h2>
-    <p class="screenshot-card__body">
-      프로필 목록과 그 아래의 세션 설정입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="프로필 4개와 ‘사이트당 하나의 프로필 사용’, ‘로그인 안내 숨기기’가 표시된 Nora의 ‘프로필 및 세션’ 설정" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">프로필 선택하기</h2>
-    <p class="screenshot-card__body">
-      새 탭 상단에서 프로필을 고른 다음 사이트를 여세요.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="사이트 목록 위에 ‘자동’, Default, Work, Personal 프로필이 표시된 Nora의 새 탭 페이지" />
-    </div>
-  </figure>
-</div>
+![프로필 4개와 ‘사이트당 하나의 프로필 사용’, ‘로그인 안내 숨기기’가 표시된 Nora의 ‘프로필 및 세션’ 설정](/screenshots/nora/profiles/settings.webp "프로필 목록과 그 아래의 세션 설정입니다.")
+![사이트 목록 위에 ‘자동’, Default, Work, Personal 프로필이 표시된 Nora의 새 탭 페이지](/screenshots/nora/profiles/new-tab.webp "새 탭 상단에서 프로필을 고른 다음 사이트를 여세요.")
 
 ## 탭에서 사용할 프로필 선택하기
 
@@ -47,17 +28,7 @@ sidebar:
 
 탭에서 연 링크는 그 탭의 프로필에서 열립니다.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">프로필에서 다시 열기</h2>
-    <p class="screenshot-card__body">
-      현재 페이지를 다른 계정으로 전환합니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Bluesky 페이지에 대해 Default가 선택된 Nora의 ‘프로필에서 탭 다시 열기’ 창" />
-    </div>
-  </figure>
-</div>
+![Bluesky 페이지에 대해 Default가 선택된 Nora의 ‘프로필에서 탭 다시 열기’ 창](/screenshots/nora/profiles/reopen.webp "현재 페이지를 다른 계정으로 전환합니다.")
 
 ## 모든 사이트를 자동으로 분리하기
 
@@ -88,14 +59,4 @@ sidebar:
 
 이 쿠키를 가진 사람은 누구나 내 계정을 사용할 수 있습니다. 쿠키를 공유하지 말고, 작업이 끝나면 복사본을 삭제하세요.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">사이트 데이터</h2>
-    <p class="screenshot-card__body">
-      열려 있는 사이트의 쿠키를 내보내거나 주입하거나 지웁니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="‘cookies.txt 내보내기’, ‘쿠키 주입’, ‘사이트 데이터 삭제’ 버튼이 있는 Nora의 ‘사이트 데이터’ 도구" />
-    </div>
-  </figure>
-</div>
+![‘cookies.txt 내보내기’, ‘쿠키 주입’, ‘사이트 데이터 삭제’ 버튼이 있는 Nora의 ‘사이트 데이터’ 도구](/screenshots/nora/profiles/site-data.webp "열려 있는 사이트의 쿠키를 내보내거나 주입하거나 지웁니다.")

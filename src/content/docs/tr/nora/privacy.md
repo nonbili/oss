@@ -12,17 +12,7 @@ Nora varsayılan olarak reklamları ve izleyicileri engeller, bağlantıları te
 
 Bir sayfa çalışmıyorsa **⋮** menüsünden **Bu sitedeki reklamları engelle** ayarını kapatın. Masaüstünde bu ayar sekmenin menüsündedir. Diğer sitelerde engelleme açık kalır.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tercihler</h2>
-    <p class="screenshot-card__body">
-      Engelleme listesi, WebRTC ve vekil sunucu ayarları sayfanın sonundadır.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora'nın “Tercihler” sayfası: “Ağ engelleme listesini etkinleştir” ve “WebRTC IP sızıntılarını önle” açık, “Vekil sunucuyu etkinleştir” kapalı" />
-    </div>
-  </figure>
-</div>
+![Nora'nın “Tercihler” sayfası: “Ağ engelleme listesini etkinleştir” ve “WebRTC IP sızıntılarını önle” açık, “Vekil sunucuyu etkinleştir” kapalı](/screenshots/nora/privacy/blocklist.webp "Engelleme listesi, WebRTC ve vekil sunucu ayarları sayfanın sonundadır.")
 
 ## Bağlantılardan İzlemeyi Kaldırma
 
@@ -42,17 +32,7 @@ Android ve iOS'ta **Ayarlar → Tercihler** bölümünden **Vekil sunucuyu etkin
 - Android'de kullanıcı adı ve parola ayarlıyken cihazınızdaki diğer uygulamalar da vekil sunucu bağlantısını kullanabilir.
 - iOS 16 yalnızca HTTP vekil sunucusunu ve yalnızca Akış için destekler. Diğer her şey için iOS 17 veya üstü gerekir.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Vekil sunucu</h2>
-    <p class="screenshot-card__body">
-      Ana makineyi ve bağlantı noktasını girin. Kullanıcı adı ve parola isteğe bağlıdır.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora'nın vekil sunucu ayarları: HTTP ve SOCKS türleri ile ana makine, bağlantı noktası, kullanıcı adı ve parola alanları" />
-    </div>
-  </figure>
-</div>
+![Nora'nın vekil sunucu ayarları: HTTP ve SOCKS türleri ile ana makine, bağlantı noktası, kullanıcı adı ve parola alanları](/screenshots/nora/privacy/proxy.webp "Ana makineyi ve bağlantı noktasını girin. Kullanıcı adı ve parola isteğe bağlıdır.")
 
 ## Site Verilerini Temizleme
 

@@ -12,17 +12,7 @@ Nora はデフォルトで広告とトラッカーをブロックし、リンク
 
 ページが正しく動かない場合は、そのページの **⋮** メニューで **このサイトの広告をブロック** をオフにします。デスクトップでは、タブのメニューにあります。他のサイトのブロックはオンのままです。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">環境設定</h2>
-    <p class="screenshot-card__body">
-      ブロックリスト、WebRTC、プロキシの設定はページの末尾にあります。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora の「環境設定」。「ネットワークブロックリストを有効にする」と「WebRTC による IP 漏洩を防ぐ」がオン、「プロキシを有効にする」がオフになっている" />
-    </div>
-  </figure>
-</div>
+![Nora の「環境設定」。「ネットワークブロックリストを有効にする」と「WebRTC による IP 漏洩を防ぐ」がオン、「プロキシを有効にする」がオフになっている](/screenshots/nora/privacy/blocklist.webp "ブロックリスト、WebRTC、プロキシの設定はページの末尾にあります。")
 
 ## リンクからトラッキングを取り除く
 
@@ -42,17 +32,7 @@ Android と iOS では、**設定 → 環境設定** で **プロキシを有効
 - Android では、ユーザー名とパスワードを設定している間、デバイス上の他のアプリもプロキシ接続を利用できます。
 - iOS 16 で使えるのは HTTP プロキシだけで、適用されるのもフィードだけです。それ以外には iOS 17 以降が必要です。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">プロキシ</h2>
-    <p class="screenshot-card__body">
-      ホストとポートを入力します。ユーザー名とパスワードは任意です。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora のプロキシ設定。HTTP と SOCKS の種類の選択と、ホスト、ポート、ユーザー名、パスワードの入力欄がある" />
-    </div>
-  </figure>
-</div>
+![Nora のプロキシ設定。HTTP と SOCKS の種類の選択と、ホスト、ポート、ユーザー名、パスワードの入力欄がある](/screenshots/nora/privacy/proxy.webp "ホストとポートを入力します。ユーザー名とパスワードは任意です。")
 
 ## サイトデータを消去する
 

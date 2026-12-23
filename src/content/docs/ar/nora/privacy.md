@@ -12,17 +12,7 @@ sidebar:
 
 إذا لم تعمل إحدى الصفحات، فأوقف **حظر الإعلانات على هذا الموقع** في قائمة **⋮** الخاصة بها. على سطح المكتب، تجده في قائمة علامة التبويب. ويبقى الحظر مفعّلًا على المواقع الأخرى.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">التفضيلات</h2>
-    <p class="screenshot-card__body">
-      توجد إعدادات قائمة الحظر و WebRTC والوكيل في نهاية الصفحة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="صفحة «التفضيلات» في Nora وفيها «تفعيل قائمة حظر الشبكة» و«منع تسريب عنوان IP عبر WebRTC» مفعّلان، و«تفعيل الوكيل» متوقف" />
-    </div>
-  </figure>
-</div>
+![صفحة «التفضيلات» في Nora وفيها «تفعيل قائمة حظر الشبكة» و«منع تسريب عنوان IP عبر WebRTC» مفعّلان، و«تفعيل الوكيل» متوقف](/screenshots/nora/privacy/blocklist.webp "توجد إعدادات قائمة الحظر و WebRTC والوكيل في نهاية الصفحة.")
 
 ## إزالة التتبع من الروابط
 
@@ -42,17 +32,7 @@ sidebar:
 - على Android، يمكن للتطبيقات الأخرى على جهازك استخدام اتصال الوكيل ما دام اسم المستخدم وكلمة المرور معيَّنين.
 - لا يدعم iOS 16 سوى وكيل HTTP، وللموجز فقط. ويتطلب كل ما عدا ذلك iOS 17 أو أحدث.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">الوكيل</h2>
-    <p class="screenshot-card__body">
-      أدخل المضيف والمنفذ. اسم المستخدم وكلمة المرور اختياريان.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="إعدادات الوكيل في Nora وفيها النوعان HTTP و SOCKS وحقول المضيف والمنفذ واسم المستخدم وكلمة المرور" />
-    </div>
-  </figure>
-</div>
+![إعدادات الوكيل في Nora وفيها النوعان HTTP و SOCKS وحقول المضيف والمنفذ واسم المستخدم وكلمة المرور](/screenshots/nora/privacy/proxy.webp "أدخل المضيف والمنفذ. اسم المستخدم وكلمة المرور اختياريان.")
 
 ## محو بيانات الموقع
 

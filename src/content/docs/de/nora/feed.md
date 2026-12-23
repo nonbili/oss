@@ -8,17 +8,7 @@ Feed sammelt neue Beiträge der Konten, die Sie auswählen, aus acht sozialen Ne
 
 Feed funktioniert unter Android, iOS und auf dem Desktop. Sie öffnen ihn über die neue Tab-Seite oder über das **⋮**-Menü von Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      Beiträge aus allen Quellen an einem Ort. Ein Punkt markiert Beiträge, die Sie noch nicht gesehen haben.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Noras Feed mit Beiträgen von Bluesky- und Mastodon-Konten in einer Timeline" />
-    </div>
-  </figure>
-</div>
+![Noras Feed mit Beiträgen von Bluesky- und Mastodon-Konten in einer Timeline](/screenshots/nora/feed/timeline.webp "Beiträge aus allen Quellen an einem Ort. Ein Punkt markiert Beiträge, die Sie noch nicht gesehen haben.")
 
 ## Wem Sie folgen können
 
@@ -41,27 +31,8 @@ Die meisten Facebook-Profile und alle Gruppen zeigen ihre Beiträge nur angemeld
 
 **Aus einer Datei:** Öffnen Sie im selben Menü **Quellen verwalten** und wählen Sie dann **⋮ → Quellen importieren...**. Sie können eine OPML-Datei oder eine `.txt`-Datei mit einem Profillink pro Zeile importieren. Aus OPML-Ordnern werden Timelines. Importiert werden nur Links zu den oben genannten Netzwerken, andere RSS-Feeds werden also übersprungen.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Beobachten</h2>
-    <p class="screenshot-card__body">
-      Beobachten Sie das Profil, das im aktuellen Tab geöffnet ist.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Noras Drei-Punkte-Menü auf einem Bluesky-Profil, „@bsky.app beobachten“ ist ausgeschaltet" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Quellen hinzufügen</h2>
-    <p class="screenshot-card__body">
-      Fügen Sie mehrere Profillinks auf einmal ein.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Dialog „Quellen hinzufügen“ mit drei eingefügten Links, die als Quellen von Bluesky, Mastodon und Reddit erkannt wurden" />
-    </div>
-  </figure>
-</div>
+![Noras Drei-Punkte-Menü auf einem Bluesky-Profil, „@bsky.app beobachten“ ist ausgeschaltet](/screenshots/nora/feed/watch-menu.webp "Beobachten Sie das Profil, das im aktuellen Tab geöffnet ist.")
+![Dialog „Quellen hinzufügen“ mit drei eingefügten Links, die als Quellen von Bluesky, Mastodon und Reddit erkannt wurden](/screenshots/nora/feed/add-sources.webp "Fügen Sie mehrere Profillinks auf einmal ein.")
 
 ## Quellen in Timelines ordnen
 
@@ -73,27 +44,8 @@ In den **Timeline-Einstellungen** können Sie Name, Emoji, Quellen und Benachric
 
 Um eine Timeline direkt von der neuen Tab-Seite aus zu öffnen, wechseln Sie zu ihr und wählen Sie im Timeline-Menü **An neue Tab-Seite anheften**.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Timeline-Menü</h2>
-    <p class="screenshot-card__body">
-      Timeline wechseln, Quellen hinzufügen oder Einstellungen öffnen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Timeline-Menü von Feed mit „Alle Quellen“, Design, Tech und Visuals, darunter die Aktionen für Quellen und Einstellungen" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Timeline-Einstellungen</h2>
-    <p class="screenshot-card__body">
-      Haken Sie die Quellen an, die zur Timeline gehören sollen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Timeline-Einstellungen für die Timeline Design mit aktivierten Benachrichtigungen, einem Prüfintervall von 30 Minuten und drei angehakten Quellen" />
-    </div>
-  </figure>
-</div>
+![Timeline-Menü von Feed mit „Alle Quellen“, Design, Tech und Visuals, darunter die Aktionen für Quellen und Einstellungen](/screenshots/nora/feed/timeline-menu.webp "Timeline wechseln, Quellen hinzufügen oder Einstellungen öffnen.")
+![Timeline-Einstellungen für die Timeline Design mit aktivierten Benachrichtigungen, einem Prüfintervall von 30 Minuten und drei angehakten Quellen](/screenshots/nora/feed/timeline-settings.webp "Haken Sie die Quellen an, die zur Timeline gehören sollen.")
 
 ## Beiträge lesen und Medien ansehen
 
@@ -103,27 +55,8 @@ Um eine Timeline direkt von der neuen Tab-Seite aus zu öffnen, wechseln Sie zu 
 - **Medien speichern:** Öffnen Sie ein Foto oder Video im Vollbild, um es zu speichern, oder wählen Sie **Medien speichern** im **⋮**-Menü des Beitrags.
 - **Zoomen:** Ziehen Sie auf Mobilgeräten zwei Finger auseinander oder zusammen. Auf dem Desktop halten Sie `Ctrl`/`Cmd` gedrückt und scrollen.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Fotos und Videos</h2>
-    <p class="screenshot-card__body">
-      Das Raster zeigt nur Beiträge mit Medien.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Feed mit Foto- und Videobeiträgen in einem dreispaltigen Raster" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Eine Quelle</h2>
-    <p class="screenshot-card__body">
-      Tippen Sie auf den Pfeil neben dem Kontonamen, um zu sehen, wann die Quelle zuletzt geprüft wurde.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Feed, gefiltert nach einer Bluesky-Quelle, mit letzter Prüfung, neuestem Beitrag, Prüfintervall, Konto und Benachrichtigungsstatus" />
-    </div>
-  </figure>
-</div>
+![Feed mit Foto- und Videobeiträgen in einem dreispaltigen Raster](/screenshots/nora/feed/media-grid.webp "Das Raster zeigt nur Beiträge mit Medien.")
+![Feed, gefiltert nach einer Bluesky-Quelle, mit letzter Prüfung, neuestem Beitrag, Prüfintervall, Konto und Benachrichtigungsstatus](/screenshots/nora/feed/source-details.webp "Tippen Sie auf den Pfeil neben dem Kontonamen, um zu sehen, wann die Quelle zuletzt geprüft wurde.")
 
 ## Festlegen, wann Nora prüft und benachrichtigt
 
@@ -145,17 +78,7 @@ Unter Android und iOS entscheidet das System, wann im Hintergrund geprüft wird.
 
 Wenn Sie mehrere Profile haben, können Sie für jedes Netzwerk festlegen, welches verwendet wird. Schalten Sie **Meine Anmeldungen verwenden** aus, um alles ohne Konto zu prüfen. Das anonyme Profil wird nie verwendet.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Globale Feed-Einstellungen</h2>
-    <p class="screenshot-card__body">
-      Standardwerte für alle Quellen und das Konto für jedes Netzwerk.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Globale Feed-Einstellungen mit Prüfintervall, gespeicherten Beiträgen pro Quelle, „Meine Anmeldungen verwenden“ und einer Kontoauswahl für jedes Netzwerk" />
-    </div>
-  </figure>
-</div>
+![Globale Feed-Einstellungen mit Prüfintervall, gespeicherten Beiträgen pro Quelle, „Meine Anmeldungen verwenden“ und einer Kontoauswahl für jedes Netzwerk](/screenshots/nora/feed/feed-settings.webp "Standardwerte für alle Quellen und das Konto für jedes Netzwerk.")
 
 ## Wenn eine Quelle nicht mehr aktualisiert wird
 
@@ -178,17 +101,7 @@ So übertragen Sie Ihre Quellen:
 - **Sicherung der Einstellungen:** Quellen und Timelines sind enthalten, wenn Sie über **Einstellungen → Sicherung** exportieren.
 - **Synchronisierung:** Wenn Sie die optionale Synchronisierung von Nora einschalten, werden Quellen und Timelines zwischen Ihren Geräten abgeglichen. Die Benachrichtigungseinstellungen bleiben auf dem jeweiligen Gerät.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Quellen verwalten</h2>
-    <p class="screenshot-card__body">
-      Jede Zeile zeigt den neuesten Beitrag und die letzte erfolgreiche Prüfung.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Ansicht „Quellen verwalten“ mit acht Quellen sowie Suche, Sortierung und Netzwerkfiltern" />
-    </div>
-  </figure>
-</div>
+![Ansicht „Quellen verwalten“ mit acht Quellen sowie Suche, Sortierung und Netzwerkfiltern](/screenshots/nora/feed/manage-sources.webp "Jede Zeile zeigt den neuesten Beitrag und die letzte erfolgreiche Prüfung.")
 
 ## Speicher und weitere Einstellungen
 

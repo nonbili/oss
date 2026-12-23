@@ -16,27 +16,8 @@ sidebar:
 
 Όταν εγκαθιστάτε το Nora, είναι ενεργή μόνο η επιλογή **Απόκρυψη κάτω γραμμής πλοήγησης X με κύλιση**. Εδώ μπορείτε επίσης να απενεργοποιήσετε έναν ιστότοπο για να τον αφαιρέσετε από τη σελίδα νέας καρτέλας.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Υπηρεσίες</h2>
-    <p class="screenshot-card__body">
-      Επιλογές για κάθε ιστότοπο. Τις περισσότερες τις έχει το X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Οι ρυθμίσεις «Υπηρεσίες» του Nora με τους διακόπτες για το X, μεταξύ των οποίων «Απόκρυψη του Grok στο X» και «Απόκρυψη αριθμού αλληλεπιδράσεων στο X»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Στυλ και scripts Χρήστη</h2>
-    <p class="screenshot-card__body">
-      Ενεργοποιήστε ή απενεργοποιήστε τα δικά σας στυλ και scripts.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Η σελίδα «Στυλ και scripts Χρήστη» του Nora με παραδείγματα προσαρμοσμένων στυλ και scripts, το καθένα με τον διακόπτη του" />
-    </div>
-  </figure>
-</div>
+![Οι ρυθμίσεις «Υπηρεσίες» του Nora με τους διακόπτες για το X, μεταξύ των οποίων «Απόκρυψη του Grok στο X» και «Απόκρυψη αριθμού αλληλεπιδράσεων στο X»](/screenshots/nora/customization/services.webp "Επιλογές για κάθε ιστότοπο. Τις περισσότερες τις έχει το X.")
+![Η σελίδα «Στυλ και scripts Χρήστη» του Nora με παραδείγματα προσαρμοσμένων στυλ και scripts, το καθένα με τον διακόπτη του](/screenshots/nora/customization/styles.webp "Ενεργοποιήστε ή απενεργοποιήστε τα δικά σας στυλ και scripts.")
 
 ## Προσθήκη στυλ
 
@@ -53,17 +34,7 @@ sidebar:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Επεξεργασία προσαρμοσμένου στυλ</h2>
-    <p class="screenshot-card__body">
-      Επιλέξτε ιστότοπους, εξαιρέστε σελίδες και δείτε το αποτέλεσμα.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Το πρόγραμμα επεξεργασίας προσαρμοσμένου στυλ του Nora με πεδία για όνομα, μοτίβα διακομιστών, εξαίρεση διαδρομών και CSS" />
-    </div>
-  </figure>
-</div>
+![Το πρόγραμμα επεξεργασίας προσαρμοσμένου στυλ του Nora με πεδία για όνομα, μοτίβα διακομιστών, εξαίρεση διαδρομών και CSS](/screenshots/nora/customization/style-editor.webp "Επιλέξτε ιστότοπους, εξαιρέστε σελίδες και δείτε το αποτέλεσμα.")
 
 ## Επιλογή του πού ισχύει
 

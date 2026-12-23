@@ -17,27 +17,8 @@ En profil har egna kakor och egen webbplatsdata. Logga in på ett konto i en pro
 - **Rensa data:** Logga ut överallt i den här profilen och stäng dess flikar.
 - **Radera:** Ta bort profilen, dess data och dess flikar. Profilen Default kan inte raderas.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profiler och sessioner</h2>
-    <p class="screenshot-card__body">
-      Dina profiler, med sessionsinställningarna under.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Noras inställningar ”Profiler och sessioner” med fyra profiler, ”En profil per webbplats” och ”Dölj inloggningsuppmaningar”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Välj en profil</h2>
-    <p class="screenshot-card__body">
-      Välj en profil högst upp i en ny flik och öppna sedan en webbplats.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Noras sida Ny flik med profilerna Auto, Default, Work och Personal ovanför listan med webbplatser" />
-    </div>
-  </figure>
-</div>
+![Noras inställningar ”Profiler och sessioner” med fyra profiler, ”En profil per webbplats” och ”Dölj inloggningsuppmaningar”](/screenshots/nora/profiles/settings.webp "Dina profiler, med sessionsinställningarna under.")
+![Noras sida Ny flik med profilerna Auto, Default, Work och Personal ovanför listan med webbplatser](/screenshots/nora/profiles/new-tab.webp "Välj en profil högst upp i en ny flik och öppna sedan en webbplats.")
 
 ## Välj profil för en flik
 
@@ -47,17 +28,7 @@ En profil har egna kakor och egen webbplatsdata. Logga in på ett konto i en pro
 
 Länkar som du öppnar från en flik stannar i den flikens profil.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Öppna igen i profil</h2>
-    <p class="screenshot-card__body">
-      Byt till ett annat konto på den aktuella sidan.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Noras fönster ”Öppna fliken igen i profil” för en Bluesky-sida, med Default valt" />
-    </div>
-  </figure>
-</div>
+![Noras fönster ”Öppna fliken igen i profil” för en Bluesky-sida, med Default valt](/screenshots/nora/profiles/reopen.webp "Byt till ett annat konto på den aktuella sidan.")
 
 ## Håll alla webbplatser åtskilda automatiskt
 
@@ -88,14 +59,4 @@ Vissa webbplatser vägrar logga in dig inuti en app. Då kan du kopiera din sess
 
 Alla som har de här kakorna kan använda ditt konto. Dela dem inte, och radera kopiorna när du är klar.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Webbplatsdata</h2>
-    <p class="screenshot-card__body">
-      Exportera, lägg till eller rensa kakor för webbplatsen som är öppen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Noras verktyg för webbplatsdata med knapparna ”Exportera cookies.txt”, ”Lägg till kakor” och ”Rensa webbplatsdata”" />
-    </div>
-  </figure>
-</div>
+![Noras verktyg för webbplatsdata med knapparna ”Exportera cookies.txt”, ”Lägg till kakor” och ”Rensa webbplatsdata”](/screenshots/nora/profiles/site-data.webp "Exportera, lägg till eller rensa kakor för webbplatsen som är öppen.")

@@ -16,27 +16,8 @@ Atveriet **Iestatījumi → Pakalpojumi**. Vietnes opcijas ir redzamas zem tās 
 
 Pēc Nora instalēšanas ir ieslēgts tikai **Paslēpt X (Twitter) apakšējo navigācijas joslu, kad ritina**. Šeit varat arī izslēgt vietni, lai to noņemtu no jaunas cilnes lapas.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pakalpojumi</h2>
-    <p class="screenshot-card__body">
-      Katras vietnes opcijas. Visvairāk to ir vietnei X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora pakalpojumu iestatījumi ar X slēdžiem, tostarp “Paslēpt X (Twitter) Grok saskarni” un “Paslēpt X (Twitter) reakciju skaitu”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Lietotāja stili un skripti</h2>
-    <p class="screenshot-card__body">
-      Ieslēdziet vai izslēdziet savus stilus un skriptus.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Nora lapa “Lietotāja stili un skripti” ar pielāgotu stilu un skriptu piemēriem, katram savs slēdzis" />
-    </div>
-  </figure>
-</div>
+![Nora pakalpojumu iestatījumi ar X slēdžiem, tostarp “Paslēpt X (Twitter) Grok saskarni” un “Paslēpt X (Twitter) reakciju skaitu”](/screenshots/nora/customization/services.webp "Katras vietnes opcijas. Visvairāk to ir vietnei X.")
+![Nora lapa “Lietotāja stili un skripti” ar pielāgotu stilu un skriptu piemēriem, katram savs slēdzis](/screenshots/nora/customization/styles.webp "Ieslēdziet vai izslēdziet savus stilus un skriptus.")
 
 ## Stila pievienošana
 
@@ -53,17 +34,7 @@ Piemēram, šis paslēpj attēlus X ierakstos:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Rediģēt pielāgoto stilu</h2>
-    <p class="screenshot-card__body">
-      Izvēlieties vietnes, izlaidiet dažas lapas un priekšskatiet rezultātu.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora pielāgoto stilu redaktors ar nosaukuma, resursdatoru šablonu, izslēgto ceļu un CSS laukiem" />
-    </div>
-  </figure>
-</div>
+![Nora pielāgoto stilu redaktors ar nosaukuma, resursdatoru šablonu, izslēgto ceļu un CSS laukiem](/screenshots/nora/customization/style-editor.webp "Izvēlieties vietnes, izlaidiet dažas lapas un priekšskatiet rezultātu.")
 
 ## Izvēlieties, kur tas darbojas
 

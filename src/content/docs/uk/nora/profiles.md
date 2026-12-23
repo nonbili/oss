@@ -17,27 +17,8 @@ sidebar:
 - **Очистити дані:** вийти з усіх облікових записів у цьому профілі та закрити його вкладки.
 - **Видалити:** видалити профіль, його дані та вкладки. Профіль Default видалити не можна.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Профілі та сесії</h2>
-    <p class="screenshot-card__body">
-      Ваші профілі, а під ними — налаштування сесій.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Розділ «Профілі та сесії» в налаштуваннях Nora з чотирма профілями й параметрами «Один профіль на сайт» і «Приховати вікнно входу»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Вибір профілю</h2>
-    <p class="screenshot-card__body">
-      Виберіть профіль угорі нової вкладки, а потім відкрийте сайт.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Сторінка нової вкладки в Nora: профілі «Авто», Default, Work і Personal над списком сайтів" />
-    </div>
-  </figure>
-</div>
+![Розділ «Профілі та сесії» в налаштуваннях Nora з чотирма профілями й параметрами «Один профіль на сайт» і «Приховати вікнно входу»](/screenshots/nora/profiles/settings.webp "Ваші профілі, а під ними — налаштування сесій.")
+![Сторінка нової вкладки в Nora: профілі «Авто», Default, Work і Personal над списком сайтів](/screenshots/nora/profiles/new-tab.webp "Виберіть профіль угорі нової вкладки, а потім відкрийте сайт.")
 
 ## Вибір профілю для вкладки
 
@@ -47,17 +28,7 @@ sidebar:
 
 Посилання, які ви відкриваєте з вкладки, залишаються в її профілі.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Відкрити у профілі</h2>
-    <p class="screenshot-card__body">
-      Відкрийте поточну сторінку в іншому обліковому записі.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Вікно Nora «Відкрити вкладку в профілі», для сторінки Bluesky вибрано профіль Default" />
-    </div>
-  </figure>
-</div>
+![Вікно Nora «Відкрити вкладку в профілі», для сторінки Bluesky вибрано профіль Default](/screenshots/nora/profiles/reopen.webp "Відкрийте поточну сторінку в іншому обліковому записі.")
 
 ## Автоматичне розділення сайтів
 
@@ -88,14 +59,4 @@ Instagram у цьому профілі відкривається у версі�
 
 Будь-хто, хто має ці файли cookie, може користуватися вашим обліковим записом. Нікому їх не передавайте й видаліть копії, коли закінчите.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Дані сайту</h2>
-    <p class="screenshot-card__body">
-      Експортуйте, вводьте або видаляйте файли cookie відкритого сайту.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Інструменти «Дані сайту» в Nora з кнопками «Експорт cookies.txt», «Ввести кукі» та «Видалити дані сайту»" />
-    </div>
-  </figure>
-</div>
+![Інструменти «Дані сайту» в Nora з кнопками «Експорт cookies.txt», «Ввести кукі» та «Видалити дані сайту»](/screenshots/nora/profiles/site-data.webp "Експортуйте, вводьте або видаляйте файли cookie відкритого сайту.")

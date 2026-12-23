@@ -16,27 +16,8 @@ Open **Settings → Services**. The options for a site appear below its name:
 
 Only **Hide X bottom nav bar on scroll** is on when you install Nora. You can also turn off a site here to remove it from the new tab page.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Services</h2>
-    <p class="screenshot-card__body">
-      Options for each site. X has the most.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora's Services settings showing the switches for X, including Hide X Grok UI and Hide X engagement counts" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">User Styles & Scripts</h2>
-    <p class="screenshot-card__body">
-      Turn your own styles and scripts on or off.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Nora's User Styles & Scripts page with example custom styles and scripts, each with a switch" />
-    </div>
-  </figure>
-</div>
+![Nora's Services settings showing the switches for X, including Hide X Grok UI and Hide X engagement counts](/screenshots/nora/customization/services.webp "Options for each site. X has the most.")
+![Nora's User Styles & Scripts page with example custom styles and scripts, each with a switch](/screenshots/nora/customization/styles.webp "Turn your own styles and scripts on or off.")
 
 ## Add A Style
 
@@ -53,17 +34,7 @@ For example, this hides the images in posts on X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Edit custom style</h2>
-    <p class="screenshot-card__body">
-      Choose the sites, skip some pages, and preview the result.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora's custom style editor with fields for name, host globs, exclude paths, and CSS" />
-    </div>
-  </figure>
-</div>
+![Nora's custom style editor with fields for name, host globs, exclude paths, and CSS](/screenshots/nora/customization/style-editor.webp "Choose the sites, skip some pages, and preview the result.")
 
 ## Choose Where It Applies
 

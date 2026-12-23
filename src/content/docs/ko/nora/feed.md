@@ -8,17 +8,7 @@ sidebar:
 
 피드는 Android, iOS, 데스크톱에서 사용할 수 있습니다. 새 탭 페이지나 Nora의 **⋮** 메뉴에서 여세요.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">피드</h2>
-    <p class="screenshot-card__body">
-      모든 소스의 게시물을 한곳에서 봅니다. 아직 보지 않은 게시물에는 점이 표시됩니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Bluesky와 Mastodon 계정의 게시물을 하나의 타임라인에 보여주는 Nora의 피드" />
-    </div>
-  </figure>
-</div>
+![Bluesky와 Mastodon 계정의 게시물을 하나의 타임라인에 보여주는 Nora의 피드](/screenshots/nora/feed/timeline.webp "모든 소스의 게시물을 한곳에서 봅니다. 아직 보지 않은 게시물에는 점이 표시됩니다.")
 
 ## 팔로우할 수 있는 대상
 
@@ -41,27 +31,8 @@ Nora에서는 팔로우하는 계정이나 커뮤니티를 **소스**라고 부�
 
 **파일로:** 같은 메뉴에서 **소스 관리**를 연 다음 **⋮ → 소스 가져오기…** 항목을 선택하세요. OPML 파일이나 프로필 링크가 한 줄에 하나씩 적힌 `.txt` 파일을 가져올 수 있습니다. OPML 폴더는 타임라인이 됩니다. 위에 나온 네트워크의 링크만 가져오며, 다른 RSS 피드는 건너뜁니다.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">지켜보기</h2>
-    <p class="screenshot-card__body">
-      현재 탭에 열려 있는 프로필을 지켜봅니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Bluesky 프로필에서 연 Nora의 점 세 개 메뉴. ‘@bsky.app 지켜보기’가 꺼져 있음" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">소스 추가</h2>
-    <p class="screenshot-card__body">
-      여러 프로필 링크를 한 번에 붙여넣습니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="붙여넣은 링크 3개가 Bluesky, Mastodon, Reddit 소스로 인식된 ‘소스 추가’ 대화상자" />
-    </div>
-  </figure>
-</div>
+![Bluesky 프로필에서 연 Nora의 점 세 개 메뉴. ‘@bsky.app 지켜보기’가 꺼져 있음](/screenshots/nora/feed/watch-menu.webp "현재 탭에 열려 있는 프로필을 지켜봅니다.")
+![붙여넣은 링크 3개가 Bluesky, Mastodon, Reddit 소스로 인식된 ‘소스 추가’ 대화상자](/screenshots/nora/feed/add-sources.webp "여러 프로필 링크를 한 번에 붙여넣습니다.")
 
 ## 타임라인으로 소스 정리하기
 
@@ -73,27 +44,8 @@ Nora에서는 팔로우하는 계정이나 커뮤니티를 **소스**라고 부�
 
 새 탭 페이지에서 타임라인을 바로 열려면 해당 타임라인으로 전환한 뒤 타임라인 메뉴에서 **새 탭 페이지에 고정**을 선택하세요.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">타임라인 메뉴</h2>
-    <p class="screenshot-card__body">
-      타임라인을 전환하거나 소스를 추가하거나 설정을 엽니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="‘모든 소스’, Design, Tech, Visuals가 나열되고 그 아래에 소스 및 설정 작업이 있는 피드의 타임라인 메뉴" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">타임라인 설정</h2>
-    <p class="screenshot-card__body">
-      타임라인에 넣을 소스를 체크하세요.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="알림이 켜져 있고 확인 주기가 30분이며 소스 3개가 체크된 Design 타임라인의 ‘타임라인 설정’" />
-    </div>
-  </figure>
-</div>
+![‘모든 소스’, Design, Tech, Visuals가 나열되고 그 아래에 소스 및 설정 작업이 있는 피드의 타임라인 메뉴](/screenshots/nora/feed/timeline-menu.webp "타임라인을 전환하거나 소스를 추가하거나 설정을 엽니다.")
+![알림이 켜져 있고 확인 주기가 30분이며 소스 3개가 체크된 Design 타임라인의 ‘타임라인 설정’](/screenshots/nora/feed/timeline-settings.webp "타임라인에 넣을 소스를 체크하세요.")
 
 ## 게시물 읽기와 미디어 둘러보기
 
@@ -103,27 +55,8 @@ Nora에서는 팔로우하는 계정이나 커뮤니티를 **소스**라고 부�
 - **미디어 저장하기:** 사진이나 동영상을 전체 화면으로 열어 저장하거나, 게시물의 **⋮** 메뉴에서 **미디어 저장**을 선택하세요.
 - **확대/축소:** 모바일에서는 두 손가락을 벌리거나 오므리고, 데스크톱에서는 `Ctrl`/`Cmd` 키를 누른 채 스크롤하세요.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">사진과 동영상</h2>
-    <p class="screenshot-card__body">
-      그리드에는 미디어가 있는 게시물만 표시됩니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="사진과 동영상 게시물을 3열 그리드로 보여주는 피드" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">소스 하나</h2>
-    <p class="screenshot-card__body">
-      핸들 옆의 화살표를 탭하면 마지막으로 확인한 시간을 볼 수 있습니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Bluesky 소스 하나만 표시한 피드. 마지막 확인, 최신 게시물, 확인 주기, 계정, 알림 상태가 보임" />
-    </div>
-  </figure>
-</div>
+![사진과 동영상 게시물을 3열 그리드로 보여주는 피드](/screenshots/nora/feed/media-grid.webp "그리드에는 미디어가 있는 게시물만 표시됩니다.")
+![Bluesky 소스 하나만 표시한 피드. 마지막 확인, 최신 게시물, 확인 주기, 계정, 알림 상태가 보임](/screenshots/nora/feed/source-details.webp "핸들 옆의 화살표를 탭하면 마지막으로 확인한 시간을 볼 수 있습니다.")
 
 ## 확인 및 알림 시점 선택하기
 
@@ -145,17 +78,7 @@ Android와 iOS에서는 백그라운드 확인 시점을 시스템이 결정하�
 
 프로필이 두 개 이상이면 네트워크마다 사용할 프로필을 고를 수 있습니다. 계정 없이 모든 소스를 확인하려면 **내 로그인 사용**을 끄세요. 익명 프로필은 사용되지 않습니다.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">전체 피드 설정</h2>
-    <p class="screenshot-card__body">
-      모든 소스의 기본값과 네트워크별로 사용할 계정입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="확인 주기, 소스당 보관할 게시물 수, ‘내 로그인 사용’, 네트워크별 계정 선택이 있는 ‘전체 피드 설정’ 화면" />
-    </div>
-  </figure>
-</div>
+![확인 주기, 소스당 보관할 게시물 수, ‘내 로그인 사용’, 네트워크별 계정 선택이 있는 ‘전체 피드 설정’ 화면](/screenshots/nora/feed/feed-settings.webp "모든 소스의 기본값과 네트워크별로 사용할 계정입니다.")
 
 ## 소스가 업데이트되지 않을 때
 
@@ -178,17 +101,7 @@ Android와 iOS에서는 백그라운드 확인 시점을 시스템이 결정하�
 - **설정 백업:** **설정 → 백업**에서 내보내면 소스와 타임라인도 포함됩니다.
 - **동기화:** Nora의 선택 기능인 동기화를 켜면 소스와 타임라인이 여러 기기에서 동기화됩니다. 알림 설정은 각 기기에만 유지됩니다.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">소스 관리</h2>
-    <p class="screenshot-card__body">
-      각 행에는 최신 게시물과 마지막으로 성공한 확인이 표시됩니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="소스 8개와 검색, 정렬, 네트워크 필터가 있는 ‘소스 관리’ 화면" />
-    </div>
-  </figure>
-</div>
+![소스 8개와 검색, 정렬, 네트워크 필터가 있는 ‘소스 관리’ 화면](/screenshots/nora/feed/manage-sources.webp "각 행에는 최신 게시물과 마지막으로 성공한 확인이 표시됩니다.")
 
 ## 저장 공간 및 기타 설정
 

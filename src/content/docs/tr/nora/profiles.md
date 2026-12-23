@@ -17,27 +17,8 @@ Her profilin yanındaki **⋮** menüsünde şu işlemler bulunur:
 - **Verileri sil:** Bu profildeki tüm oturumları kapatın ve sekmelerini kapatın.
 - **Sil:** Profili, verilerini ve sekmelerini kaldırın. Default profili silinemez.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profiller ve Oturumlar</h2>
-    <p class="screenshot-card__body">
-      Profilleriniz ve altlarında oturum ayarları.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora'nın “Profiller ve Oturumlar” ayarları: dört profil, “Site başına bir profil” ve “Oturum açma uyarılarını gizle”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profil seçin</h2>
-    <p class="screenshot-card__body">
-      Yeni sekmenin üstünden bir profil seçin, ardından bir site açın.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Site listesinin üstünde “Otomatik”, Default, Work ve Personal profillerini gösteren Nora yeni sekme sayfası" />
-    </div>
-  </figure>
-</div>
+![Nora'nın “Profiller ve Oturumlar” ayarları: dört profil, “Site başına bir profil” ve “Oturum açma uyarılarını gizle”](/screenshots/nora/profiles/settings.webp "Profilleriniz ve altlarında oturum ayarları.")
+![Site listesinin üstünde “Otomatik”, Default, Work ve Personal profillerini gösteren Nora yeni sekme sayfası](/screenshots/nora/profiles/new-tab.webp "Yeni sekmenin üstünden bir profil seçin, ardından bir site açın.")
 
 ## Sekme İçin Profil Seçme
 
@@ -47,17 +28,7 @@ Her profilin yanındaki **⋮** menüsünde şu işlemler bulunur:
 
 Bir sekmeden açtığınız bağlantılar o sekmenin profilinde kalır.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profilde yeniden aç</h2>
-    <p class="screenshot-card__body">
-      Geçerli sayfayı başka bir hesaba geçirin.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Bir Bluesky sayfası için Default profilinin seçili olduğu Nora “Profildeki sekmeyi yeniden aç” penceresi" />
-    </div>
-  </figure>
-</div>
+![Bir Bluesky sayfası için Default profilinin seçili olduğu Nora “Profildeki sekmeyi yeniden aç” penceresi](/screenshots/nora/profiles/reopen.webp "Geçerli sayfayı başka bir hesaba geçirin.")
 
 ## Her Siteyi Otomatik Olarak Ayırma
 
@@ -88,14 +59,4 @@ Bazı siteler uygulama içinden oturum açmanıza izin vermez. Böyle bir durumd
 
 Bu çerezlere sahip olan herkes hesabınızı kullanabilir. Bunları paylaşmayın ve işiniz bitince kopyaları silin.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Site Verileri</h2>
-    <p class="screenshot-card__body">
-      Açık olan sitenin çerezlerini dışa aktarın, yükleyin veya temizleyin.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="“Çerezleri Dışa Aktar”, “Çerez yükle” ve “Site verilerini temizle” düğmeleriyle Nora'nın “Site Verileri” araçları" />
-    </div>
-  </figure>
-</div>
+![“Çerezleri Dışa Aktar”, “Çerez yükle” ve “Site verilerini temizle” düğmeleriyle Nora'nın “Site Verileri” araçları](/screenshots/nora/profiles/site-data.webp "Açık olan sitenin çerezlerini dışa aktarın, yükleyin veya temizleyin.")

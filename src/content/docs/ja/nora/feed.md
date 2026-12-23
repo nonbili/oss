@@ -8,17 +8,7 @@ sidebar:
 
 フィードは Android、iOS、デスクトップで使えます。新しいタブページ、または Nora の **⋮** メニューから開いてください。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">フィード</h2>
-    <p class="screenshot-card__body">
-      すべてのソースの投稿をまとめて表示します。未読の投稿には点が付きます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Bluesky と Mastodon のアカウントの投稿を 1 つのタイムラインに表示している Nora のフィード" />
-    </div>
-  </figure>
-</div>
+![Bluesky と Mastodon のアカウントの投稿を 1 つのタイムラインに表示している Nora のフィード](/screenshots/nora/feed/timeline.webp "すべてのソースの投稿をまとめて表示します。未読の投稿には点が付きます。")
 
 ## フォローできるもの
 
@@ -41,27 +31,8 @@ Facebook のほとんどのプロフィールとすべてのグループは、�
 
 **ファイルから:** 同じメニューから **ソースを管理** を開き、**⋮ → ソースをインポート…** を選びます。OPML ファイルか、プロフィールのリンクを 1 行に 1 つずつ書いた `.txt` ファイルをインポートできます。OPML のフォルダーはタイムラインになります。インポートされるのは上記のネットワークのリンクだけで、それ以外の RSS フィードはスキップされます。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">ウォッチ</h2>
-    <p class="screenshot-card__body">
-      現在のタブで開いているプロフィールをウォッチします。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Bluesky のプロフィールで開いた Nora の ⋮ メニュー。「@bsky.app をウォッチ」はオフになっている" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">ソースを追加</h2>
-    <p class="screenshot-card__body">
-      複数のプロフィールのリンクをまとめて貼り付けられます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="「ソースを追加」ダイアログ。貼り付けた 3 つのリンクが Bluesky、Mastodon、Reddit のソースとして認識されている" />
-    </div>
-  </figure>
-</div>
+![Bluesky のプロフィールで開いた Nora の ⋮ メニュー。「@bsky.app をウォッチ」はオフになっている](/screenshots/nora/feed/watch-menu.webp "現在のタブで開いているプロフィールをウォッチします。")
+![「ソースを追加」ダイアログ。貼り付けた 3 つのリンクが Bluesky、Mastodon、Reddit のソースとして認識されている](/screenshots/nora/feed/add-sources.webp "複数のプロフィールのリンクをまとめて貼り付けられます。")
 
 ## ソースをタイムラインに整理する
 
@@ -73,27 +44,8 @@ Facebook のほとんどのプロフィールとすべてのグループは、�
 
 新しいタブページからタイムラインを直接開けるようにするには、そのタイムラインに切り替えて、タイムラインメニューから **新しいタブページに固定** を選びます。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">タイムラインメニュー</h2>
-    <p class="screenshot-card__body">
-      タイムラインの切り替え、ソースの追加、設定の表示ができます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="フィードのタイムラインメニュー。「すべてのソース」、Design、Tech、Visuals が並び、その下にソースと設定の操作がある" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">タイムライン設定</h2>
-    <p class="screenshot-card__body">
-      タイムラインに入れるソースにチェックを付けます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Design タイムラインの「タイムライン設定」。通知はオン、確認間隔は 30 分で、3 つのソースにチェックが付いている" />
-    </div>
-  </figure>
-</div>
+![フィードのタイムラインメニュー。「すべてのソース」、Design、Tech、Visuals が並び、その下にソースと設定の操作がある](/screenshots/nora/feed/timeline-menu.webp "タイムラインの切り替え、ソースの追加、設定の表示ができます。")
+![Design タイムラインの「タイムライン設定」。通知はオン、確認間隔は 30 分で、3 つのソースにチェックが付いている](/screenshots/nora/feed/timeline-settings.webp "タイムラインに入れるソースにチェックを付けます。")
 
 ## 投稿を読む、メディアを見る
 
@@ -103,27 +55,8 @@ Facebook のほとんどのプロフィールとすべてのグループは、�
 - **メディアを保存する:** 写真や動画を全画面で開いて保存するか、投稿の **⋮** メニューから **メディアを保存** を選びます。
 - **ズームする:** モバイルではピンチ操作、デスクトップでは `Ctrl`/`Cmd` を押しながらスクロールします。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">写真と動画</h2>
-    <p class="screenshot-card__body">
-      グリッドにはメディアのある投稿だけが表示されます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="写真と動画の投稿を 3 列のグリッドで表示しているフィード" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">1 つのソース</h2>
-    <p class="screenshot-card__body">
-      ハンドルの横の矢印をタップすると、最後に確認した日時がわかります。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="1 つの Bluesky ソースに絞り込んだフィード。最後の確認、最新の投稿、確認間隔、アカウント、通知の状態が表示されている" />
-    </div>
-  </figure>
-</div>
+![写真と動画の投稿を 3 列のグリッドで表示しているフィード](/screenshots/nora/feed/media-grid.webp "グリッドにはメディアのある投稿だけが表示されます。")
+![1 つの Bluesky ソースに絞り込んだフィード。最後の確認、最新の投稿、確認間隔、アカウント、通知の状態が表示されている](/screenshots/nora/feed/source-details.webp "ハンドルの横の矢印をタップすると、最後に確認した日時がわかります。")
 
 ## 確認と通知のタイミングを選ぶ
 
@@ -145,17 +78,7 @@ Android と iOS では、バックグラウンドでの確認のタイミング�
 
 プロファイルが複数ある場合は、ネットワークごとに使うものを選べます。アカウントを使わずにすべてを確認するには、**自分のログインを使用** をオフにします。匿名プロファイルが使われることはありません。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">フィード設定（全体）</h2>
-    <p class="screenshot-card__body">
-      すべてのソースのデフォルト設定と、ネットワークごとに使うアカウントです。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="「フィード設定（全体）」の画面。確認間隔、ソースごとの投稿保存数、「自分のログインを使用」、ネットワークごとのアカウントの選択が表示されている" />
-    </div>
-  </figure>
-</div>
+![「フィード設定（全体）」の画面。確認間隔、ソースごとの投稿保存数、「自分のログインを使用」、ネットワークごとのアカウントの選択が表示されている](/screenshots/nora/feed/feed-settings.webp "すべてのソースのデフォルト設定と、ネットワークごとに使うアカウントです。")
 
 ## ソースが更新されなくなったら
 
@@ -178,17 +101,7 @@ Android と iOS では、バックグラウンドでの確認のタイミング�
 - **設定のバックアップ:** **設定 → バックアップ** からエクスポートすると、ソースとタイムラインも含まれます。
 - **同期:** Nora のオプションの同期をオンにすると、ソースとタイムラインがデバイス間で同期されます。通知の設定は各デバイスに残ります。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">ソースを管理</h2>
-    <p class="screenshot-card__body">
-      各行に、最新の投稿と最後に成功した確認が表示されます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="「ソースを管理」の画面。8 つのソースと、検索、並べ替え、ネットワークの絞り込みが表示されている" />
-    </div>
-  </figure>
-</div>
+![「ソースを管理」の画面。8 つのソースと、検索、並べ替え、ネットワークの絞り込みが表示されている](/screenshots/nora/feed/manage-sources.webp "各行に、最新の投稿と最後に成功した確認が表示されます。")
 
 ## 保存容量とその他の設定
 

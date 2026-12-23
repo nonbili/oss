@@ -12,17 +12,7 @@ Theo mặc định, Nora chặn quảng cáo và trình theo dõi, dọn dẹp l
 
 Nếu một trang không hoạt động, hãy tắt **Chặn quảng cáo trên trang web này** trong menu **⋮** của trang đó. Trên máy tính, tùy chọn này nằm trong menu của tab. Tính năng chặn vẫn bật cho các trang web khác.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tùy chọn</h2>
-    <p class="screenshot-card__body">
-      Thiết lập danh sách chặn, WebRTC và proxy nằm ở cuối trang.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="“Tùy chọn” của Nora với “Bật danh sách chặn mạng” và “Ngăn rò rỉ IP qua WebRTC” đang bật, còn “Bật proxy” đang tắt" />
-    </div>
-  </figure>
-</div>
+![“Tùy chọn” của Nora với “Bật danh sách chặn mạng” và “Ngăn rò rỉ IP qua WebRTC” đang bật, còn “Bật proxy” đang tắt](/screenshots/nora/privacy/blocklist.webp "Thiết lập danh sách chặn, WebRTC và proxy nằm ở cuối trang.")
 
 ## Loại bỏ theo dõi khỏi liên kết
 
@@ -42,17 +32,7 @@ Trên Android và iOS, bật **Bật proxy** trong **Thiết lập → Tùy ch�
 - Trên Android, các ứng dụng khác trên thiết bị có thể dùng kết nối proxy trong khi tên người dùng và mật khẩu được đặt.
 - iOS 16 chỉ hỗ trợ proxy HTTP và chỉ cho Bảng tin. Mọi thứ khác cần iOS 17 trở lên.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Nhập máy chủ và cổng. Tên người dùng và mật khẩu là tùy chọn.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Thiết lập proxy của Nora với loại HTTP và SOCKS cùng các ô nhập máy chủ, cổng, tên người dùng và mật khẩu" />
-    </div>
-  </figure>
-</div>
+![Thiết lập proxy của Nora với loại HTTP và SOCKS cùng các ô nhập máy chủ, cổng, tên người dùng và mật khẩu](/screenshots/nora/privacy/proxy.webp "Nhập máy chủ và cổng. Tên người dùng và mật khẩu là tùy chọn.")
 
 ## Xóa dữ liệu trang web
 

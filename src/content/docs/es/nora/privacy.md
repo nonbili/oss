@@ -12,17 +12,7 @@ Nora bloquea anuncios y rastreadores, limpia los enlaces y evita las fugas de IP
 
 Si una página no funciona, desactiva **Bloquear anuncios en este sitio** en su menú **⋮**. En el escritorio, está en el menú de la pestaña. El bloqueo sigue activo en los demás sitios.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Preferencias</h2>
-    <p class="screenshot-card__body">
-      Los ajustes de la lista de bloqueo, WebRTC y el proxy están al final de la página.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Preferencias de Nora con Habilitar la lista de bloqueo de red y Evitar fugas de IP mediante WebRTC activados, y Habilitar proxy desactivado" />
-    </div>
-  </figure>
-</div>
+![Preferencias de Nora con Habilitar la lista de bloqueo de red y Evitar fugas de IP mediante WebRTC activados, y Habilitar proxy desactivado](/screenshots/nora/privacy/blocklist.webp "Los ajustes de la lista de bloqueo, WebRTC y el proxy están al final de la página.")
 
 ## Elimina el rastreo de los enlaces
 
@@ -42,17 +32,7 @@ En Android e iOS, activa **Habilitar proxy** en **Ajustes → Preferencias** e i
 - En Android, otras aplicaciones del dispositivo pueden usar la conexión del proxy mientras haya un nombre de usuario y una contraseña configurados.
 - iOS 16 solo admite un proxy HTTP, y solo para Feed. Todo lo demás requiere iOS 17 o posterior.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Introduce un host y un puerto. El nombre de usuario y la contraseña son opcionales.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Ajustes de proxy de Nora con los tipos HTTP y SOCKS y campos para host, puerto, nombre de usuario y contraseña" />
-    </div>
-  </figure>
-</div>
+![Ajustes de proxy de Nora con los tipos HTTP y SOCKS y campos para host, puerto, nombre de usuario y contraseña](/screenshots/nora/privacy/proxy.webp "Introduce un host y un puerto. El nombre de usuario y la contraseña son opcionales.")
 
 ## Borra los datos de un sitio
 

@@ -33,7 +33,8 @@ product: nora # noutube | nora | nori, optional
 The post appears on `/blog/`, the home page, and `/blog/rss.xml` automatically. Translations go in
 `src/content/blog/<locale>/<slug>.md` with the same slug; locales without one show the English post.
 
-Save lossless WebP blog screenshots under `public/blog/<slug>/`. Put each screenshot on its own Markdown line and
+Save WebP screenshots under `public/blog/<slug>/` for blog posts (lossless) and
+`public/screenshots/<product>/` for docs. The same Markdown works in both. Put each screenshot on its own Markdown line and
 use the quoted title as its visible caption. Consecutive screenshot lines with no blank lines between
 them form one gallery. A standalone screenshot uses the narrower single-image layout.
 
@@ -42,7 +43,7 @@ them form one gallery. A standalone screenshot uses the narrower single-image la
 ![Pinterest shortcut on a new tab](/blog/nora-0-9-8/pinterest-new-tab.webp "Pinterest appears in the shortcut grid.")
 ```
 
-For cards with a heading and a short label, use a `:::screenshots` block. Write each card as an H2,
+In blog posts, for cards with a heading and a short label, use a `:::screenshots` block. Write each card as an H2,
 its label on a separate line, and a captioned image. Repeat those three blocks for each card.
 
 ```md

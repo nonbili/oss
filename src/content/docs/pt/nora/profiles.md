@@ -17,27 +17,8 @@ O menu **⋮** ao lado de cada perfil tem estas ações:
 - **Limpar dados:** Termine sessão em todos os sites neste perfil e feche as respetivas guias.
 - **Apagar:** Remova o perfil, os respetivos dados e guias. O perfil Default não pode ser eliminado.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Perfis e Sessões</h2>
-    <p class="screenshot-card__body">
-      Os seus perfis, com as configurações de sessão por baixo.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Configurações de Perfis e Sessões do Nora com quatro perfis, Um perfil por site e Ocultar pedidos de início de sessão" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Escolher um perfil</h2>
-    <p class="screenshot-card__body">
-      Escolha um perfil no topo de uma nova guia e, depois, abra um site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Página de nova guia do Nora com os perfis Automático, Default, Work e Personal acima da lista de sites" />
-    </div>
-  </figure>
-</div>
+![Configurações de Perfis e Sessões do Nora com quatro perfis, Um perfil por site e Ocultar pedidos de início de sessão](/screenshots/nora/profiles/settings.webp "Os seus perfis, com as configurações de sessão por baixo.")
+![Página de nova guia do Nora com os perfis Automático, Default, Work e Personal acima da lista de sites](/screenshots/nora/profiles/new-tab.webp "Escolha um perfil no topo de uma nova guia e, depois, abra um site.")
 
 ## Escolher um perfil para uma guia
 
@@ -47,17 +28,7 @@ O menu **⋮** ao lado de cada perfil tem estas ações:
 
 As ligações que abre a partir de uma guia ficam no perfil dessa guia.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Reabrir no perfil</h2>
-    <p class="screenshot-card__body">
-      Mude a página atual para outra conta.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Janela Reabrir guia no perfil do Nora, com Default selecionado para uma página do Bluesky" />
-    </div>
-  </figure>
-</div>
+![Janela Reabrir guia no perfil do Nora, com Default selecionado para uma página do Bluesky](/screenshots/nora/profiles/reopen.webp "Mude a página atual para outra conta.")
 
 ## Separar todos os sites automaticamente
 
@@ -88,14 +59,4 @@ Alguns sites não permitem iniciar sessão dentro de uma aplicação. Se isso ac
 
 Qualquer pessoa que tenha estes cookies pode utilizar a sua conta. Não os partilhe e elimine as cópias quando terminar.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dados do site</h2>
-    <p class="screenshot-card__body">
-      Exporte, injete ou limpe os cookies do site que está aberto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Ferramentas de Dados do site do Nora com botões para Exportar cookies.txt, Injetar cookie e Limpar dados do site" />
-    </div>
-  </figure>
-</div>
+![Ferramentas de Dados do site do Nora com botões para Exportar cookies.txt, Injetar cookie e Limpar dados do site](/screenshots/nora/profiles/site-data.webp "Exporte, injete ou limpe os cookies do site que está aberto.")

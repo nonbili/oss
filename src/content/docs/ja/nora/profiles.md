@@ -17,27 +17,8 @@ sidebar:
 - **データを消去:** このプロファイルのすべてのサイトからログアウトし、プロファイルのタブを閉じます。
 - **削除:** プロファイルと、そのデータおよびタブを削除します。Default プロファイルは削除できません。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">プロファイルとセッション</h2>
-    <p class="screenshot-card__body">
-      プロファイルの一覧と、その下にセッションの設定があります。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora の「プロファイルとセッション」設定。4 つのプロファイル、「サイトごとに 1 つのプロファイル」、「ログイン案内を非表示」が表示されている" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">プロファイルを選ぶ</h2>
-    <p class="screenshot-card__body">
-      新しいタブの上部でプロファイルを選んでから、サイトを開きます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora の新しいタブページ。サイト一覧の上に「自動」、Default、Work、Personal のプロファイルが並んでいる" />
-    </div>
-  </figure>
-</div>
+![Nora の「プロファイルとセッション」設定。4 つのプロファイル、「サイトごとに 1 つのプロファイル」、「ログイン案内を非表示」が表示されている](/screenshots/nora/profiles/settings.webp "プロファイルの一覧と、その下にセッションの設定があります。")
+![Nora の新しいタブページ。サイト一覧の上に「自動」、Default、Work、Personal のプロファイルが並んでいる](/screenshots/nora/profiles/new-tab.webp "新しいタブの上部でプロファイルを選んでから、サイトを開きます。")
 
 ## タブで使うプロファイルを選ぶ
 
@@ -47,17 +28,7 @@ sidebar:
 
 タブから開いたリンクは、そのタブと同じプロファイルで開きます。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">プロファイルで開き直す</h2>
-    <p class="screenshot-card__body">
-      現在のページを別のアカウントに切り替えます。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora の「タブをプロファイルで開き直す」ウィンドウ。Bluesky のページで Default が選択されている" />
-    </div>
-  </figure>
-</div>
+![Nora の「タブをプロファイルで開き直す」ウィンドウ。Bluesky のページで Default が選択されている](/screenshots/nora/profiles/reopen.webp "現在のページを別のアカウントに切り替えます。")
 
 ## すべてのサイトを自動で分ける
 
@@ -88,14 +59,4 @@ sidebar:
 
 この Cookie を持っている人は、誰でもあなたのアカウントを使えます。共有はせず、終わったらコピーを削除してください。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">サイトデータ</h2>
-    <p class="screenshot-card__body">
-      開いているサイトの Cookie をエクスポート、挿入、消去します。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora の「サイトデータ」ツール。「cookies.txt をエクスポート」、「Cookie を挿入」、「サイトデータを消去」のボタンがある" />
-    </div>
-  </figure>
-</div>
+![Nora の「サイトデータ」ツール。「cookies.txt をエクスポート」、「Cookie を挿入」、「サイトデータを消去」のボタンがある](/screenshots/nora/profiles/site-data.webp "開いているサイトの Cookie をエクスポート、挿入、消去します。")

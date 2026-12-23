@@ -8,17 +8,7 @@ Bảng tin thu thập bài viết mới từ các tài khoản bạn chọn trê
 
 Bảng tin hoạt động trên Android, iOS và máy tính. Mở Bảng tin từ trang tab mới hoặc từ menu **⋮** của Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Bảng tin</h2>
-    <p class="screenshot-card__body">
-      Bài viết từ mọi nguồn ở cùng một nơi. Dấu chấm đánh dấu những bài bạn chưa xem.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Bảng tin của Nora hiển thị bài viết từ các tài khoản Bluesky và Mastodon trong một dòng thời gian" />
-    </div>
-  </figure>
-</div>
+![Bảng tin của Nora hiển thị bài viết từ các tài khoản Bluesky và Mastodon trong một dòng thời gian](/screenshots/nora/feed/timeline.webp "Bài viết từ mọi nguồn ở cùng một nơi. Dấu chấm đánh dấu những bài bạn chưa xem.")
 
 ## Bạn có thể theo dõi những gì
 
@@ -41,27 +31,8 @@ Hầu hết trang cá nhân Facebook và tất cả các nhóm chỉ hiển th�
 
 **Từ tệp:** Mở **Quản lý nguồn** từ cùng menu đó, rồi chọn **⋮ → Nhập nguồn…**. Bạn có thể nhập tệp OPML hoặc tệp `.txt` có mỗi liên kết trang cá nhân trên một dòng. Thư mục OPML sẽ trở thành dòng thời gian. Chỉ các liên kết đến những mạng ở trên được nhập, nên các nguồn cấp RSS khác sẽ bị bỏ qua.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Theo dõi</h2>
-    <p class="screenshot-card__body">
-      Theo dõi trang cá nhân đang mở trong tab hiện tại.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Menu ba chấm của Nora trên một trang cá nhân Bluesky, với mục “Theo dõi @bsky.app” đang tắt" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Thêm nguồn</h2>
-    <p class="screenshot-card__body">
-      Dán nhiều liên kết trang cá nhân cùng lúc.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Hộp thoại “Thêm nguồn” với ba liên kết đã dán được nhận ra là nguồn Bluesky, Mastodon và Reddit" />
-    </div>
-  </figure>
-</div>
+![Menu ba chấm của Nora trên một trang cá nhân Bluesky, với mục “Theo dõi @bsky.app” đang tắt](/screenshots/nora/feed/watch-menu.webp "Theo dõi trang cá nhân đang mở trong tab hiện tại.")
+![Hộp thoại “Thêm nguồn” với ba liên kết đã dán được nhận ra là nguồn Bluesky, Mastodon và Reddit](/screenshots/nora/feed/add-sources.webp "Dán nhiều liên kết trang cá nhân cùng lúc.")
 
 ## Sắp xếp nguồn vào các dòng thời gian
 
@@ -73,27 +44,8 @@ Trong **Thiết lập dòng thời gian**, bạn có thể thay đổi tên, bi�
 
 Để mở một dòng thời gian ngay từ trang tab mới, hãy chuyển sang dòng thời gian đó và chọn **Ghim vào trang tab mới** từ menu dòng thời gian.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Menu dòng thời gian</h2>
-    <p class="screenshot-card__body">
-      Chuyển dòng thời gian, thêm nguồn hoặc mở thiết lập.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Menu dòng thời gian của Bảng tin liệt kê “Tất cả nguồn”, Design, Tech và Visuals phía trên các thao tác về nguồn và thiết lập" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Thiết lập dòng thời gian</h2>
-    <p class="screenshot-card__body">
-      Đánh dấu các nguồn thuộc dòng thời gian này.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="“Thiết lập dòng thời gian” của dòng thời gian Design với thông báo đang bật, khoảng thời gian kiểm tra 30 phút và ba nguồn được đánh dấu" />
-    </div>
-  </figure>
-</div>
+![Menu dòng thời gian của Bảng tin liệt kê “Tất cả nguồn”, Design, Tech và Visuals phía trên các thao tác về nguồn và thiết lập](/screenshots/nora/feed/timeline-menu.webp "Chuyển dòng thời gian, thêm nguồn hoặc mở thiết lập.")
+![“Thiết lập dòng thời gian” của dòng thời gian Design với thông báo đang bật, khoảng thời gian kiểm tra 30 phút và ba nguồn được đánh dấu](/screenshots/nora/feed/timeline-settings.webp "Đánh dấu các nguồn thuộc dòng thời gian này.")
 
 ## Đọc bài viết và xem ảnh, video
 
@@ -103,27 +55,8 @@ Trong **Thiết lập dòng thời gian**, bạn có thể thay đổi tên, bi�
 - **Lưu ảnh và video:** Mở ảnh hoặc video toàn màn hình để lưu, hoặc chọn **Lưu ảnh/video** từ menu **⋮** của bài viết.
 - **Thu phóng:** Chụm hoặc mở hai ngón tay trên di động, hoặc giữ `Ctrl`/`Cmd` và cuộn trên máy tính.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Ảnh và video</h2>
-    <p class="screenshot-card__body">
-      Lưới chỉ hiển thị các bài viết có ảnh hoặc video.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Bảng tin hiển thị các bài viết có ảnh và video trong lưới ba cột" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Một nguồn</h2>
-    <p class="screenshot-card__body">
-      Chạm vào mũi tên bên cạnh tên người dùng để xem lần kiểm tra gần nhất.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Bảng tin được lọc theo một nguồn Bluesky, kèm lần kiểm tra gần nhất, bài viết mới nhất, khoảng thời gian kiểm tra, tài khoản và trạng thái thông báo" />
-    </div>
-  </figure>
-</div>
+![Bảng tin hiển thị các bài viết có ảnh và video trong lưới ba cột](/screenshots/nora/feed/media-grid.webp "Lưới chỉ hiển thị các bài viết có ảnh hoặc video.")
+![Bảng tin được lọc theo một nguồn Bluesky, kèm lần kiểm tra gần nhất, bài viết mới nhất, khoảng thời gian kiểm tra, tài khoản và trạng thái thông báo](/screenshots/nora/feed/source-details.webp "Chạm vào mũi tên bên cạnh tên người dùng để xem lần kiểm tra gần nhất.")
 
 ## Chọn thời điểm Nora kiểm tra và thông báo
 
@@ -145,17 +78,7 @@ Trên Android và iOS, hệ thống quyết định thời điểm kiểm tra tr
 
 Nếu có nhiều hồ sơ, bạn có thể chọn hồ sơ dùng cho từng mạng. Tắt **Dùng tài khoản đã đăng nhập của tôi** để kiểm tra mọi thứ mà không dùng tài khoản. Hồ sơ ẩn danh không bao giờ được sử dụng.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Thiết lập Bảng tin chung</h2>
-    <p class="screenshot-card__body">
-      Thiết lập mặc định cho mọi nguồn và tài khoản dùng cho từng mạng.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="“Thiết lập Bảng tin chung” với khoảng thời gian kiểm tra, số bài viết giữ lại cho mỗi nguồn, “Dùng tài khoản đã đăng nhập của tôi” và lựa chọn tài khoản cho từng mạng" />
-    </div>
-  </figure>
-</div>
+![“Thiết lập Bảng tin chung” với khoảng thời gian kiểm tra, số bài viết giữ lại cho mỗi nguồn, “Dùng tài khoản đã đăng nhập của tôi” và lựa chọn tài khoản cho từng mạng](/screenshots/nora/feed/feed-settings.webp "Thiết lập mặc định cho mọi nguồn và tài khoản dùng cho từng mạng.")
 
 ## Nếu một nguồn ngừng cập nhật
 
@@ -178,17 +101,7 @@ Cả hai cách thay thế này đều tắt theo mặc định và nằm trong *
 - **Bản sao lưu thiết lập:** Nguồn và dòng thời gian được bao gồm khi bạn xuất từ **Thiết lập → Sao lưu**.
 - **Đồng bộ:** Khi bật tính năng đồng bộ tùy chọn của Nora, nguồn và dòng thời gian được đồng bộ giữa các thiết bị. Lựa chọn thông báo được giữ riêng trên từng thiết bị.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Quản lý nguồn</h2>
-    <p class="screenshot-card__body">
-      Mỗi hàng hiển thị bài viết mới nhất và lần kiểm tra thành công gần nhất.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Màn hình “Quản lý nguồn” liệt kê tám nguồn cùng chức năng tìm kiếm, sắp xếp và bộ lọc theo mạng" />
-    </div>
-  </figure>
-</div>
+![Màn hình “Quản lý nguồn” liệt kê tám nguồn cùng chức năng tìm kiếm, sắp xếp và bộ lọc theo mạng](/screenshots/nora/feed/manage-sources.webp "Mỗi hàng hiển thị bài viết mới nhất và lần kiểm tra thành công gần nhất.")
 
 ## Dung lượng và các thiết lập khác
 

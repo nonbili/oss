@@ -8,17 +8,7 @@ Flöde samlar nya inlägg från de konton du väljer, från åtta sociala nätve
 
 Flöde fungerar på Android, iOS och datorer. Öppna det från sidan Ny flik eller från Noras **⋮**-meny.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Flöde</h2>
-    <p class="screenshot-card__body">
-      Inlägg från alla källor på ett ställe. En prick markerar inlägg som du inte har sett.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Flöde i Nora med inlägg från Bluesky- och Mastodon-konton i en och samma tidslinje" />
-    </div>
-  </figure>
-</div>
+![Flöde i Nora med inlägg från Bluesky- och Mastodon-konton i en och samma tidslinje](/screenshots/nora/feed/timeline.webp "Inlägg från alla källor på ett ställe. En prick markerar inlägg som du inte har sett.")
 
 ## Vad du kan följa
 
@@ -41,27 +31,8 @@ De flesta Facebook-profiler, och alla grupper, visar bara sina inlägg för inlo
 
 **Från en fil:** Öppna **Hantera källor** i samma meny och välj sedan **⋮ → Importera källor…**. Du kan importera en OPML-fil eller en `.txt`-fil med en profillänk per rad. OPML-mappar blir tidslinjer. Bara länkar till nätverken ovan importeras, så andra RSS-flöden hoppas över.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Bevaka</h2>
-    <p class="screenshot-card__body">
-      Bevaka profilen som är öppen i den aktuella fliken.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Noras trepunktsmeny på en Bluesky-profil, med ”Bevaka @bsky.app” avstängt" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Lägg till källor</h2>
-    <p class="screenshot-card__body">
-      Klistra in flera profillänkar på en gång.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Dialogrutan ”Lägg till källor” med tre inklistrade länkar som känts igen som källor från Bluesky, Mastodon och Reddit" />
-    </div>
-  </figure>
-</div>
+![Noras trepunktsmeny på en Bluesky-profil, med ”Bevaka @bsky.app” avstängt](/screenshots/nora/feed/watch-menu.webp "Bevaka profilen som är öppen i den aktuella fliken.")
+![Dialogrutan ”Lägg till källor” med tre inklistrade länkar som känts igen som källor från Bluesky, Mastodon och Reddit](/screenshots/nora/feed/add-sources.webp "Klistra in flera profillänkar på en gång.")
 
 ## Ordna källor i tidslinjer
 
@@ -73,27 +44,8 @@ I **Inställningar för tidslinje** kan du ändra tidslinjens namn, emoji, käll
 
 Om du vill kunna öppna en tidslinje direkt från sidan Ny flik växlar du till den och väljer **Fäst på sidan Ny flik** i tidslinjemenyn.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tidslinjemenyn</h2>
-    <p class="screenshot-card__body">
-      Byt tidslinje, lägg till källor eller öppna inställningarna.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Tidslinjemenyn i Flöde med ”Alla källor”, Design, Tech och Visuals ovanför åtgärderna för källor och inställningar" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Inställningar för tidslinje</h2>
-    <p class="screenshot-card__body">
-      Markera de källor som ska ingå i tidslinjen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Inställningar för tidslinje för tidslinjen Design med aviseringar på, ett kontrollintervall på 30 minuter och tre markerade källor" />
-    </div>
-  </figure>
-</div>
+![Tidslinjemenyn i Flöde med ”Alla källor”, Design, Tech och Visuals ovanför åtgärderna för källor och inställningar](/screenshots/nora/feed/timeline-menu.webp "Byt tidslinje, lägg till källor eller öppna inställningarna.")
+![Inställningar för tidslinje för tidslinjen Design med aviseringar på, ett kontrollintervall på 30 minuter och tre markerade källor](/screenshots/nora/feed/timeline-settings.webp "Markera de källor som ska ingå i tidslinjen.")
 
 ## Läs inlägg och bläddra bland media
 
@@ -103,27 +55,8 @@ Om du vill kunna öppna en tidslinje direkt från sidan Ny flik växlar du till 
 - **Spara media:** Öppna ett foto eller en video i helskärm för att spara, eller välj **Spara media** i inläggets **⋮**-meny.
 - **Zooma:** Nyp med två fingrar på mobilen, eller håll ned `Ctrl`/`Cmd` och skrolla på datorn.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Foton och videor</h2>
-    <p class="screenshot-card__body">
-      Rutnätet visar bara inlägg med media.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Flöde med foto- och videoinlägg i ett rutnät med tre kolumner" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">En källa</h2>
-    <p class="screenshot-card__body">
-      Tryck på pilen bredvid användarnamnet för att se när källan senast kontrollerades.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Flöde filtrerat på en Bluesky-källa, med senaste kontroll, nyaste inlägg, kontrollintervall, konto och aviseringsstatus" />
-    </div>
-  </figure>
-</div>
+![Flöde med foto- och videoinlägg i ett rutnät med tre kolumner](/screenshots/nora/feed/media-grid.webp "Rutnätet visar bara inlägg med media.")
+![Flöde filtrerat på en Bluesky-källa, med senaste kontroll, nyaste inlägg, kontrollintervall, konto och aviseringsstatus](/screenshots/nora/feed/source-details.webp "Tryck på pilen bredvid användarnamnet för att se när källan senast kontrollerades.")
 
 ## Välj när Nora kontrollerar och aviserar
 
@@ -145,17 +78,7 @@ På Android och iOS bestämmer systemet när bakgrundskontroller körs, så inl�
 
 Om du har mer än en profil kan du välja vilken som ska användas för varje nätverk. Stäng av **Använd mina inloggningar** för att kontrollera allt utan konto. Den anonyma profilen används aldrig.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Globala flödesinställningar</h2>
-    <p class="screenshot-card__body">
-      Standardval för alla källor, och vilket konto som används för varje nätverk.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Globala flödesinställningar med kontrollintervall, sparade inlägg per källa, ”Använd mina inloggningar” och kontoval för varje nätverk" />
-    </div>
-  </figure>
-</div>
+![Globala flödesinställningar med kontrollintervall, sparade inlägg per källa, ”Använd mina inloggningar” och kontoval för varje nätverk](/screenshots/nora/feed/feed-settings.webp "Standardval för alla källor, och vilket konto som används för varje nätverk.")
 
 ## Om en källa slutar uppdateras
 
@@ -178,17 +101,7 @@ Så här flyttar du dina källor någon annanstans:
 - **Säkerhetskopia av inställningar:** Källor och tidslinjer följer med när du exporterar från **Inställningar → Säkerhetskopiering**.
 - **Synkronisering:** När Noras valfria synkronisering är på synkroniseras källor och tidslinjer mellan dina enheter. Val för aviseringar stannar på varje enhet.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Hantera källor</h2>
-    <p class="screenshot-card__body">
-      Varje rad visar det senaste inlägget och den senaste lyckade kontrollen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Skärmen ”Hantera källor” med åtta källor samt sökning, sortering och nätverksfilter" />
-    </div>
-  </figure>
-</div>
+![Skärmen ”Hantera källor” med åtta källor samt sökning, sortering och nätverksfilter](/screenshots/nora/feed/manage-sources.webp "Varje rad visar det senaste inlägget och den senaste lyckade kontrollen.")
 
 ## Lagring och andra inställningar
 

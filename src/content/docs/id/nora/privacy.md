@@ -12,17 +12,7 @@ Secara default, Nora memblokir iklan dan pelacak, membersihkan tautan, dan mence
 
 Jika sebuah halaman tidak berfungsi, nonaktifkan **Blokir iklan di situs ini** di menu **⋮** halaman itu. Di desktop, opsi ini ada di menu tab. Pemblokiran tetap aktif untuk situs lain.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Preferensi</h2>
-    <p class="screenshot-card__body">
-      Pengaturan daftar blokir, WebRTC, dan proksi ada di bagian akhir halaman.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Preferensi Nora dengan Aktifkan daftar blokir jaringan dan Cegah kebocoran IP WebRTC aktif serta Aktifkan proksi nonaktif" />
-    </div>
-  </figure>
-</div>
+![Preferensi Nora dengan Aktifkan daftar blokir jaringan dan Cegah kebocoran IP WebRTC aktif serta Aktifkan proksi nonaktif](/screenshots/nora/privacy/blocklist.webp "Pengaturan daftar blokir, WebRTC, dan proksi ada di bagian akhir halaman.")
 
 ## Hapus Pelacakan dari Tautan
 
@@ -42,17 +32,7 @@ Di Android dan iOS, aktifkan **Aktifkan proksi** di **Pengaturan → Preferensi*
 - Di Android, aplikasi lain di perangkat Anda dapat menggunakan koneksi proksi selama nama pengguna dan kata sandi diatur.
 - iOS 16 hanya mendukung proksi HTTP, dan hanya untuk Linimasa. Selain itu, diperlukan iOS 17 atau yang lebih baru.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proksi</h2>
-    <p class="screenshot-card__body">
-      Masukkan host dan port. Nama pengguna dan kata sandi bersifat opsional.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Pengaturan proksi Nora dengan jenis HTTP dan SOCKS serta kolom untuk host, port, nama pengguna, dan kata sandi" />
-    </div>
-  </figure>
-</div>
+![Pengaturan proksi Nora dengan jenis HTTP dan SOCKS serta kolom untuk host, port, nama pengguna, dan kata sandi](/screenshots/nora/privacy/proxy.webp "Masukkan host dan port. Nama pengguna dan kata sandi bersifat opsional.")
 
 ## Hapus Data Situs
 

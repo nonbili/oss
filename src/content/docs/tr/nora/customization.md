@@ -16,27 +16,8 @@ Nora'da dikkat dağıtan yaygın öğeleri gizleyen anahtarlar vardır. Ayrıca 
 
 Nora'yı kurduğunuzda yalnızca **X (Twitter) alt gezinme çubuğunu kaydırırken gizle** ayarı açıktır. Bir siteyi yeni sekme sayfasından kaldırmak için de burada kapatabilirsiniz.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Uygulamalar</h2>
-    <p class="screenshot-card__body">
-      Her sitenin seçenekleri. En çok seçenek X'tedir.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Nora'nın “Uygulamalar” ayarlarında X için anahtarlar, aralarında “X'teki Grok arayüzünü gizle” ve “X etkileşim sayılarını gizle” de var" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kullanıcı Stilleri ve Betikleri</h2>
-    <p class="screenshot-card__body">
-      Kendi stillerinizi ve betiklerinizi açıp kapatın.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Her birinin kendi anahtarı olan örnek özel stiller ve betiklerle Nora'nın “Kullanıcı Stilleri ve Betikleri” sayfası" />
-    </div>
-  </figure>
-</div>
+![Nora'nın “Uygulamalar” ayarlarında X için anahtarlar, aralarında “X'teki Grok arayüzünü gizle” ve “X etkileşim sayılarını gizle” de var](/screenshots/nora/customization/services.webp "Her sitenin seçenekleri. En çok seçenek X'tedir.")
+![Her birinin kendi anahtarı olan örnek özel stiller ve betiklerle Nora'nın “Kullanıcı Stilleri ve Betikleri” sayfası](/screenshots/nora/customization/styles.webp "Kendi stillerinizi ve betiklerinizi açıp kapatın.")
 
 ## Stil Ekleme
 
@@ -53,17 +34,7 @@ Nora'yı kurduğunuzda yalnızca **X (Twitter) alt gezinme çubuğunu kaydırır
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Özel stili düzenle</h2>
-    <p class="screenshot-card__body">
-      Siteleri seçin, bazı sayfaları hariç tutun ve sonucu önizleyin.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Nora'nın ad, site desenleri, hariç tutulan yollar ve CSS alanları bulunan özel stil düzenleyicisi" />
-    </div>
-  </figure>
-</div>
+![Nora'nın ad, site desenleri, hariç tutulan yollar ve CSS alanları bulunan özel stil düzenleyicisi](/screenshots/nora/customization/style-editor.webp "Siteleri seçin, bazı sayfaları hariç tutun ve sonucu önizleyin.")
 
 ## Nerede Geçerli Olacağını Seçme
 

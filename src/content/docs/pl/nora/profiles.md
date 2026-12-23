@@ -17,27 +17,8 @@ Menu **⋮** obok każdego profilu zawiera te działania:
 - **Wyczyść dane:** Wyloguj się ze wszystkich kont w tym profilu i zamknij jego karty.
 - **Usuń:** Usuń profil, jego dane i karty. Profilu Default nie można usunąć.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profile i sesje</h2>
-    <p class="screenshot-card__body">
-      Twoje profile, a pod nimi ustawienia sesji.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Ustawienia „Profile i sesje” w Nora z czterema profilami oraz opcjami „Jeden profil na witrynę” i „Ukrywaj prośby o zalogowanie”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Wybór profilu</h2>
-    <p class="screenshot-card__body">
-      Wybierz profil u góry nowej karty, a potem otwórz witrynę.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Strona nowej karty w Nora z profilami „Automatyczny”, Default, Work i Personal nad listą witryn" />
-    </div>
-  </figure>
-</div>
+![Ustawienia „Profile i sesje” w Nora z czterema profilami oraz opcjami „Jeden profil na witrynę” i „Ukrywaj prośby o zalogowanie”](/screenshots/nora/profiles/settings.webp "Twoje profile, a pod nimi ustawienia sesji.")
+![Strona nowej karty w Nora z profilami „Automatyczny”, Default, Work i Personal nad listą witryn](/screenshots/nora/profiles/new-tab.webp "Wybierz profil u góry nowej karty, a potem otwórz witrynę.")
 
 ## Wybór profilu dla karty
 
@@ -47,17 +28,7 @@ Menu **⋮** obok każdego profilu zawiera te działania:
 
 Linki otwierane z karty pozostają w jej profilu.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Otwórz ponownie w profilu</h2>
-    <p class="screenshot-card__body">
-      Przełącz bieżącą stronę na inne konto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Okno „Otwórz ponownie kartę w profilu” w Nora z profilem Default wybranym dla strony Bluesky" />
-    </div>
-  </figure>
-</div>
+![Okno „Otwórz ponownie kartę w profilu” w Nora z profilem Default wybranym dla strony Bluesky](/screenshots/nora/profiles/reopen.webp "Przełącz bieżącą stronę na inne konto.")
 
 ## Automatyczne oddzielanie każdej witryny
 
@@ -88,14 +59,4 @@ Niektóre serwisy nie pozwalają zalogować się wewnątrz aplikacji. W takim pr
 
 Każdy, kto ma te pliki cookie, może korzystać z Twojego konta. Nie udostępniaj ich, a po zakończeniu usuń kopie.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dane witryny</h2>
-    <p class="screenshot-card__body">
-      Eksportuj, wstrzykuj lub usuwaj pliki cookie otwartej witryny.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Narzędzia „Dane witryny” w Nora z przyciskami „Eksportuj cookies.txt”, „Wstrzyknij cookie” i „Wyczyść dane witryny”" />
-    </div>
-  </figure>
-</div>
+![Narzędzia „Dane witryny” w Nora z przyciskami „Eksportuj cookies.txt”, „Wstrzyknij cookie” i „Wyczyść dane witryny”](/screenshots/nora/profiles/site-data.webp "Eksportuj, wstrzykuj lub usuwaj pliki cookie otwartej witryny.")

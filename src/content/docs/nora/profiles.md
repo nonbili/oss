@@ -17,27 +17,8 @@ The **⋮** menu next to each profile has these actions:
 - **Clear data:** Sign out everywhere in this profile and close its tabs.
 - **Delete:** Remove the profile, its data, and its tabs. The Default profile can't be deleted.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profiles & Sessions</h2>
-    <p class="screenshot-card__body">
-      Your profiles, with session settings below.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora's Profiles & Sessions settings with four profiles, One profile per site, and Hide sign-in prompts" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Choose a profile</h2>
-    <p class="screenshot-card__body">
-      Pick a profile at the top of a new tab, then open a site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora's new tab page with the profiles Auto, Default, Work, and Personal above the list of sites" />
-    </div>
-  </figure>
-</div>
+![Nora's Profiles & Sessions settings with four profiles, One profile per site, and Hide sign-in prompts](/screenshots/nora/profiles/settings.webp "Your profiles, with session settings below.")
+![Nora's new tab page with the profiles Auto, Default, Work, and Personal above the list of sites](/screenshots/nora/profiles/new-tab.webp "Pick a profile at the top of a new tab, then open a site.")
 
 ## Choose A Profile For A Tab
 
@@ -47,17 +28,7 @@ The **⋮** menu next to each profile has these actions:
 
 Links you open from a tab stay in that tab's profile.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Reopen in profile</h2>
-    <p class="screenshot-card__body">
-      Switch the current page to another account.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora's Reopen tab in profile window, with Default selected for a Bluesky page" />
-    </div>
-  </figure>
-</div>
+![Nora's Reopen tab in profile window, with Default selected for a Bluesky page](/screenshots/nora/profiles/reopen.webp "Switch the current page to another account.")
 
 ## Separate Every Site Automatically
 
@@ -88,14 +59,4 @@ Some sites refuse to sign you in inside an app. If that happens, copy your sessi
 
 Anyone who has these cookies can use your account. Don't share them, and delete the copies when you're done.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Site Data</h2>
-    <p class="screenshot-card__body">
-      Export, inject, or clear cookies for the site that's open.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora's Site Data tools with buttons for Export cookies.txt, Inject cookie, and Clear site data" />
-    </div>
-  </figure>
-</div>
+![Nora's Site Data tools with buttons for Export cookies.txt, Inject cookie, and Clear site data](/screenshots/nora/profiles/site-data.webp "Export, inject, or clear cookies for the site that's open.")

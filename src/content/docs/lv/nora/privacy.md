@@ -12,17 +12,7 @@ Nora pēc noklusējuma bloķē reklāmas un izsekotājus, tīra saites un novēr
 
 Ja lapa nedarbojas, tās **⋮** izvēlnē izslēdziet **Bloķēt reklāmas šajā vietnē**. Datorā šī opcija ir cilnes izvēlnē. Citās vietnēs bloķēšana paliek ieslēgta.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Preferences</h2>
-    <p class="screenshot-card__body">
-      Bloķēšanas saraksta, WebRTC un starpniekservera iestatījumi ir lapas beigās.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora sadaļa “Preferences”, kur “Iespējot tīkla bloķēšanas sarakstu” un “Novērst IP adreses noplūdi caur WebRTC” ir ieslēgti, bet “Iespējot starpniekserveri” ir izslēgts" />
-    </div>
-  </figure>
-</div>
+![Nora sadaļa “Preferences”, kur “Iespējot tīkla bloķēšanas sarakstu” un “Novērst IP adreses noplūdi caur WebRTC” ir ieslēgti, bet “Iespējot starpniekserveri” ir izslēgts](/screenshots/nora/privacy/blocklist.webp "Bloķēšanas saraksta, WebRTC un starpniekservera iestatījumi ir lapas beigās.")
 
 ## Izsekošanas noņemšana no saitēm
 
@@ -42,17 +32,7 @@ Android un iOS ierīcēs ieslēdziet **Iespējot starpniekserveri** sadaļā **I
 - Android ierīcēs citas lietotnes jūsu ierīcē var izmantot starpniekservera savienojumu, kamēr ir iestatīts lietotājvārds un parole.
 - iOS 16 atbalsta tikai HTTP starpniekserveri un tikai plūsmai. Visam pārējam ir nepieciešama iOS 17 vai jaunāka versija.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Starpniekserveris</h2>
-    <p class="screenshot-card__body">
-      Ievadiet adresi un portu. Lietotājvārds un parole nav obligāti.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora starpniekservera iestatījumi ar HTTP un SOCKS veidu un adreses, porta, lietotājvārda un paroles laukiem" />
-    </div>
-  </figure>
-</div>
+![Nora starpniekservera iestatījumi ar HTTP un SOCKS veidu un adreses, porta, lietotājvārda un paroles laukiem](/screenshots/nora/privacy/proxy.webp "Ievadiet adresi un portu. Lietotājvārds un parole nav obligāti.")
 
 ## Vietnes datu notīrīšana
 

@@ -8,17 +8,7 @@ sidebar:
 
 “动态”支持 Android、iOS 和桌面端。可以从新标签页或 Nora 的 **⋮** 菜单打开。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">动态</h2>
-    <p class="screenshot-card__body">
-      汇集所有来源的帖子。圆点表示你还没看过的帖子。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Nora 的“动态”在一条时间线中显示来自 Bluesky 和 Mastodon 账号的帖子" />
-    </div>
-  </figure>
-</div>
+![Nora 的“动态”在一条时间线中显示来自 Bluesky 和 Mastodon 账号的帖子](/screenshots/nora/feed/timeline.webp "汇集所有来源的帖子。圆点表示你还没看过的帖子。")
 
 ## 可以关注的内容
 
@@ -41,27 +31,8 @@ sidebar:
 
 **从文件添加：** 从同一菜单打开 **管理来源**，然后选择 **⋮ → 导入来源…**。你可以导入 OPML 文件，或每行包含一个主页链接的 `.txt` 文件。OPML 文件夹会成为时间线。只会导入上述网络的链接，其他 RSS 订阅源会被跳过。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">关注</h2>
-    <p class="screenshot-card__body">
-      关注当前标签页中打开的个人主页。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Bluesky 个人主页上的 Nora 三点菜单，其中“关注 @bsky.app”处于关闭状态" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">添加来源</h2>
-    <p class="screenshot-card__body">
-      一次粘贴多个主页链接。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="“添加来源”对话框，粘贴的三个链接被识别为 Bluesky、Mastodon 和 Reddit 来源" />
-    </div>
-  </figure>
-</div>
+![Bluesky 个人主页上的 Nora 三点菜单，其中“关注 @bsky.app”处于关闭状态](/screenshots/nora/feed/watch-menu.webp "关注当前标签页中打开的个人主页。")
+![“添加来源”对话框，粘贴的三个链接被识别为 Bluesky、Mastodon 和 Reddit 来源](/screenshots/nora/feed/add-sources.webp "一次粘贴多个主页链接。")
 
 ## 用时间线整理来源
 
@@ -73,27 +44,8 @@ sidebar:
 
 如需从新标签页直接打开某条时间线，请先切换到该时间线，然后从时间线菜单中选择 **固定到新标签页**。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">时间线菜单</h2>
-    <p class="screenshot-card__body">
-      切换时间线、添加来源或打开设置。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="“动态”的时间线菜单，列出“所有来源”、Design、Tech 和 Visuals，下方是来源和设置操作" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">时间线设置</h2>
-    <p class="screenshot-card__body">
-      勾选要放入该时间线的来源。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Design 时间线的“时间线设置”，通知已开启，检查间隔为 30 分钟，勾选了三个来源" />
-    </div>
-  </figure>
-</div>
+![“动态”的时间线菜单，列出“所有来源”、Design、Tech 和 Visuals，下方是来源和设置操作](/screenshots/nora/feed/timeline-menu.webp "切换时间线、添加来源或打开设置。")
+![Design 时间线的“时间线设置”，通知已开启，检查间隔为 30 分钟，勾选了三个来源](/screenshots/nora/feed/timeline-settings.webp "勾选要放入该时间线的来源。")
 
 ## 阅读帖子和浏览媒体
 
@@ -103,27 +55,8 @@ sidebar:
 - **保存媒体：** 全屏打开照片或视频进行保存，或从帖子的 **⋮** 菜单中选择 **保存媒体**。
 - **缩放：** 在移动端双指张合，在桌面端按住 `Ctrl`/`Cmd` 并滚动。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">照片和视频</h2>
-    <p class="screenshot-card__body">
-      网格只显示带有媒体的帖子。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="“动态”以三列网格显示照片和视频帖子" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">单个来源</h2>
-    <p class="screenshot-card__body">
-      点按账号名旁边的箭头，查看上次检查的时间。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="只显示一个 Bluesky 来源的“动态”，其中列出上次检查、最新帖子、检查间隔、账号和通知状态" />
-    </div>
-  </figure>
-</div>
+![“动态”以三列网格显示照片和视频帖子](/screenshots/nora/feed/media-grid.webp "网格只显示带有媒体的帖子。")
+![只显示一个 Bluesky 来源的“动态”，其中列出上次检查、最新帖子、检查间隔、账号和通知状态](/screenshots/nora/feed/source-details.webp "点按账号名旁边的箭头，查看上次检查的时间。")
 
 ## 选择检查和通知的时机
 
@@ -145,17 +78,7 @@ Nora 默认每小时检查一次各个来源。你可以通过 **检查间隔** 
 
 如果你有多个配置文件，可以为每个网络选择要使用的配置文件。关闭 **使用我的登录状态** 后，所有检查都不会使用账号。匿名配置文件始终不会被使用。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">全局动态设置</h2>
-    <p class="screenshot-card__body">
-      所有来源的默认设置，以及每个网络使用的账号。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="“全局动态设置”，包含检查间隔、每个来源保留的帖子数、“使用我的登录状态”，以及每个网络的账号选择" />
-    </div>
-  </figure>
-</div>
+![“全局动态设置”，包含检查间隔、每个来源保留的帖子数、“使用我的登录状态”，以及每个网络的账号选择](/screenshots/nora/feed/feed-settings.webp "所有来源的默认设置，以及每个网络使用的账号。")
 
 ## 如果某个来源停止更新
 
@@ -178,17 +101,7 @@ Nora 默认每小时检查一次各个来源。你可以通过 **检查间隔** 
 - **设置备份：** 从 **设置 → 备份** 导出时，会包含来源和时间线。
 - **同步：** 开启 Nora 的可选同步功能后，来源和时间线会在设备之间同步。通知设置只保留在各自的设备上。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">管理来源</h2>
-    <p class="screenshot-card__body">
-      每一行显示最新帖子和上次成功检查的时间。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="“管理来源”界面，列出八个来源，并提供搜索、排序和网络筛选功能" />
-    </div>
-  </figure>
-</div>
+![“管理来源”界面，列出八个来源，并提供搜索、排序和网络筛选功能](/screenshots/nora/feed/manage-sources.webp "每一行显示最新帖子和上次成功检查的时间。")
 
 ## 存储空间和其他设置
 

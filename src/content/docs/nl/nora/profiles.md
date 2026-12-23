@@ -17,27 +17,8 @@ Het **⋮**-menu naast elk profiel heeft deze acties:
 - **Gegevens wissen:** Overal in dit profiel uitloggen en de tabbladen ervan sluiten.
 - **Verwijderen:** Het profiel, de gegevens en de tabbladen ervan verwijderen. Het profiel Default kan niet worden verwijderd.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profielen en sessies</h2>
-    <p class="screenshot-card__body">
-      Je profielen, met daaronder de sessie-instellingen.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="De instellingen ‘Profielen en sessies’ in Nora met vier profielen, ‘Eén profiel per site’ en ‘Inlogmeldingen verbergen’" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Een profiel kiezen</h2>
-    <p class="screenshot-card__body">
-      Kies bovenaan een nieuw tabblad een profiel en open daarna een site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="De nieuwtabbladpagina van Nora met de profielen Automatisch, Default, Work en Personal boven de lijst met sites" />
-    </div>
-  </figure>
-</div>
+![De instellingen ‘Profielen en sessies’ in Nora met vier profielen, ‘Eén profiel per site’ en ‘Inlogmeldingen verbergen’](/screenshots/nora/profiles/settings.webp "Je profielen, met daaronder de sessie-instellingen.")
+![De nieuwtabbladpagina van Nora met de profielen Automatisch, Default, Work en Personal boven de lijst met sites](/screenshots/nora/profiles/new-tab.webp "Kies bovenaan een nieuw tabblad een profiel en open daarna een site.")
 
 ## Een profiel kiezen voor een tabblad
 
@@ -47,17 +28,7 @@ Het **⋮**-menu naast elk profiel heeft deze acties:
 
 Links die je vanuit een tabblad opent, blijven in het profiel van dat tabblad.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Heropenen in profiel</h2>
-    <p class="screenshot-card__body">
-      Open de huidige pagina met een ander account.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Het venster ‘Tabblad heropenen in profiel’ in Nora voor een Bluesky-pagina, met Default geselecteerd" />
-    </div>
-  </figure>
-</div>
+![Het venster ‘Tabblad heropenen in profiel’ in Nora voor een Bluesky-pagina, met Default geselecteerd](/screenshots/nora/profiles/reopen.webp "Open de huidige pagina met een ander account.")
 
 ## Elke site automatisch gescheiden houden
 
@@ -88,14 +59,4 @@ Op sommige sites kun je niet inloggen vanuit een app. Kopieer dan je sessie uit 
 
 Iedereen die deze cookies heeft, kan je account gebruiken. Deel ze niet en verwijder de kopieën als je klaar bent.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Sitegegevens</h2>
-    <p class="screenshot-card__body">
-      Exporteer, injecteer of wis cookies voor de geopende site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="De hulpmiddelen voor sitegegevens in Nora met knoppen voor ‘cookies.txt exporteren’, ‘Cookie injecteren’ en ‘Sitegegevens wissen’" />
-    </div>
-  </figure>
-</div>
+![De hulpmiddelen voor sitegegevens in Nora met knoppen voor ‘cookies.txt exporteren’, ‘Cookie injecteren’ en ‘Sitegegevens wissen’](/screenshots/nora/profiles/site-data.webp "Exporteer, injecteer of wis cookies voor de geopende site.")

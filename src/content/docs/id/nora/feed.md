@@ -8,17 +8,7 @@ Linimasa mengumpulkan postingan baru dari akun yang Anda pilih di delapan jejari
 
 Linimasa tersedia di Android, iOS, dan desktop. Buka dari halaman tab baru atau dari menu **⋮** Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Linimasa</h2>
-    <p class="screenshot-card__body">
-      Postingan dari semua sumber dalam satu tempat. Titik menandai postingan yang belum Anda lihat.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Fitur Linimasa di Nora yang menampilkan postingan dari akun Bluesky dan Mastodon dalam satu linimasa" />
-    </div>
-  </figure>
-</div>
+![Fitur Linimasa di Nora yang menampilkan postingan dari akun Bluesky dan Mastodon dalam satu linimasa](/screenshots/nora/feed/timeline.webp "Postingan dari semua sumber dalam satu tempat. Titik menandai postingan yang belum Anda lihat.")
 
 ## Yang Dapat Anda Ikuti
 
@@ -41,27 +31,8 @@ Sebagian besar profil Facebook, dan semua grup, hanya menampilkan postingan kepa
 
 **Dari file:** Buka **Kelola sumber** dari menu yang sama, lalu pilih **⋮ → Impor sumber…**. Anda dapat mengimpor file OPML atau file `.txt` yang berisi satu tautan profil per baris. Folder OPML menjadi linimasa. Hanya tautan ke jejaring di atas yang diimpor, jadi feed RSS lainnya dilewati.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Ikuti</h2>
-    <p class="screenshot-card__body">
-      Ikuti profil yang sedang terbuka di tab saat ini.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Menu tiga titik Nora di profil Bluesky, dengan opsi Ikuti @bsky.app dalam keadaan nonaktif" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tambahkan sumber</h2>
-    <p class="screenshot-card__body">
-      Tempelkan beberapa tautan profil sekaligus.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Dialog Tambahkan sumber dengan tiga tautan yang ditempel dan dikenali sebagai sumber Bluesky, Mastodon, dan Reddit" />
-    </div>
-  </figure>
-</div>
+![Menu tiga titik Nora di profil Bluesky, dengan opsi Ikuti @bsky.app dalam keadaan nonaktif](/screenshots/nora/feed/watch-menu.webp "Ikuti profil yang sedang terbuka di tab saat ini.")
+![Dialog Tambahkan sumber dengan tiga tautan yang ditempel dan dikenali sebagai sumber Bluesky, Mastodon, dan Reddit](/screenshots/nora/feed/add-sources.webp "Tempelkan beberapa tautan profil sekaligus.")
 
 ## Kelompokkan Sumber ke dalam Linimasa
 
@@ -73,27 +44,8 @@ Di **Pengaturan linimasa**, Anda dapat mengubah nama, emoji, sumber, notifikasi,
 
 Untuk membuka sebuah linimasa langsung dari halaman tab baru, beralihlah ke linimasa itu dan pilih **Sematkan ke halaman tab baru** dari menu linimasa.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Menu Linimasa</h2>
-    <p class="screenshot-card__body">
-      Ganti linimasa, tambahkan sumber, atau buka pengaturan.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Menu linimasa yang menampilkan Semua sumber, Design, Tech, dan Visuals di atas tindakan untuk sumber dan pengaturan" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pengaturan linimasa</h2>
-    <p class="screenshot-card__body">
-      Centang sumber yang ingin dimasukkan ke linimasa.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Pengaturan linimasa Design dengan notifikasi aktif, pemeriksaan setiap 30 menit, dan tiga sumber dicentang" />
-    </div>
-  </figure>
-</div>
+![Menu linimasa yang menampilkan Semua sumber, Design, Tech, dan Visuals di atas tindakan untuk sumber dan pengaturan](/screenshots/nora/feed/timeline-menu.webp "Ganti linimasa, tambahkan sumber, atau buka pengaturan.")
+![Pengaturan linimasa Design dengan notifikasi aktif, pemeriksaan setiap 30 menit, dan tiga sumber dicentang](/screenshots/nora/feed/timeline-settings.webp "Centang sumber yang ingin dimasukkan ke linimasa.")
 
 ## Baca Postingan dan Jelajahi Media
 
@@ -103,27 +55,8 @@ Untuk membuka sebuah linimasa langsung dari halaman tab baru, beralihlah ke lini
 - **Simpan media:** Buka foto atau video dalam layar penuh untuk menyimpannya, atau pilih **Simpan media** dari menu **⋮** pada postingan.
 - **Zoom:** Cubit layar di ponsel, atau tahan `Ctrl`/`Cmd` sambil menggulir di desktop.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Foto dan Video</h2>
-    <p class="screenshot-card__body">
-      Kisi hanya menampilkan postingan yang berisi media.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Linimasa yang menampilkan postingan foto dan video dalam kisi tiga kolom" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Satu Sumber</h2>
-    <p class="screenshot-card__body">
-      Ketuk panah di samping nama pengguna untuk melihat kapan sumber terakhir diperiksa.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Linimasa yang difilter ke satu sumber Bluesky, dengan pemeriksaan terakhir, postingan terbaru, interval pemeriksaan, akun, dan status notifikasi" />
-    </div>
-  </figure>
-</div>
+![Linimasa yang menampilkan postingan foto dan video dalam kisi tiga kolom](/screenshots/nora/feed/media-grid.webp "Kisi hanya menampilkan postingan yang berisi media.")
+![Linimasa yang difilter ke satu sumber Bluesky, dengan pemeriksaan terakhir, postingan terbaru, interval pemeriksaan, akun, dan status notifikasi](/screenshots/nora/feed/source-details.webp "Ketuk panah di samping nama pengguna untuk melihat kapan sumber terakhir diperiksa.")
 
 ## Atur Kapan Nora Memeriksa dan Memberi Notifikasi
 
@@ -145,17 +78,7 @@ Di Android dan iOS, sistem yang menentukan kapan pemeriksaan latar belakang berj
 
 Jika Anda punya lebih dari satu profil, Anda dapat memilih profil mana yang dipakai untuk setiap jejaring. Nonaktifkan **Gunakan akun yang sudah masuk** untuk memeriksa semuanya tanpa akun. Profil anonim tidak pernah digunakan.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pengaturan linimasa global</h2>
-    <p class="screenshot-card__body">
-      Pengaturan default untuk semua sumber, dan akun yang dipakai untuk setiap jejaring.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Pengaturan linimasa global dengan interval pemeriksaan, jumlah postingan yang disimpan per sumber, opsi Gunakan akun yang sudah masuk, dan pilihan akun untuk setiap jejaring" />
-    </div>
-  </figure>
-</div>
+![Pengaturan linimasa global dengan interval pemeriksaan, jumlah postingan yang disimpan per sumber, opsi Gunakan akun yang sudah masuk, dan pilihan akun untuk setiap jejaring](/screenshots/nora/feed/feed-settings.webp "Pengaturan default untuk semua sumber, dan akun yang dipakai untuk setiap jejaring.")
 
 ## Jika Sumber Berhenti Diperbarui
 
@@ -178,17 +101,7 @@ Untuk memindahkan sumber Anda ke tempat lain:
 - **Cadangan pengaturan:** Sumber dan linimasa ikut disertakan saat Anda mengekspor dari **Pengaturan → Cadangan**.
 - **Sinkronisasi:** Jika sinkronisasi opsional Nora aktif, sumber dan linimasa disinkronkan antarperangkat. Pilihan notifikasi tetap tersimpan di masing-masing perangkat.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kelola sumber</h2>
-    <p class="screenshot-card__body">
-      Setiap baris menampilkan postingan terbaru dan pemeriksaan terakhir yang berhasil.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Layar Kelola sumber yang menampilkan delapan sumber dengan pencarian, pengurutan, dan filter jejaring" />
-    </div>
-  </figure>
-</div>
+![Layar Kelola sumber yang menampilkan delapan sumber dengan pencarian, pengurutan, dan filter jejaring](/screenshots/nora/feed/manage-sources.webp "Setiap baris menampilkan postingan terbaru dan pemeriksaan terakhir yang berhasil.")
 
 ## Penyimpanan dan Pengaturan Lainnya
 

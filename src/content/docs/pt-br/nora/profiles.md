@@ -17,27 +17,8 @@ O menu **⋮** ao lado de cada perfil tem estas ações:
 - **Excluir dados:** Saia de todas as contas neste perfil e feche as abas dele.
 - **Deletar:** Remova o perfil, os dados e as abas dele. O perfil Default não pode ser excluído.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Perfis e Sessões</h2>
-    <p class="screenshot-card__body">
-      Seus perfis, com as configurações de sessão abaixo.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Configurações de Perfis e Sessões do Nora com quatro perfis, Um perfil por site e Ocultar pedidos de login" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Escolha um perfil</h2>
-    <p class="screenshot-card__body">
-      Escolha um perfil no topo de uma nova aba e depois abra um site.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Página de nova aba do Nora com os perfis Automático, Default, Work e Personal acima da lista de sites" />
-    </div>
-  </figure>
-</div>
+![Configurações de Perfis e Sessões do Nora com quatro perfis, Um perfil por site e Ocultar pedidos de login](/screenshots/nora/profiles/settings.webp "Seus perfis, com as configurações de sessão abaixo.")
+![Página de nova aba do Nora com os perfis Automático, Default, Work e Personal acima da lista de sites](/screenshots/nora/profiles/new-tab.webp "Escolha um perfil no topo de uma nova aba e depois abra um site.")
 
 ## Escolha um perfil para uma aba
 
@@ -47,17 +28,7 @@ O menu **⋮** ao lado de cada perfil tem estas ações:
 
 Os links que você abre em uma aba continuam no perfil dessa aba.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Reabrir no perfil</h2>
-    <p class="screenshot-card__body">
-      Mude a página atual para outra conta.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Janela Reabrir aba no perfil do Nora, com Default selecionado para uma página do Bluesky" />
-    </div>
-  </figure>
-</div>
+![Janela Reabrir aba no perfil do Nora, com Default selecionado para uma página do Bluesky](/screenshots/nora/profiles/reopen.webp "Mude a página atual para outra conta.")
 
 ## Separe todos os sites automaticamente
 
@@ -88,14 +59,4 @@ Alguns sites não permitem fazer login dentro de um app. Se isso acontecer, copi
 
 Qualquer pessoa com esses cookies pode usar sua conta. Não os compartilhe e exclua as cópias quando terminar.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dados do site</h2>
-    <p class="screenshot-card__body">
-      Exporte, injete ou limpe os cookies do site que está aberto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Ferramentas de Dados do site do Nora com botões para Exportar cookies.txt, Injetar cookie e Excluir dados do site" />
-    </div>
-  </figure>
-</div>
+![Ferramentas de Dados do site do Nora com botões para Exportar cookies.txt, Injetar cookie e Excluir dados do site](/screenshots/nora/profiles/site-data.webp "Exporte, injete ou limpe os cookies do site que está aberto.")

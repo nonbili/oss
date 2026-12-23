@@ -12,17 +12,7 @@ Nora 預設會阻擋廣告和追蹤器、清理連結，並防止 WebRTC 洩漏 
 
 如果某個頁面無法正常使用，請在它的 **⋮** 選單中關閉 **阻擋此網站廣告**。在桌面版上，這個選項位於分頁的選單中。其他網站的阻擋功能會保持開啟。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">偏好設定</h2>
-    <p class="screenshot-card__body">
-      阻擋清單、WebRTC 和 Proxy 設定位於頁面末端。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Nora 的「偏好設定」，其中「開啟網路阻擋清單」和「避免 WebRTC 洩漏 IP 位址」已開啟，「啟用 Proxy」已關閉" />
-    </div>
-  </figure>
-</div>
+![Nora 的「偏好設定」，其中「開啟網路阻擋清單」和「避免 WebRTC 洩漏 IP 位址」已開啟，「啟用 Proxy」已關閉](/screenshots/nora/privacy/blocklist.webp "阻擋清單、WebRTC 和 Proxy 設定位於頁面末端。")
 
 ## 移除連結中的追蹤參數
 
@@ -42,17 +32,7 @@ WebRTC 是瀏覽器通話背後的技術。即使你使用 Proxy 或 VPN，網�
 - 在 Android 上，設定了使用者名稱和密碼的期間，裝置上的其他應用程式可以使用這個 Proxy 連線。
 - iOS 16 僅支援 HTTP Proxy，而且只適用於 Feed。其他情況都需要 iOS 17 或以上版本。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      輸入主機和連接埠。使用者名稱和密碼為選填。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Nora 的 Proxy 設定，包含 HTTP 和 SOCKS 類型，以及主機、連接埠、使用者名稱和密碼欄位" />
-    </div>
-  </figure>
-</div>
+![Nora 的 Proxy 設定，包含 HTTP 和 SOCKS 類型，以及主機、連接埠、使用者名稱和密碼欄位](/screenshots/nora/privacy/proxy.webp "輸入主機和連接埠。使用者名稱和密碼為選填。")
 
 ## 清除網站資料
 

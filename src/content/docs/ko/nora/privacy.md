@@ -12,17 +12,7 @@ Nora는 기본적으로 광고와 추적기를 차단하고, 링크를 정리하
 
 페이지가 작동하지 않으면 해당 페이지의 **⋮** 메뉴에서 **이 사이트에서 광고 차단**을 끄세요. 데스크톱에서는 탭 메뉴에 있습니다. 다른 사이트에서는 차단이 계속 유지됩니다.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">환경설정</h2>
-    <p class="screenshot-card__body">
-      차단 목록, WebRTC, 프록시 설정은 페이지 끝에 있습니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="‘네트워크 차단 목록 활성화’와 ‘WebRTC IP 유출 방지’가 켜져 있고 ‘프록시 사용’이 꺼져 있는 Nora의 ‘환경설정’" />
-    </div>
-  </figure>
-</div>
+![‘네트워크 차단 목록 활성화’와 ‘WebRTC IP 유출 방지’가 켜져 있고 ‘프록시 사용’이 꺼져 있는 Nora의 ‘환경설정’](/screenshots/nora/privacy/blocklist.webp "차단 목록, WebRTC, 프록시 설정은 페이지 끝에 있습니다.")
 
 ## 링크에서 추적 정보 제거하기
 
@@ -42,17 +32,7 @@ Android와 iOS에서는 **설정 → 환경설정**에서 **프록시 사용**�
 - Android에서는 사용자 이름과 비밀번호가 설정되어 있는 동안 기기의 다른 앱이 프록시 연결을 사용할 수 있습니다.
 - iOS 16은 HTTP 프록시만 지원하며 피드에만 적용됩니다. 그 밖의 모든 경우에는 iOS 17 이상이 필요합니다.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">프록시</h2>
-    <p class="screenshot-card__body">
-      호스트와 포트를 입력하세요. 사용자 이름과 비밀번호는 선택 사항입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="HTTP 및 SOCKS 유형과 호스트, 포트, 사용자 이름, 비밀번호 입력란이 있는 Nora의 프록시 설정" />
-    </div>
-  </figure>
-</div>
+![HTTP 및 SOCKS 유형과 호스트, 포트, 사용자 이름, 비밀번호 입력란이 있는 Nora의 프록시 설정](/screenshots/nora/privacy/proxy.webp "호스트와 포트를 입력하세요. 사용자 이름과 비밀번호는 선택 사항입니다.")
 
 ## 사이트 데이터 지우기
 

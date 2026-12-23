@@ -17,27 +17,8 @@ Iga profiili kõrval olevas **⋮**-menüüs on need toimingud:
 - **Kustuta andmed:** Logi selles profiilis kõikjalt välja ja sulge selle vahekaardid.
 - **Kustuta:** Eemalda profiil, selle andmed ja vahekaardid. Profiili Default ei saa kustutada.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profiilid ja sessioonid</h2>
-    <p class="screenshot-card__body">
-      Sinu profiilid ja nende all sessioonide seadistused.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora seadistused „Profiilid ja sessioonid“ nelja profiiliga ning valikutega „Üks profiil saidi kohta“ ja „Peida sisselogimisviibad“" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Vali profiil</h2>
-    <p class="screenshot-card__body">
-      Vali uue vahekaardi ülaosas profiil ja ava seejärel sait.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora uue vahekaardi leht, kus profiilid Automaatne, Default, Work ja Personal on saitide loendi kohal" />
-    </div>
-  </figure>
-</div>
+![Nora seadistused „Profiilid ja sessioonid“ nelja profiiliga ning valikutega „Üks profiil saidi kohta“ ja „Peida sisselogimisviibad“](/screenshots/nora/profiles/settings.webp "Sinu profiilid ja nende all sessioonide seadistused.")
+![Nora uue vahekaardi leht, kus profiilid Automaatne, Default, Work ja Personal on saitide loendi kohal](/screenshots/nora/profiles/new-tab.webp "Vali uue vahekaardi ülaosas profiil ja ava seejärel sait.")
 
 ## Vali vahekaardi profiil
 
@@ -47,17 +28,7 @@ Iga profiili kõrval olevas **⋮**-menüüs on need toimingud:
 
 Vahekaardilt avatud lingid jäävad selle vahekaardi profiili.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Ava uuesti profiilis</h2>
-    <p class="screenshot-card__body">
-      Vaheta praegusel lehel kontot.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora aken „Ava vahekaart uuesti profiilis“ Bluesky lehe jaoks, valitud on Default" />
-    </div>
-  </figure>
-</div>
+![Nora aken „Ava vahekaart uuesti profiilis“ Bluesky lehe jaoks, valitud on Default](/screenshots/nora/profiles/reopen.webp "Vaheta praegusel lehel kontot.")
 
 ## Hoia kõik saidid automaatselt lahus
 
@@ -88,14 +59,4 @@ Mõni sait keeldub sind rakenduses sisse logimast. Sel juhul kopeeri oma sessioo
 
 Igaüks, kellel need küpsised on, saab sinu kontot kasutada. Ära jaga neid ja kustuta koopiad, kui oled lõpetanud.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Saidi andmed</h2>
-    <p class="screenshot-card__body">
-      Ekspordi, sisesta või kustuta avatud saidi küpsiseid.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora saidi andmete tööriistad nuppudega „Ekspordi cookies.txt“, „Sisesta küpsis“ ja „Eemalda saidi andmed“" />
-    </div>
-  </figure>
-</div>
+![Nora saidi andmete tööriistad nuppudega „Ekspordi cookies.txt“, „Sisesta küpsis“ ja „Eemalda saidi andmed“](/screenshots/nora/profiles/site-data.webp "Ekspordi, sisesta või kustuta avatud saidi küpsiseid.")

@@ -16,27 +16,8 @@ Nora har reglage för att dölja vanliga distraktioner. Du kan också lägga til
 
 Bara **Dölj nedre navigeringsfältet på X vid scrollning** är på när du installerar Nora. Du kan också stänga av en webbplats här för att ta bort den från sidan Ny flik.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Tjänster</h2>
-    <p class="screenshot-card__body">
-      Alternativ för varje webbplats. X har flest.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Noras inställningar för Tjänster med reglagen för X, bland annat ”Dölj Grok-gränssnittet på X” och ”Dölj antal interaktioner på X”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Användarstilar och skript</h2>
-    <p class="screenshot-card__body">
-      Slå på eller stäng av dina egna stilar och skript.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Noras sida ”Användarstilar och skript” med exempel på egna stilar och skript, alla med varsitt reglage" />
-    </div>
-  </figure>
-</div>
+![Noras inställningar för Tjänster med reglagen för X, bland annat ”Dölj Grok-gränssnittet på X” och ”Dölj antal interaktioner på X”](/screenshots/nora/customization/services.webp "Alternativ för varje webbplats. X har flest.")
+![Noras sida ”Användarstilar och skript” med exempel på egna stilar och skript, alla med varsitt reglage](/screenshots/nora/customization/styles.webp "Slå på eller stäng av dina egna stilar och skript.")
 
 ## Lägg till en stil
 
@@ -53,17 +34,7 @@ Det här exemplet döljer bilderna i inlägg på X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Redigera anpassad stil</h2>
-    <p class="screenshot-card__body">
-      Välj webbplatser, hoppa över vissa sidor och förhandsvisa resultatet.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Noras redigerare för anpassade stilar med fält för namn, globmönster för värdar, undantagna sökvägar och CSS" />
-    </div>
-  </figure>
-</div>
+![Noras redigerare för anpassade stilar med fält för namn, globmönster för värdar, undantagna sökvägar och CSS](/screenshots/nora/customization/style-editor.webp "Välj webbplatser, hoppa över vissa sidor och förhandsvisa resultatet.")
 
 ## Välj var något ska gälla
 

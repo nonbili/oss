@@ -16,27 +16,8 @@ Open **Instellingen → Diensten**. De opties voor een site staan onder de naam 
 
 Alleen **Onderste navigatiebalk van X verbergen bij scrollen** staat aan als je Nora installeert. Je kunt hier ook een site uitzetten om die van de nieuwtabbladpagina te halen.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Diensten</h2>
-    <p class="screenshot-card__body">
-      Opties per site. X heeft de meeste.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="De instellingen voor Diensten in Nora met de schakelaars voor X, waaronder ‘Grok-interface op X verbergen’ en ‘Interactieaantallen op X verbergen’" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Gebruikersstijlen en scripts</h2>
-    <p class="screenshot-card__body">
-      Zet je eigen stijlen en scripts aan of uit.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="De pagina ‘Gebruikersstijlen en scripts’ in Nora met voorbeelden van eigen stijlen en scripts, elk met een schakelaar" />
-    </div>
-  </figure>
-</div>
+![De instellingen voor Diensten in Nora met de schakelaars voor X, waaronder ‘Grok-interface op X verbergen’ en ‘Interactieaantallen op X verbergen’](/screenshots/nora/customization/services.webp "Opties per site. X heeft de meeste.")
+![De pagina ‘Gebruikersstijlen en scripts’ in Nora met voorbeelden van eigen stijlen en scripts, elk met een schakelaar](/screenshots/nora/customization/styles.webp "Zet je eigen stijlen en scripts aan of uit.")
 
 ## Een stijl toevoegen
 
@@ -53,17 +34,7 @@ Dit voorbeeld verbergt de afbeeldingen in berichten op X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Aangepaste stijl bewerken</h2>
-    <p class="screenshot-card__body">
-      Kies de sites, sla bepaalde pagina's over en bekijk een voorbeeld van het resultaat.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="De editor voor aangepaste stijlen in Nora met velden voor naam, hostpatronen, uitgesloten paden en CSS" />
-    </div>
-  </figure>
-</div>
+![De editor voor aangepaste stijlen in Nora met velden voor naam, hostpatronen, uitgesloten paden en CSS](/screenshots/nora/customization/style-editor.webp "Kies de sites, sla bepaalde pagina's over en bekijk een voorbeeld van het resultaat.")
 
 ## Kiezen waar iets geldt
 

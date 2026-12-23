@@ -8,17 +8,7 @@ Plūsma apkopo jaunos ierakstus no jūsu izvēlētajiem kontiem astoņos sociāl
 
 Plūsma darbojas Android un iOS ierīcēs un datorā. Atveriet to no jaunas cilnes lapas vai Nora **⋮** izvēlnes.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Plūsma</h2>
-    <p class="screenshot-card__body">
-      Visu avotu ieraksti vienuviet. Punkts apzīmē ierakstus, kurus vēl neesat redzējis.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="Nora plūsma ar Bluesky un Mastodon kontu ierakstiem vienā hronikā" />
-    </div>
-  </figure>
-</div>
+![Nora plūsma ar Bluesky un Mastodon kontu ierakstiem vienā hronikā](/screenshots/nora/feed/timeline.webp "Visu avotu ieraksti vienuviet. Punkts apzīmē ierakstus, kurus vēl neesat redzējis.")
 
 ## Kam varat sekot
 
@@ -41,27 +31,8 @@ Vairums Facebook profilu un visas grupas rāda ierakstus tikai kontam, kas ir pi
 
 **No faila:** Tajā pašā izvēlnē atveriet **Pārvaldīt avotus** un izvēlieties **⋮ → Importēt avotus…**. Varat importēt OPML failu vai `.txt` failu ar vienu profila saiti katrā rindā. OPML mapes kļūst par hronikām. Tiek importētas tikai saites uz iepriekš minētajiem tīkliem, tāpēc citas RSS plūsmas tiek izlaistas.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Novērot</h2>
-    <p class="screenshot-card__body">
-      Novērojiet profilu, kas atvērts pašreizējā cilnē.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="Nora trīs punktu izvēlne Bluesky profilā, kur “Novērot @bsky.app” ir izslēgts" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pievienot avotus</h2>
-    <p class="screenshot-card__body">
-      Ielīmējiet vairākas profilu saites uzreiz.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Dialoglodziņš “Pievienot avotus” ar trim ielīmētām saitēm, kas atpazītas kā Bluesky, Mastodon un Reddit avoti" />
-    </div>
-  </figure>
-</div>
+![Nora trīs punktu izvēlne Bluesky profilā, kur “Novērot @bsky.app” ir izslēgts](/screenshots/nora/feed/watch-menu.webp "Novērojiet profilu, kas atvērts pašreizējā cilnē.")
+![Dialoglodziņš “Pievienot avotus” ar trim ielīmētām saitēm, kas atpazītas kā Bluesky, Mastodon un Reddit avoti](/screenshots/nora/feed/add-sources.webp "Ielīmējiet vairākas profilu saites uzreiz.")
 
 ## Avotu kārtošana hronikās
 
@@ -73,27 +44,8 @@ Sadaļā **Hronikas iestatījumi** varat mainīt hronikas nosaukumu, emocijzīmi
 
 Lai atvērtu hroniku tieši no jaunas cilnes lapas, pārslēdzieties uz to un hronikas izvēlnē izvēlieties **Piespraust jaunas cilnes lapai**.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Hronikas izvēlne</h2>
-    <p class="screenshot-card__body">
-      Pārslēdziet hronikas, pievienojiet avotus vai atveriet iestatījumus.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="Plūsmas hronikas izvēlne, kurā “Visi avoti”, Design, Tech un Visuals ir virs avotu un iestatījumu darbībām" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Hronikas iestatījumi</h2>
-    <p class="screenshot-card__body">
-      Atzīmējiet avotus, kuriem jābūt hronikā.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Hronikas iestatījumi hronikai Design ar ieslēgtiem paziņojumiem, 30 minūšu pārbaudes intervālu un trim atzīmētiem avotiem" />
-    </div>
-  </figure>
-</div>
+![Plūsmas hronikas izvēlne, kurā “Visi avoti”, Design, Tech un Visuals ir virs avotu un iestatījumu darbībām](/screenshots/nora/feed/timeline-menu.webp "Pārslēdziet hronikas, pievienojiet avotus vai atveriet iestatījumus.")
+![Hronikas iestatījumi hronikai Design ar ieslēgtiem paziņojumiem, 30 minūšu pārbaudes intervālu un trim atzīmētiem avotiem](/screenshots/nora/feed/timeline-settings.webp "Atzīmējiet avotus, kuriem jābūt hronikā.")
 
 ## Ierakstu lasīšana un multivides skatīšana
 
@@ -103,27 +55,8 @@ Lai atvērtu hroniku tieši no jaunas cilnes lapas, pārslēdzieties uz to un hr
 - **Saglabājiet multividi:** Atveriet fotoattēlu vai video pilnekrānā, lai to saglabātu, vai ieraksta **⋮** izvēlnē izvēlieties **Saglabāt multividi**.
 - **Tālummaiņa:** Mobilajā ierīcē savelciet vai izpletiet divus pirkstus, bet datorā turiet nospiestu `Ctrl`/`Cmd` un ritiniet.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Fotoattēli un video</h2>
-    <p class="screenshot-card__body">
-      Režģī ir redzami tikai ieraksti ar multividi.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Plūsma ar fotoattēlu un video ierakstiem trīs kolonnu režģī" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Viens avots</h2>
-    <p class="screenshot-card__body">
-      Pieskarieties bultiņai blakus lietotājvārdam, lai redzētu, kad avots pēdējoreiz pārbaudīts.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Plūsma, kas filtrēta pēc viena Bluesky avota, ar pēdējo pārbaudi, jaunāko ierakstu, pārbaudes intervālu, kontu un paziņojumu statusu" />
-    </div>
-  </figure>
-</div>
+![Plūsma ar fotoattēlu un video ierakstiem trīs kolonnu režģī](/screenshots/nora/feed/media-grid.webp "Režģī ir redzami tikai ieraksti ar multividi.")
+![Plūsma, kas filtrēta pēc viena Bluesky avota, ar pēdējo pārbaudi, jaunāko ierakstu, pārbaudes intervālu, kontu un paziņojumu statusu](/screenshots/nora/feed/source-details.webp "Pieskarieties bultiņai blakus lietotājvārdam, lai redzētu, kad avots pēdējoreiz pārbaudīts.")
 
 ## Izvēlieties, kad Nora pārbauda un paziņo
 
@@ -145,17 +78,7 @@ Android un iOS ierīcēs sistēma nosaka, kad notiek pārbaudes fonā, tāpēc i
 
 Ja jums ir vairāki profili, katram tīklam varat izvēlēties, kuru izmantot. Izslēdziet **Izmantot manus pieteikumus**, lai visu pārbaudītu bez konta. Anonīmais profils nekad netiek izmantots.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Vispārīgie plūsmas iestatījumi</h2>
-    <p class="screenshot-card__body">
-      Noklusējuma iestatījumi visiem avotiem un katram tīklam izmantojamais konts.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Vispārīgie plūsmas iestatījumi ar pārbaudes intervālu, glabājamo ierakstu skaitu katram avotam, “Izmantot manus pieteikumus” un konta izvēli katram tīklam" />
-    </div>
-  </figure>
-</div>
+![Vispārīgie plūsmas iestatījumi ar pārbaudes intervālu, glabājamo ierakstu skaitu katram avotam, “Izmantot manus pieteikumus” un konta izvēli katram tīklam](/screenshots/nora/feed/feed-settings.webp "Noklusējuma iestatījumi visiem avotiem un katram tīklam izmantojamais konts.")
 
 ## Ja avots vairs netiek atjaunināts
 
@@ -178,17 +101,7 @@ Lai pārvietotu avotus citur:
 - **Iestatījumu rezerves kopija:** Avoti un hronikas tiek iekļauti, kad eksportējat no **Iestatījumi → Rezerves kopija**.
 - **Sinhronizācija:** Ja ir ieslēgta Nora izvēles sinhronizācija, avoti un hronikas tiek sinhronizēti starp ierīcēm. Paziņojumu izvēles paliek katrā ierīcē atsevišķi.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Pārvaldīt avotus</h2>
-    <p class="screenshot-card__body">
-      Katrā rindā ir redzams jaunākais ieraksts un pēdējā veiksmīgā pārbaude.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Ekrāns “Pārvaldīt avotus” ar astoņiem avotiem, meklēšanu, kārtošanu un tīklu filtriem" />
-    </div>
-  </figure>
-</div>
+![Ekrāns “Pārvaldīt avotus” ar astoņiem avotiem, meklēšanu, kārtošanu un tīklu filtriem](/screenshots/nora/feed/manage-sources.webp "Katrā rindā ir redzams jaunākais ieraksts un pēdējā veiksmīgā pārbaude.")
 
 ## Krātuve un citi iestatījumi
 

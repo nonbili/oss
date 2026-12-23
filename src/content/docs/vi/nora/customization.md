@@ -16,27 +16,8 @@ Mở **Thiết lập → Dịch vụ**. Các tùy chọn của mỗi trang web n
 
 Khi bạn cài đặt Nora, chỉ có **Ẩn thanh điều hướng dưới cùng của X khi cuộn** được bật. Bạn cũng có thể tắt một trang web tại đây để bỏ trang đó khỏi trang tab mới.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dịch vụ</h2>
-    <p class="screenshot-card__body">
-      Tùy chọn cho từng trang web. X có nhiều tùy chọn nhất.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Thiết lập “Dịch vụ” của Nora hiển thị các công tắc dành cho X, trong đó có “Ẩn giao diện Grok trên X” và “Ẩn số lượt tương tác trên X”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Kiểu & Script người dùng</h2>
-    <p class="screenshot-card__body">
-      Bật hoặc tắt các kiểu và script của riêng bạn.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Trang “Kiểu & Script người dùng” của Nora với các kiểu và script tùy chỉnh mẫu, mỗi mục có một công tắc" />
-    </div>
-  </figure>
-</div>
+![Thiết lập “Dịch vụ” của Nora hiển thị các công tắc dành cho X, trong đó có “Ẩn giao diện Grok trên X” và “Ẩn số lượt tương tác trên X”](/screenshots/nora/customization/services.webp "Tùy chọn cho từng trang web. X có nhiều tùy chọn nhất.")
+![Trang “Kiểu & Script người dùng” của Nora với các kiểu và script tùy chỉnh mẫu, mỗi mục có một công tắc](/screenshots/nora/customization/styles.webp "Bật hoặc tắt các kiểu và script của riêng bạn.")
 
 ## Thêm kiểu
 
@@ -53,17 +34,7 @@ Ví dụ, đoạn CSS sau ẩn hình ảnh trong các bài đăng trên X:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Sửa kiểu tùy chỉnh</h2>
-    <p class="screenshot-card__body">
-      Chọn trang web, bỏ qua một số trang và xem trước kết quả.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Trình chỉnh sửa kiểu tùy chỉnh của Nora với các ô nhập tên, mẫu máy chủ, đường dẫn loại trừ và CSS" />
-    </div>
-  </figure>
-</div>
+![Trình chỉnh sửa kiểu tùy chỉnh của Nora với các ô nhập tên, mẫu máy chủ, đường dẫn loại trừ và CSS](/screenshots/nora/customization/style-editor.webp "Chọn trang web, bỏ qua một số trang và xem trước kết quả.")
 
 ## Chọn nơi áp dụng
 

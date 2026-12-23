@@ -17,27 +17,8 @@ sidebar:
 - **Εκκαθάριση δεδομένων:** Αποσυνδεθείτε από παντού σε αυτό το προφίλ και κλείστε τις καρτέλες του.
 - **Διαγραφή:** Αφαιρέστε το προφίλ, τα δεδομένα και τις καρτέλες του. Το προφίλ Default δεν μπορεί να διαγραφεί.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Προφίλ & Συνεδρίες</h2>
-    <p class="screenshot-card__body">
-      Τα προφίλ σας, με τις ρυθμίσεις συνεδριών από κάτω.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Οι ρυθμίσεις «Προφίλ & Συνεδρίες» του Nora με τέσσερα προφίλ και τις επιλογές «Ένα προφίλ ανά ιστοσελίδα» και «Απόκρυψη προτροπών σύνδεσης»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Επιλογή προφίλ</h2>
-    <p class="screenshot-card__body">
-      Επιλέξτε προφίλ στο επάνω μέρος μιας νέας καρτέλας και μετά ανοίξτε έναν ιστότοπο.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Η σελίδα νέας καρτέλας του Nora με τα προφίλ «Αυτόματο», Default, Work και Personal πάνω από τη λίστα ιστότοπων" />
-    </div>
-  </figure>
-</div>
+![Οι ρυθμίσεις «Προφίλ & Συνεδρίες» του Nora με τέσσερα προφίλ και τις επιλογές «Ένα προφίλ ανά ιστοσελίδα» και «Απόκρυψη προτροπών σύνδεσης»](/screenshots/nora/profiles/settings.webp "Τα προφίλ σας, με τις ρυθμίσεις συνεδριών από κάτω.")
+![Η σελίδα νέας καρτέλας του Nora με τα προφίλ «Αυτόματο», Default, Work και Personal πάνω από τη λίστα ιστότοπων](/screenshots/nora/profiles/new-tab.webp "Επιλέξτε προφίλ στο επάνω μέρος μιας νέας καρτέλας και μετά ανοίξτε έναν ιστότοπο.")
 
 ## Επιλογή προφίλ για μια καρτέλα
 
@@ -47,17 +28,7 @@ sidebar:
 
 Οι σύνδεσμοι που ανοίγετε από μια καρτέλα παραμένουν στο προφίλ της.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Άνοιγμα ξανά στο προφίλ</h2>
-    <p class="screenshot-card__body">
-      Μεταφέρετε την τρέχουσα σελίδα σε άλλον λογαριασμό.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Το παράθυρο «Άνοιγμα καρτέλας ξανά στο προφίλ» του Nora, με επιλεγμένο το Default για μια σελίδα του Bluesky" />
-    </div>
-  </figure>
-</div>
+![Το παράθυρο «Άνοιγμα καρτέλας ξανά στο προφίλ» του Nora, με επιλεγμένο το Default για μια σελίδα του Bluesky](/screenshots/nora/profiles/reopen.webp "Μεταφέρετε την τρέχουσα σελίδα σε άλλον λογαριασμό.")
 
 ## Αυτόματος διαχωρισμός κάθε ιστότοπου
 
@@ -88,14 +59,4 @@ sidebar:
 
 Όποιος έχει αυτά τα cookies μπορεί να χρησιμοποιήσει τον λογαριασμό σας. Μην τα μοιράζεστε και διαγράψτε τα αντίγραφα όταν τελειώσετε.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Δεδομένα Ιστοσελίδας</h2>
-    <p class="screenshot-card__body">
-      Κάντε εξαγωγή, εισαγωγή ή εκκαθάριση των cookies του ανοιχτού ιστότοπου.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Τα εργαλεία «Δεδομένα Ιστοσελίδας» του Nora με κουμπιά «Εξαγωγή cookies.txt», «Εισαγωγή cookie» και «Εκκαθάριση δεδομένων ιστότοπου»" />
-    </div>
-  </figure>
-</div>
+![Τα εργαλεία «Δεδομένα Ιστοσελίδας» του Nora με κουμπιά «Εξαγωγή cookies.txt», «Εισαγωγή cookie» και «Εκκαθάριση δεδομένων ιστότοπου»](/screenshots/nora/profiles/site-data.webp "Κάντε εξαγωγή, εισαγωγή ή εκκαθάριση των cookies του ανοιχτού ιστότοπου.")

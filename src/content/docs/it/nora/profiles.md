@@ -17,27 +17,8 @@ Il menu **⋮** accanto a ogni profilo contiene queste azioni:
 - **Cancella dati:** Esci da tutti gli account in questo profilo e chiudi le sue schede.
 - **Cancella:** Rimuovi il profilo, i suoi dati e le sue schede. Il profilo Default non può essere eliminato.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Profili e Sessioni</h2>
-    <p class="screenshot-card__body">
-      I tuoi profili, con le impostazioni delle sessioni sotto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Impostazioni Profili e Sessioni di Nora con quattro profili, Un profilo per sito e Nascondi richieste di accesso" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Scegli un profilo</h2>
-    <p class="screenshot-card__body">
-      Scegli un profilo nella parte alta di una nuova scheda, poi apri un sito.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Pagina nuova scheda di Nora con i profili Auto, Default, Work e Personal sopra l'elenco dei siti" />
-    </div>
-  </figure>
-</div>
+![Impostazioni Profili e Sessioni di Nora con quattro profili, Un profilo per sito e Nascondi richieste di accesso](/screenshots/nora/profiles/settings.webp "I tuoi profili, con le impostazioni delle sessioni sotto.")
+![Pagina nuova scheda di Nora con i profili Auto, Default, Work e Personal sopra l'elenco dei siti](/screenshots/nora/profiles/new-tab.webp "Scegli un profilo nella parte alta di una nuova scheda, poi apri un sito.")
 
 ## Scegli il profilo di una scheda
 
@@ -47,17 +28,7 @@ Il menu **⋮** accanto a ogni profilo contiene queste azioni:
 
 I link che apri da una scheda restano nel profilo di quella scheda.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Riapri nel profilo</h2>
-    <p class="screenshot-card__body">
-      Passa a un altro account per la pagina corrente.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Finestra Riapri scheda nel profilo di Nora, con Default selezionato per una pagina di Bluesky" />
-    </div>
-  </figure>
-</div>
+![Finestra Riapri scheda nel profilo di Nora, con Default selezionato per una pagina di Bluesky](/screenshots/nora/profiles/reopen.webp "Passa a un altro account per la pagina corrente.")
 
 ## Separa automaticamente ogni sito
 
@@ -88,14 +59,4 @@ Alcuni siti non permettono di accedere all'interno di un'app. In questo caso, co
 
 Chiunque abbia questi cookie può usare il tuo account. Non condividerli ed elimina le copie quando hai finito.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Dati sito</h2>
-    <p class="screenshot-card__body">
-      Esporta, inietta o cancella i cookie del sito aperto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Strumenti Dati sito di Nora con i pulsanti Esporta il file cookies.txt, Inietta cookie e Cancella dati del sito" />
-    </div>
-  </figure>
-</div>
+![Strumenti Dati sito di Nora con i pulsanti Esporta il file cookies.txt, Inietta cookie e Cancella dati del sito](/screenshots/nora/profiles/site-data.webp "Esporta, inietta o cancella i cookie del sito aperto.")

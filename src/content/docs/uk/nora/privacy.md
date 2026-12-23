@@ -12,17 +12,7 @@ sidebar:
 
 Якщо сторінка не працює, вимкніть **Блокувати рекламу на сайті** у її меню **⋮**. На комп'ютері цей пункт розташований у меню вкладки. На інших сайтах блокування залишиться ввімкненим.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Бажані</h2>
-    <p class="screenshot-card__body">
-      Параметри блоклиста, WebRTC і проксі розташовані в кінці сторінки.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Розділ «Бажані» в Nora: параметри «Увімкнути мережевий блоклист» і «Запобігає витоку WebRTC IP» увімкнено, «Увімкнути проксі» вимкнено" />
-    </div>
-  </figure>
-</div>
+![Розділ «Бажані» в Nora: параметри «Увімкнути мережевий блоклист» і «Запобігає витоку WebRTC IP» увімкнено, «Увімкнути проксі» вимкнено](/screenshots/nora/privacy/blocklist.webp "Параметри блоклиста, WebRTC і проксі розташовані в кінці сторінки.")
 
 ## Видалення параметрів відстеження з посилань
 
@@ -42,17 +32,7 @@ sidebar:
 - На Android, поки задано ім'я користувача та пароль, підключенням до проксі можуть користуватися й інші застосунки на пристрої.
 - iOS 16 підтримує лише HTTP-проксі й лише для Стрічки. Для всього іншого потрібна iOS 17 або новіша.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Проксі</h2>
-    <p class="screenshot-card__body">
-      Введіть хост і порт. Ім'я користувача та пароль необов'язкові.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Налаштування проксі в Nora з типами HTTP і SOCKS та полями для хосту, порту, імені користувача й пароля" />
-    </div>
-  </figure>
-</div>
+![Налаштування проксі в Nora з типами HTTP і SOCKS та полями для хосту, порту, імені користувача й пароля](/screenshots/nora/privacy/proxy.webp "Введіть хост і порт. Ім'я користувача та пароль необов'язкові.")
 
 ## Видалення даних сайту
 

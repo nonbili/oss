@@ -16,27 +16,8 @@ sidebar:
 
 Сразу после установки Nora включен только параметр **Скрывать нижнюю панель навигации X при прокрутке**. Здесь же можно отключить сайт, чтобы убрать его со страницы новой вкладки.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Сервисы</h2>
-    <p class="screenshot-card__body">
-      Параметры для каждого сайта. Больше всего их у X.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/services.webp" width="1080" height="2220" alt="Раздел «Сервисы» в настройках Nora с переключателями для X, в том числе «Скрывать элементы Grok в X» и «Скрывать счетчики взаимодействий X»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Пользовательские стили и скрипты</h2>
-    <p class="screenshot-card__body">
-      Включайте и выключайте собственные стили и скрипты.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/styles.webp" width="1080" height="2220" alt="Страница «Пользовательские стили и скрипты» в Nora с примерами стилей и скриптов, у каждого есть переключатель" />
-    </div>
-  </figure>
-</div>
+![Раздел «Сервисы» в настройках Nora с переключателями для X, в том числе «Скрывать элементы Grok в X» и «Скрывать счетчики взаимодействий X»](/screenshots/nora/customization/services.webp "Параметры для каждого сайта. Больше всего их у X.")
+![Страница «Пользовательские стили и скрипты» в Nora с примерами стилей и скриптов, у каждого есть переключатель](/screenshots/nora/customization/styles.webp "Включайте и выключайте собственные стили и скрипты.")
 
 ## Добавление стиля
 
@@ -53,17 +34,7 @@ sidebar:
 }
 ```
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Редактирование пользовательского стиля</h2>
-    <p class="screenshot-card__body">
-      Выберите сайты, исключите отдельные страницы и проверьте результат.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/customization/style-editor.webp" width="1080" height="2220" alt="Редактор пользовательского стиля в Nora с полями для названия, масок хостов, исключенных путей и CSS" />
-    </div>
-  </figure>
-</div>
+![Редактор пользовательского стиля в Nora с полями для названия, масок хостов, исключенных путей и CSS](/screenshots/nora/customization/style-editor.webp "Выберите сайты, исключите отдельные страницы и проверьте результат.")
 
 ## Где действует стиль или скрипт
 

@@ -8,17 +8,7 @@ Feed reúne las publicaciones nuevas de las cuentas que elijas, en ocho redes so
 
 Feed funciona en Android, iOS y escritorio. Ábrelo desde la página de nueva pestaña o desde el menú **⋮** de Nora.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      Las publicaciones de todas las fuentes, juntas. Un punto marca las que aún no has visto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline.webp" width="1080" height="2220" alt="El Feed de Nora con publicaciones de cuentas de Bluesky y Mastodon en una sola cronología" />
-    </div>
-  </figure>
-</div>
+![El Feed de Nora con publicaciones de cuentas de Bluesky y Mastodon en una sola cronología](/screenshots/nora/feed/timeline.webp "Las publicaciones de todas las fuentes, juntas. Un punto marca las que aún no has visto.")
 
 ## Qué puedes seguir
 
@@ -41,27 +31,8 @@ La mayoría de los perfiles de Facebook, y todos los grupos, solo muestran sus p
 
 **Desde un archivo:** Abre **Administrar fuentes** en el mismo menú y elige **⋮ → Importar fuentes…**. Puedes importar un archivo OPML o un archivo `.txt` con un enlace de perfil por línea. Las carpetas del OPML se convierten en cronologías. Solo se importan los enlaces a las redes indicadas arriba, así que los demás feeds RSS se omiten.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Seguir</h2>
-    <p class="screenshot-card__body">
-      Sigue el perfil que está abierto en la pestaña actual.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/watch-menu.webp" width="1080" height="2220" alt="El menú de tres puntos de Nora en un perfil de Bluesky, con la opción Seguir @bsky.app desactivada" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Añadir fuentes</h2>
-    <p class="screenshot-card__body">
-      Pega varios enlaces de perfil a la vez.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/add-sources.webp" width="1080" height="2220" alt="Cuadro de diálogo Añadir fuentes con tres enlaces pegados y reconocidos como fuentes de Bluesky, Mastodon y Reddit" />
-    </div>
-  </figure>
-</div>
+![El menú de tres puntos de Nora en un perfil de Bluesky, con la opción Seguir @bsky.app desactivada](/screenshots/nora/feed/watch-menu.webp "Sigue el perfil que está abierto en la pestaña actual.")
+![Cuadro de diálogo Añadir fuentes con tres enlaces pegados y reconocidos como fuentes de Bluesky, Mastodon y Reddit](/screenshots/nora/feed/add-sources.webp "Pega varios enlaces de perfil a la vez.")
 
 ## Organiza las fuentes en cronologías
 
@@ -73,27 +44,8 @@ En **Ajustes de la cronología** puedes cambiar el nombre, el emoji, las fuentes
 
 Para abrir una cronología directamente desde la página de nueva pestaña, cambia a ella y elige **Anclar a la página de nueva pestaña** en el menú de la cronología.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Menú de cronologías</h2>
-    <p class="screenshot-card__body">
-      Cambia de cronología, añade fuentes o abre los ajustes.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-menu.webp" width="1080" height="2220" alt="El menú de cronologías de Feed, con Todas las fuentes, Design, Tech y Visuals encima de las acciones de fuentes y ajustes" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Ajustes de la cronología</h2>
-    <p class="screenshot-card__body">
-      Marca las fuentes que quieras incluir en la cronología.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/timeline-settings.webp" width="1080" height="2220" alt="Ajustes de la cronología Design, con las notificaciones activadas, revisión cada 30 minutos y tres fuentes marcadas" />
-    </div>
-  </figure>
-</div>
+![El menú de cronologías de Feed, con Todas las fuentes, Design, Tech y Visuals encima de las acciones de fuentes y ajustes](/screenshots/nora/feed/timeline-menu.webp "Cambia de cronología, añade fuentes o abre los ajustes.")
+![Ajustes de la cronología Design, con las notificaciones activadas, revisión cada 30 minutos y tres fuentes marcadas](/screenshots/nora/feed/timeline-settings.webp "Marca las fuentes que quieras incluir en la cronología.")
 
 ## Lee publicaciones y explora fotos y vídeos
 
@@ -103,27 +55,8 @@ Para abrir una cronología directamente desde la página de nueva pestaña, camb
 - **Guardar multimedia:** Abre una foto o un vídeo a pantalla completa para guardarlo, o elige **Guardar multimedia** en el menú **⋮** de la publicación.
 - **Zoom:** Pellizca la pantalla en el móvil, o mantén pulsada la tecla `Ctrl`/`Cmd` y desplázate en el escritorio.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Fotos y vídeos</h2>
-    <p class="screenshot-card__body">
-      La cuadrícula solo muestra publicaciones con fotos o vídeos.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/media-grid.webp" width="1080" height="2220" alt="Feed con publicaciones de fotos y vídeos en una cuadrícula de tres columnas" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Una sola fuente</h2>
-    <p class="screenshot-card__body">
-      Toca la flecha junto al nombre de usuario para ver cuándo se revisó por última vez.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/source-details.webp" width="1080" height="2220" alt="Feed filtrado por una fuente de Bluesky, con su última revisión, publicación más reciente, intervalo de revisión, cuenta y estado de las notificaciones" />
-    </div>
-  </figure>
-</div>
+![Feed con publicaciones de fotos y vídeos en una cuadrícula de tres columnas](/screenshots/nora/feed/media-grid.webp "La cuadrícula solo muestra publicaciones con fotos o vídeos.")
+![Feed filtrado por una fuente de Bluesky, con su última revisión, publicación más reciente, intervalo de revisión, cuenta y estado de las notificaciones](/screenshots/nora/feed/source-details.webp "Toca la flecha junto al nombre de usuario para ver cuándo se revisó por última vez.")
 
 ## Elige cuándo revisa y notifica Nora
 
@@ -145,17 +78,7 @@ En Android e iOS, el sistema decide cuándo se hacen las revisiones en segundo p
 
 Si tienes más de un perfil, puedes elegir cuál usar para cada red. Desactiva **Usar mis sesiones** para revisarlo todo sin una cuenta. El perfil anónimo nunca se usa.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Ajustes globales del feed</h2>
-    <p class="screenshot-card__body">
-      Los valores predeterminados de todas las fuentes y la cuenta que se usa en cada red.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/feed-settings.webp" width="1080" height="2220" alt="Ajustes globales del feed, con el intervalo de revisión, las publicaciones conservadas por fuente, la opción Usar mis sesiones y la cuenta elegida para cada red" />
-    </div>
-  </figure>
-</div>
+![Ajustes globales del feed, con el intervalo de revisión, las publicaciones conservadas por fuente, la opción Usar mis sesiones y la cuenta elegida para cada red](/screenshots/nora/feed/feed-settings.webp "Los valores predeterminados de todas las fuentes y la cuenta que se usa en cada red.")
 
 ## Si una fuente deja de actualizarse
 
@@ -178,17 +101,7 @@ Para llevar tus fuentes a otro lugar:
 - **Copia de los ajustes:** Las fuentes y las cronologías se incluyen al exportar desde **Ajustes → Copia de seguridad**.
 - **Sincronización:** Si activas la sincronización opcional de Nora, las fuentes y las cronologías se sincronizan entre dispositivos. Las preferencias de notificaciones se quedan en cada dispositivo.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Administrar fuentes</h2>
-    <p class="screenshot-card__body">
-      Cada fila muestra la publicación más reciente y la última revisión correcta.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/feed/manage-sources.webp" width="1080" height="2220" alt="Pantalla Administrar fuentes con ocho fuentes y opciones de búsqueda, orden y filtro por red" />
-    </div>
-  </figure>
-</div>
+![Pantalla Administrar fuentes con ocho fuentes y opciones de búsqueda, orden y filtro por red](/screenshots/nora/feed/manage-sources.webp "Cada fila muestra la publicación más reciente y la última revisión correcta.")
 
 ## Almacenamiento y otros ajustes
 

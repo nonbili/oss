@@ -17,27 +17,8 @@ sidebar:
 - **محو البيانات:** تسجيل الخروج من كل المواقع في هذا الملف الشخصي وإغلاق علامات تبويبه.
 - **حذف:** إزالة الملف الشخصي وبياناته وعلامات تبويبه. لا يمكن حذف الملف الشخصي Default.
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">الملفات الشخصية والجلسات</h2>
-    <p class="screenshot-card__body">
-      ملفاتك الشخصية، وأسفلها إعدادات الجلسات.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="إعدادات «الملفات الشخصية والجلسات» في Nora وفيها أربعة ملفات شخصية وخيارا «ملف شخصي واحد لكل موقع» و«إخفاء مطالبات تسجيل الدخول»" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">اختيار ملف شخصي</h2>
-    <p class="screenshot-card__body">
-      اختر ملفًا شخصيًا أعلى علامة تبويب جديدة، ثم افتح موقعًا.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="صفحة علامة التبويب الجديدة في Nora وفيها الملفات الشخصية «تلقائي» و Default و Work و Personal فوق قائمة المواقع" />
-    </div>
-  </figure>
-</div>
+![إعدادات «الملفات الشخصية والجلسات» في Nora وفيها أربعة ملفات شخصية وخيارا «ملف شخصي واحد لكل موقع» و«إخفاء مطالبات تسجيل الدخول»](/screenshots/nora/profiles/settings.webp "ملفاتك الشخصية، وأسفلها إعدادات الجلسات.")
+![صفحة علامة التبويب الجديدة في Nora وفيها الملفات الشخصية «تلقائي» و Default و Work و Personal فوق قائمة المواقع](/screenshots/nora/profiles/new-tab.webp "اختر ملفًا شخصيًا أعلى علامة تبويب جديدة، ثم افتح موقعًا.")
 
 ## اختيار ملف شخصي لعلامة تبويب
 
@@ -47,17 +28,7 @@ sidebar:
 
 تبقى الروابط التي تفتحها من علامة تبويب في الملف الشخصي نفسه.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">إعادة الفتح في ملف شخصي</h2>
-    <p class="screenshot-card__body">
-      انقل الصفحة الحالية إلى حساب آخر.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="نافذة «إعادة فتح علامة التبويب في ملف شخصي» في Nora مع تحديد Default لصفحة من Bluesky" />
-    </div>
-  </figure>
-</div>
+![نافذة «إعادة فتح علامة التبويب في ملف شخصي» في Nora مع تحديد Default لصفحة من Bluesky](/screenshots/nora/profiles/reopen.webp "انقل الصفحة الحالية إلى حساب آخر.")
 
 ## فصل كل المواقع تلقائيًا
 
@@ -88,14 +59,4 @@ sidebar:
 
 يستطيع أي شخص لديه ملفات تعريف الارتباط هذه استخدام حسابك. لا تشاركها، واحذف النسخ عندما تنتهي.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">بيانات الموقع</h2>
-    <p class="screenshot-card__body">
-      صدّر ملفات تعريف الارتباط للموقع المفتوح أو احقنها أو امحُها.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="أدوات «بيانات الموقع» في Nora وفيها أزرار «تصدير cookies.txt» و«حقن ملف تعريف الارتباط» و«محو بيانات الموقع»" />
-    </div>
-  </figure>
-</div>
+![أدوات «بيانات الموقع» في Nora وفيها أزرار «تصدير cookies.txt» و«حقن ملف تعريف الارتباط» و«محو بيانات الموقع»](/screenshots/nora/profiles/site-data.webp "صدّر ملفات تعريف الارتباط للموقع المفتوح أو احقنها أو امحُها.")

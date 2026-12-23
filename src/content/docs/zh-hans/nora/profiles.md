@@ -17,27 +17,8 @@ sidebar:
 - **清除数据：** 退出登录该配置文件中的所有网站，并关闭它的标签页。
 - **删除：** 移除该配置文件及其数据和标签页。Default 配置文件无法删除。
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">配置文件和会话</h2>
-    <p class="screenshot-card__body">
-      你的配置文件，下方是会话设置。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/settings.webp" width="1080" height="2220" alt="Nora 的“配置文件和会话”设置，显示四个配置文件、“每个网站一个配置文件”和“隐藏登录提示”" />
-    </div>
-  </figure>
-
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">选择配置文件</h2>
-    <p class="screenshot-card__body">
-      在新标签页顶部选择配置文件，然后打开网站。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/new-tab.webp" width="1080" height="2220" alt="Nora 的新标签页，网站列表上方显示“自动”、Default、Work 和 Personal 配置文件" />
-    </div>
-  </figure>
-</div>
+![Nora 的“配置文件和会话”设置，显示四个配置文件、“每个网站一个配置文件”和“隐藏登录提示”](/screenshots/nora/profiles/settings.webp "你的配置文件，下方是会话设置。")
+![Nora 的新标签页，网站列表上方显示“自动”、Default、Work 和 Personal 配置文件](/screenshots/nora/profiles/new-tab.webp "在新标签页顶部选择配置文件，然后打开网站。")
 
 ## 为标签页选择配置文件
 
@@ -47,17 +28,7 @@ sidebar:
 
 从标签页打开的链接会继续使用该标签页的配置文件。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">在配置文件中重新打开</h2>
-    <p class="screenshot-card__body">
-      将当前页面切换到另一个账号。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/reopen.webp" width="1080" height="2220" alt="Nora 的“在配置文件中重新打开标签页”窗口，为一个 Bluesky 页面选中了 Default" />
-    </div>
-  </figure>
-</div>
+![Nora 的“在配置文件中重新打开标签页”窗口，为一个 Bluesky 页面选中了 Default](/screenshots/nora/profiles/reopen.webp "将当前页面切换到另一个账号。")
 
 ## 自动隔离每个网站
 
@@ -88,14 +59,4 @@ sidebar:
 
 任何拿到这些 Cookie 的人都可以使用你的账号。不要分享它们，用完后请删除副本。
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">网站数据</h2>
-    <p class="screenshot-card__body">
-      导出、注入或清除当前打开网站的 Cookie。
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/profiles/site-data.webp" width="1080" height="2220" alt="Nora 的“网站数据”工具，包含“导出 cookies.txt”、“注入 Cookie”和“清除网站数据”按钮" />
-    </div>
-  </figure>
-</div>
+![Nora 的“网站数据”工具，包含“导出 cookies.txt”、“注入 Cookie”和“清除网站数据”按钮](/screenshots/nora/profiles/site-data.webp "导出、注入或清除当前打开网站的 Cookie。")

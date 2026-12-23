@@ -12,17 +12,7 @@ Nora blockerar annonser och spårare, rensar länkar och förhindrar IP-läckor 
 
 Om en sida inte fungerar stänger du av **Blockera annonser på den här webbplatsen** i dess **⋮**-meny. På datorn finns alternativet i flikens meny. Blockeringen är fortfarande på för andra webbplatser.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Preferenser</h2>
-    <p class="screenshot-card__body">
-      Inställningarna för blockeringslista, WebRTC och proxy finns längst ned på sidan.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/blocklist.webp" width="1080" height="2220" alt="Preferenser i Nora med ”Aktivera blockeringslista för nätverk” och ”Förhindra IP-läckor via WebRTC” på och ”Aktivera proxy” av" />
-    </div>
-  </figure>
-</div>
+![Preferenser i Nora med ”Aktivera blockeringslista för nätverk” och ”Förhindra IP-läckor via WebRTC” på och ”Aktivera proxy” av](/screenshots/nora/privacy/blocklist.webp "Inställningarna för blockeringslista, WebRTC och proxy finns längst ned på sidan.")
 
 ## Ta bort spårning från länkar
 
@@ -42,17 +32,7 @@ På Android och iOS slår du på **Aktivera proxy** i **Inställningar → Prefe
 - På Android kan andra appar på enheten använda proxyanslutningen medan ett användarnamn och lösenord är angivna.
 - iOS 16 stöder bara en HTTP-proxy, och bara för Flöde. Allt annat kräver iOS 17 eller senare.
 
-<div class="screenshot-gallery screenshot-gallery--single">
-  <figure class="screenshot-card">
-    <h2 class="screenshot-card__title">Proxy</h2>
-    <p class="screenshot-card__body">
-      Ange värd och port. Användarnamn och lösenord är valfria.
-    </p>
-    <div class="screenshot-frame">
-      <img src="/screenshots/nora/privacy/proxy.webp" width="1080" height="2220" alt="Noras proxyinställningar med typerna HTTP och SOCKS och fält för värd, port, användarnamn och lösenord" />
-    </div>
-  </figure>
-</div>
+![Noras proxyinställningar med typerna HTTP och SOCKS och fält för värd, port, användarnamn och lösenord](/screenshots/nora/privacy/proxy.webp "Ange värd och port. Användarnamn och lösenord är valfria.")
 
 ## Rensa webbplatsdata
 
