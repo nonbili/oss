@@ -19,7 +19,7 @@ It keeps the original service websites while adding native conveniences like sep
 - Multiple accounts with separate cookie storage
 - [Feed](/nora/feed/): follow accounts from several networks in one timeline
 - EasyList and EasyPrivacy blocklist support
-- Media downloads
+- [Media downloads](/nora/downloads/)
 - Select text and zoom
 - Remove tracking query parameters from URLs
 - [Custom CSS and JavaScript](/nora/customization/)

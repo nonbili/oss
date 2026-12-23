@@ -16,13 +16,13 @@ It wraps the mobile YouTube and YouTube Music web apps and layers native behavio
 ## Highlights
 
 - No ads
-- Background playback
+- [Background playback](/noutube/playback/)
 - Video and music support in one app
 - Library and history management without signing in
 - Video downloads
 - RSS feed reader for YouTube channels
 - Live chat support
-- Custom CSS support
+- [Custom CSS and JavaScript](/noutube/customization/)
 
 ## Platforms
 

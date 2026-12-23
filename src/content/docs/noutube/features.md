@@ -7,7 +7,7 @@ sidebar:
 ## Playback
 
 - Ad-free playback
-- Background playback
+- [Background playback](/noutube/playback/)
 - Original audio playback support
 - Live chat support
 
@@ -24,7 +24,7 @@ See [Library and Feeds](/noutube/library/) for how to use them.
 ## Discovery And Feeds
 
 - RSS feed reader for YouTube channels
-- Shorts hiding
+- [Shorts hiding](/noutube/playback/)
 
 ## Downloads
 
@@ -32,6 +32,6 @@ See [Library and Feeds](/noutube/library/) for how to use them.
 
 ## Customization
 
-- Custom CSS support
+- [Custom CSS and JavaScript](/noutube/customization/)
 
 If you want to tune the look and behavior of the embedded sites, continue to [Customization](/noutube/customization/).
