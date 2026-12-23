@@ -10,6 +10,14 @@ sidebar:
 
 C'est la principale caractéristique structurelle qui rend Nora utile pour les personnes ayant besoin d'une séparation nette entre leurs comptes personnels, professionnels, de créateur ou secondaires.
 
+## Flux
+
+- Suivez des comptes de différents réseaux sociaux dans un seul fil chronologique
+- Fils personnalisés, grille de photos et de vidéos, et notifications des nouvelles publications
+- Importation et exportation OPML
+
+Consultez [Flux](/fr/nora/feed/) pour savoir comment le configurer.
+
 ## Blocage et Nettoyage
 
 - Pas de publicité

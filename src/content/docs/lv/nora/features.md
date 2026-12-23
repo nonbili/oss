@@ -10,6 +10,14 @@ sidebar:
 
 Šī ir galvenā strukturālā iezīme, kas padara Nora noderīgu cilvēkiem, kuriem nepieciešama skaidra nodalīšana starp personīgajiem, darba, satura veidotāja vai vienreizējiem kontiem.
 
+## Plūsma
+
+- Sekojiet kontiem dažādos sociālajos tīklos vienā hronikā laika secībā
+- Pielāgotas hronikas, fotoattēlu un video režģis un paziņojumi par jauniem ierakstiem
+- OPML imports un eksports
+
+Par iestatīšanu lasiet lapā [Plūsma](/lv/nora/feed/).
+
 ## Bloķēšana un tīrīšana
 
 - Bez reklāmām

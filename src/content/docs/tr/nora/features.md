@@ -10,6 +10,14 @@ sidebar:
 
 Bu, kişisel, iş, içerik oluşturucu veya geçici hesaplar arasında temiz bir ayrım yapması gereken kişiler için Nora'yı yararlı kılan ana yapısal özelliktir.
 
+## Akış
+
+- Farklı sosyal ağlardaki hesapları tek bir kronolojik zaman çizelgesinde takip etme
+- Özel zaman çizelgeleri, fotoğraf ve video ızgarası ve yeni gönderi bildirimleri
+- OPML içe ve dışa aktarma
+
+Kurulum için [Akış](/tr/nora/feed/) sayfasına bakın.
+
 ## Engelleme ve Temizleme
 
 - Reklam yok

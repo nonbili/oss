@@ -10,6 +10,14 @@ sidebar:
 
 Jest to główna funkcja strukturalna, która sprawia, że Nora jest użyteczna dla osób potrzebujących wyraźnego oddzielenia kont prywatnych, służbowych, twórczych lub tymczasowych.
 
+## Feed
+
+- Obserwowanie kont z różnych sieci społecznościowych na jednej chronologicznej osi czasu
+- Własne osie czasu, siatka zdjęć i filmów oraz powiadomienia o nowych postach
+- Import i eksport OPML
+
+Instrukcję konfiguracji znajdziesz na stronie [Feed](/pl/nora/feed/).
+
 ## Blokowanie i Czyszczenie
 
 - Brak reklam

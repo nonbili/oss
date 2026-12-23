@@ -10,6 +10,14 @@ sidebar:
 
 Detta är den huvudsakliga strukturella funktionen som gör Nora användbar för personer som behöver tydlig separation mellan personliga konton, arbetskonto, skaparkonto eller anonyma konton.
 
+## Flöde
+
+- Följ konton från flera sociala nätverk i en kronologisk tidslinje
+- Egna tidslinjer, ett rutnät för foton och videor och aviseringar om nya inlägg
+- Import och export av OPML
+
+Se [Flöde](/sv/nora/feed/) för hur du kommer i gång.
+
 ## Blockering Och Rensning
 
 - Inga annonser

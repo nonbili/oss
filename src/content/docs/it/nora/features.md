@@ -10,6 +10,14 @@ sidebar:
 
 Questa è la principale caratteristica strutturale che rende Nora utile per le persone che necessitano di una netta separazione tra account personali, di lavoro, di creatore o usa e getta.
 
+## Feed
+
+- Segui account di diversi social network in un'unica timeline cronologica
+- Timeline personalizzate, griglia di foto e video e notifiche dei nuovi post
+- Importazione ed esportazione OPML
+
+Vedi [Feed](/it/nora/feed/) per sapere come configurarlo.
+
 ## Blocco e Pulizia
 
 - Nessuna pubblicità

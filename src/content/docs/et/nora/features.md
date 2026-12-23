@@ -10,6 +10,14 @@ sidebar:
 
 See on peamine struktuurne omadus, mis muudab Nora kasulikuks inimestele, kes vajavad puhast eraldatust isiklike, töö-, looja- või ajutiste kontode vahel.
 
+## Voog
+
+- Jälgi eri sotsiaalvõrgustike kontosid ühel kronoloogilisel ajajoonel
+- Kohandatud ajajooned, fotode ja videote ruudustik ning uute postituste teavitused
+- OPML-i import ja eksport
+
+Seadistamise kohta loe lehelt [Voog](/et/nora/feed/).
+
 ## Blokeerimine ja puhastamine
 
 - Reklaamivaba

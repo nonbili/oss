@@ -10,6 +10,14 @@ sidebar:
 
 Dit is de belangrijkste structurele functie die Nora nuttig maakt voor mensen die een strikte scheiding nodig hebben tussen privé-, werk-, maker- of wegwerpaccounts.
 
+## Feed
+
+- Volg accounts van verschillende sociale netwerken in één chronologische tijdlijn
+- Eigen tijdlijnen, een raster met foto's en video's, en meldingen bij nieuwe berichten
+- OPML importeren en exporteren
+
+Zie [Feed](/nl/nora/feed/) om te lezen hoe je dit instelt.
+
 ## Blokkering en opschoning
 
 - Geen advertenties

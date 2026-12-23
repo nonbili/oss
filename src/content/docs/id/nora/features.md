@@ -10,6 +10,14 @@ sidebar:
 
 Ini adalah fitur struktural utama yang membuat Nora berguna bagi orang yang membutuhkan pemisahan bersih antara akun pribadi, pekerjaan, kreator, atau anonim.
 
+## Linimasa
+
+- Ikuti akun di berbagai jejaring sosial dalam satu linimasa kronologis
+- Linimasa kustom, kisi foto dan video, serta notifikasi postingan baru
+- Impor dan ekspor OPML
+
+Lihat [Linimasa](/id/nora/feed/) untuk cara menyiapkannya.
+
 ## Pemblokiran dan Pembersihan
 
 - Tanpa iklan

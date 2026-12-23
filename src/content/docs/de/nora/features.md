@@ -10,6 +10,14 @@ sidebar:
 
 Dies ist das strukturelle Hauptmerkmal, das Nora für Personen nützlich macht, die eine saubere Trennung zwischen persönlichen, beruflichen, Creator- oder Wegwerf-Konten benötigen.
 
+## Feed
+
+- Konten aus mehreren sozialen Netzwerken in einer chronologischen Timeline folgen
+- Eigene Timelines, ein Raster für Fotos und Videos und Benachrichtigungen bei neuen Beiträgen
+- OPML-Import und -Export
+
+Wie Sie Feed einrichten, erfahren Sie unter [Feed](/de/nora/feed/).
+
 ## Blockieren und Bereinigen
 
 - Keine Werbung
