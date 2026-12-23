@@ -15,7 +15,7 @@ Os serviços compatíveis incluem **X, Instagram, Threads, TikTok, Facebook, Blu
 
 **Vídeos e áudios são salvos como miniaturas de pré-visualização, não como downloads reproduzíveis offline.**
 
-Alguns sites exigem login ou bloqueiam a busca automática. Se um post não for salvo, escolha **Salvar post da página**, faça login se o site pedir e toque em **Salvar** assim que o Nori encontrar o post.
+Alguns sites exigem login ou bloqueiam a busca automática. Se um post não for salvo, mantenha o favorito pressionado e escolha **Salvar post offline**. Se a página do post abrir, faça login se o site pedir e toque em **Salvar** assim que o Nori encontrar o post.
 
 No editor de favoritos, **Post salvo** mostra a data da sua cópia salva. Use **Atualizar** para buscá-lo novamente; se o site retornar menos conteúdo, o Nori mantém a cópia existente.
 

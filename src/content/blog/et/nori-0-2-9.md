@@ -15,7 +15,7 @@ Toetatud teenuste hulka kuuluvad **X, Instagram, Threads, TikTok, Facebook, Blue
 
 **Video ja heli salvestatakse eelvaate pisipiltidena, mitte võrguühenduseta esitatavate allalaadimistena.**
 
-Mõned saidid nõuavad sisselogimist või blokeerivad automaatse toomise. Kui postitust ei salvestata, vali **Salvesta postitus lehelt**, logi sisse, kui sait seda palub, ja puuduta **Salvesta**, kui Nori postituse leiab.
+Mõned saidid nõuavad sisselogimist või blokeerivad automaatse toomise. Kui postitust ei salvestata, vajuta pikalt järjehoidjale ja vali **Salvesta postitus võrguühenduseta**. Kui avaneb postituse leht, logi sisse, kui sait seda palub, ja puuduta **Salvesta**, kui Nori postituse leiab.
 
 Järjehoidja redaktoris näitab **Salvestatud postitus** sinu salvestatud koopia kuupäeva. Uuesti toomiseks kasuta nuppu **Värskenda**; kui sait tagastab vähem sisu, jätab Nori olemasoleva koopia alles.
 

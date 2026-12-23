@@ -15,7 +15,7 @@ Os serviços compatíveis incluem **X, Instagram, Threads, TikTok, Facebook, Blu
 
 **O vídeo e o áudio são guardados como miniaturas de pré-visualização, não como transferências reproduzíveis offline.**
 
-Alguns sites exigem início de sessão ou bloqueiam a obtenção automática. Se uma publicação não for guardada, escolha **Guardar publicação a partir da página**, inicie sessão se o site o pedir e toque em **Guardar** assim que o Nori encontrar a publicação.
+Alguns sites exigem início de sessão ou bloqueiam a obtenção automática. Se uma publicação não for guardada, mantenha premido o marcador e escolha **Guardar publicação offline**. Se a página da publicação abrir, inicie sessão se o site o pedir e toque em **Guardar** assim que o Nori encontrar a publicação.
 
 No editor de marcadores, **Publicação guardada** mostra a data da sua cópia guardada. Utilize **Atualizar** para a obter novamente; se o site devolver menos conteúdo, o Nori mantém a cópia existente.
 

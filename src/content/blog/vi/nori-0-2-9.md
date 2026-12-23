@@ -15,7 +15,7 @@ Các dịch vụ được hỗ trợ bao gồm **X, Instagram, Threads, TikTok, 
 
 **Video và âm thanh được lưu dưới dạng ảnh thu nhỏ xem trước, không phải tệp tải xuống có thể phát ngoại tuyến.**
 
-Một số trang web yêu cầu đăng nhập hoặc chặn việc lấy dữ liệu tự động. Nếu bài đăng không lưu được, hãy chọn **Lưu bài đăng từ trang**, đăng nhập nếu trang yêu cầu, rồi chạm **Lưu** ngay khi Nori tìm thấy bài đăng.
+Một số trang web yêu cầu đăng nhập hoặc chặn việc lấy dữ liệu tự động. Nếu bài đăng không lưu được, hãy nhấn giữ dấu trang và chọn **Lưu bài viết ngoại tuyến**. Nếu trang của bài đăng mở ra, hãy đăng nhập nếu trang yêu cầu, rồi chạm **Lưu** ngay khi Nori tìm thấy bài đăng.
 
 Trong trình chỉnh sửa dấu trang, mục **Bài đăng đã lưu** hiển thị ngày của bản sao bạn đã lưu. Dùng **Làm mới** để tải lại; nếu trang web trả về ít nội dung hơn, Nori sẽ giữ nguyên bản sao hiện có.
 

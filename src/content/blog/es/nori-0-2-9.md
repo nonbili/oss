@@ -15,7 +15,7 @@ Los servicios compatibles incluyen **X, Instagram, Threads, TikTok, Facebook, Bl
 
 **El vídeo y el audio se guardan como miniaturas de vista previa, no como descargas reproducibles sin conexión.**
 
-Algunos sitios requieren iniciar sesión o bloquean la obtención automática. Si una publicación no se guarda, elige **Guardar publicación desde la página**, inicia sesión si el sitio lo pide y pulsa **Guardar** cuando Nori encuentre la publicación.
+Algunos sitios requieren iniciar sesión o bloquean la obtención automática. Si una publicación no se guarda, mantén pulsado el marcador y elige **Guardar publicación sin conexión**. Si se abre la página de la publicación, inicia sesión si el sitio lo pide y pulsa **Guardar** cuando Nori encuentre la publicación.
 
 En el editor de marcadores, **Publicación guardada** muestra la fecha de tu copia guardada. Usa **Actualizar** para volver a obtenerla; si el sitio devuelve menos contenido, Nori conserva la copia existente.
 

@@ -15,7 +15,7 @@ Supported services include **X, Instagram, Threads, TikTok, Facebook, Bluesky, R
 
 **Video and audio are saved as preview thumbnails, not playable offline downloads.**
 
-Some sites require sign-in or block automatic fetching. If a post doesn't save, choose **Save post from page**, sign in if the site asks, and tap **Save** once Nori finds the post.
+Some sites require sign-in or block automatic fetching. If a post doesn't save, long-press the bookmark and choose **Save post offline**. If the post's page opens, sign in if the site asks, and tap **Save** once Nori finds the post.
 
 In the bookmark editor, **Saved post** shows the date of your saved copy. Use **Refresh** to fetch it again; if the site returns less content, Nori keeps the existing copy.
 

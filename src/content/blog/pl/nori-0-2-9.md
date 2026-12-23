@@ -15,7 +15,7 @@ Obsługiwane serwisy to **X, Instagram, Threads, TikTok, Facebook, Bluesky, Redd
 
 **Wideo i dźwięk są zapisywane jako miniatury podglądu, a nie pliki do odtwarzania offline.**
 
-Niektóre witryny wymagają zalogowania lub blokują automatyczne pobieranie. Jeśli wpis się nie zapisze, wybierz **Zapisz wpis ze strony**, zaloguj się, jeśli witryna o to poprosi, i stuknij **Zapisz**, gdy Nori znajdzie wpis.
+Niektóre witryny wymagają zalogowania lub blokują automatyczne pobieranie. Jeśli wpis się nie zapisze, przytrzymaj zakładkę i wybierz **Zapisz wpis offline**. Jeśli otworzy się strona wpisu, zaloguj się, jeśli witryna o to poprosi, i stuknij **Zapisz**, gdy Nori znajdzie wpis.
 
 W edytorze zakładek pole **Zapisany wpis** pokazuje datę zapisanej kopii. Użyj **Odśwież**, aby pobrać ją ponownie; jeśli witryna zwróci mniej treści, Nori zachowa istniejącą kopię.
 

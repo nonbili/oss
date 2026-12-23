@@ -15,7 +15,7 @@ Layanan yang didukung meliputi **X, Instagram, Threads, TikTok, Facebook, Bluesk
 
 **Video dan audio disimpan sebagai gambar pratinjau, bukan unduhan yang dapat diputar secara offline.**
 
-Beberapa situs mengharuskan masuk atau memblokir pengambilan otomatis. Jika postingan tidak tersimpan, pilih **Simpan postingan dari halaman**, masuk jika situs memintanya, lalu ketuk **Simpan** setelah Nori menemukan postingan tersebut.
+Beberapa situs mengharuskan masuk atau memblokir pengambilan otomatis. Jika postingan tidak tersimpan, tekan lama markah dan pilih **Simpan postingan secara offline**. Jika halaman postingan terbuka, masuk jika situs memintanya, lalu ketuk **Simpan** setelah Nori menemukan postingan tersebut.
 
 Di editor marka buku, **Postingan tersimpan** menampilkan tanggal salinan tersimpan Anda. Gunakan **Muat ulang** untuk mengambilnya lagi; jika situs mengembalikan konten yang lebih sedikit, Nori tetap menyimpan salinan yang sudah ada.
 

@@ -15,7 +15,7 @@ Ondersteunde diensten zijn onder andere **X, Instagram, Threads, TikTok, Faceboo
 
 **Video en audio worden opgeslagen als voorbeeldminiaturen, niet als offline afspeelbare downloads.**
 
-Sommige sites vereisen dat je inlogt of blokkeren automatisch ophalen. Als een bericht niet wordt opgeslagen, kies je **Bericht van pagina opslaan**, log je in als de site daarom vraagt en tik je op **Opslaan** zodra Nori het bericht vindt.
+Sommige sites vereisen dat je inlogt of blokkeren automatisch ophalen. Als een bericht niet wordt opgeslagen, houd je de bladwijzer ingedrukt en kies je **Save post offline**. Als de pagina van het bericht wordt geopend, log je in als de site daarom vraagt en tik je op **Opslaan** zodra Nori het bericht vindt.
 
 In de bladwijzereditor toont **Opgeslagen bericht** de datum van je opgeslagen kopie. Gebruik **Vernieuwen** om het opnieuw op te halen; als de site minder inhoud teruggeeft, behoudt Nori de bestaande kopie.
 

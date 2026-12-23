@@ -15,7 +15,7 @@ I servizi supportati includono **X, Instagram, Threads, TikTok, Facebook, Bluesk
 
 **Video e audio vengono salvati come miniature di anteprima, non come download riproducibili offline.**
 
-Alcuni siti richiedono l'accesso o bloccano il recupero automatico. Se un post non viene salvato, scegli **Salva post dalla pagina**, accedi se il sito lo richiede e tocca **Salva** non appena Nori individua il post.
+Alcuni siti richiedono l'accesso o bloccano il recupero automatico. Se un post non viene salvato, tieni premuto il segnalibro e scegli **Salva post offline**. Se si apre la pagina del post, accedi se il sito lo richiede e tocca **Salva** non appena Nori individua il post.
 
 Nell'editor dei segnalibri, **Post salvato** mostra la data della copia salvata. Usa **Aggiorna** per recuperarlo di nuovo; se il sito restituisce meno contenuti, Nori mantiene la copia esistente.
 

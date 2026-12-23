@@ -15,7 +15,7 @@ Unterstützte Dienste sind **X, Instagram, Threads, TikTok, Facebook, Bluesky, R
 
 **Video und Audio werden als Vorschaubilder gespeichert, nicht als offline abspielbare Downloads.**
 
-Einige Websites erfordern eine Anmeldung oder blockieren das automatische Abrufen. Wenn ein Beitrag nicht gespeichert wird, wählen Sie **Beitrag von Seite speichern**, melden Sie sich bei Bedarf an und tippen Sie auf **Speichern**, sobald Nori den Beitrag gefunden hat.
+Einige Websites erfordern eine Anmeldung oder blockieren das automatische Abrufen. Wenn ein Beitrag nicht gespeichert wird, halten Sie das Lesezeichen gedrückt und wählen Sie **Beitrag offline speichern**. Öffnet sich die Seite des Beitrags, melden Sie sich bei Bedarf an und tippen Sie auf **Speichern**, sobald Nori den Beitrag gefunden hat.
 
 Im Lesezeichen-Editor zeigt **Gespeicherter Beitrag** das Datum Ihrer gespeicherten Kopie an. Verwenden Sie **Aktualisieren**, um ihn erneut abzurufen; liefert die Website weniger Inhalt zurück, behält Nori die vorhandene Kopie.
 

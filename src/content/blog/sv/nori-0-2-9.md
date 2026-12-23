@@ -15,7 +15,7 @@ Tjänster som stöds inkluderar **X, Instagram, Threads, TikTok, Facebook, Blues
 
 **Video och ljud sparas som förhandsvisningsminiatyrer, inte som nedladdningar som kan spelas upp offline.**
 
-Vissa webbplatser kräver inloggning eller blockerar automatisk hämtning. Om ett inlägg inte sparas väljer du **Spara inlägg från sida**, loggar in om webbplatsen ber om det och trycker på **Spara** när Nori har hittat inlägget.
+Vissa webbplatser kräver inloggning eller blockerar automatisk hämtning. Om ett inlägg inte sparas håller du fingret på bokmärket och väljer **Spara inlägg offline**. Om inläggets sida öppnas loggar du in om webbplatsen ber om det och trycker på **Spara** när Nori har hittat inlägget.
 
 I bokmärkesredigeraren visar **Sparat inlägg** datumet för din sparade kopia. Använd **Uppdatera** för att hämta det igen; om webbplatsen returnerar mindre innehåll behåller Nori den befintliga kopian.
 

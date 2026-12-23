@@ -15,7 +15,7 @@ Desteklenen hizmetler arasında **X, Instagram, Threads, TikTok, Facebook, Blues
 
 **Video ve ses dosyaları çevrimdışı oynatılabilir indirmeler olarak değil, önizleme küçük resimleri olarak kaydedilir.**
 
-Bazı siteler oturum açmayı gerektirir veya otomatik getirmeyi engeller. Bir gönderi kaydedilmezse **Sayfadan gönderiyi kaydet** seçeneğini seçin, site isterse oturum açın ve Nori gönderiyi bulduğunda **Kaydet**'e dokunun.
+Bazı siteler oturum açmayı gerektirir veya otomatik getirmeyi engeller. Bir gönderi kaydedilmezse yer imine uzun basıp **Gönderiyi çevrimdışı kaydet** seçeneğini seçin. Gönderinin sayfası açılırsa, site isterse oturum açın ve Nori gönderiyi bulduğunda **Kaydet**'e dokunun.
 
 Yer imi düzenleyicisinde **Kaydedilen gönderi**, kayıtlı kopyanızın tarihini gösterir. Tekrar getirmek için **Yenile**'yi kullanın; site daha az içerik döndürürse Nori mevcut kopyayı korur.
 

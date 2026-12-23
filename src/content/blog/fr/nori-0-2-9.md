@@ -15,7 +15,7 @@ Les services pris en charge incluent **X, Instagram, Threads, TikTok, Facebook, 
 
 **Les vidéos et l'audio sont enregistrés sous forme de miniatures d'aperçu, et non en tant que téléchargements lisibles hors ligne.**
 
-Certains sites exigent une connexion ou bloquent la récupération automatique. Si une publication ne s'enregistre pas, choisissez **Enregistrer la publication depuis la page**, connectez-vous si le site le demande, puis touchez **Enregistrer** dès que Nori détecte la publication.
+Certains sites exigent une connexion ou bloquent la récupération automatique. Si une publication ne s'enregistre pas, appuyez longuement sur le favori et choisissez **Enregistrer la publication hors ligne**. Si la page de la publication s'ouvre, connectez-vous si le site le demande, puis touchez **Enregistrer** dès que Nori détecte la publication.
 
 Dans l'éditeur de favoris, **Publication enregistrée** affiche la date de votre copie enregistrée. Utilisez **Actualiser** pour la récupérer de nouveau ; si le site renvoie moins de contenu, Nori conserve la copie existante.
 

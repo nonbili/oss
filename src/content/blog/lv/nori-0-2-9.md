@@ -15,7 +15,7 @@ Atbalstīto pakalpojumu vidū ir **X, Instagram, Threads, TikTok, Facebook, Blue
 
 **Video un audio tiek saglabāti kā priekšskatījuma sīktēli, nevis bezsaistē atskaņojamas lejupielādes.**
 
-Dažās vietnēs ir nepieciešama pierakstīšanās vai automātiskā ielāde tiek bloķēta. Ja ieraksts netiek saglabāts, izvēlieties **Saglabāt ierakstu no lapas**, pierakstieties, ja vietne to pieprasa, un pieskarieties **Saglabāt**, tiklīdz Nori atrod ierakstu.
+Dažās vietnēs ir nepieciešama pierakstīšanās vai automātiskā ielāde tiek bloķēta. Ja ieraksts netiek saglabāts, turiet nospiestu grāmatzīmi un izvēlieties **Saglabāt ziņu bezsaistē**. Ja atveras ieraksta lapa, pierakstieties, ja vietne to pieprasa, un pieskarieties **Saglabāt**, tiklīdz Nori atrod ierakstu.
 
 Grāmatzīmju redaktorā sadaļā **Saglabātais ieraksts** ir redzams saglabātās kopijas datums. Izmantojiet **Atsvaidzināt**, lai to ielādētu vēlreiz; ja vietne atgriež mazāk satura, Nori saglabā esošo kopiju.
 
