@@ -17,6 +17,10 @@ Use the standard system share menu:
 
 Yes. Go to **Settings → General** and turn on **Open links in default browser**. When enabled, tapping any bookmark will immediately hand off the URL to your phone's default browser app.
 
+## Why can't I see my saved social posts?
+
+Saved posts appear only when **Bookmark view** is set to **Preview** in **Settings → Appearance**. If a post still shows as a normal link, [save it yourself](/nori/saved-posts/).
+
 ## How do I import my bookmarks from desktop browsers?
 
 Export your existing bookmarks to an HTML file:
@@ -44,7 +48,7 @@ Nori Sync connects your mobile apps, desktop apps, and browser extensions:
 
 ## Does the browser extension track my browsing activity?
 
-No. Nori does not monitor your browsing history or read web page content. The extension only receives URLs when you open the popup and click to bookmark the current tab.
+No. Nori does not monitor your browsing history. The extension only receives URLs when you open the popup and click to bookmark the current tab. If you bookmark a social post, it also fetches that post to [save a copy](/nori/saved-posts/) on your device. You can turn this off in the settings.
 
 ## Where can I report issues or request features?
 

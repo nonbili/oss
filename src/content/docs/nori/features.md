@@ -31,6 +31,13 @@ sidebar:
 - **Preview cards**: Rich visual cards featuring website cover images and description snippets.
 - **Layout density**: Choose between 1-column and 2-column layouts to match your screen size and reading style.
 
+## Saved Social Posts
+
+- **Offline copies**: Keep the text and images of posts you bookmark from Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok, and X.
+- **Share as image**: Turn a saved post or any bookmark into a picture you can share from the mobile app.
+
+See [Saved Social Posts](/nori/saved-posts/) for how to view and manage them.
+
 ## Search Drawer And History
 
 - **Quick search**: Filter across all bookmarks by title, URL, or custom tags in real time.
