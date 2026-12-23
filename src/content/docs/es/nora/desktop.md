@@ -26,36 +26,18 @@ El escritorio mantiene el mismo modelo de producto global que el móvil:
 
 ## Capturas de pantalla
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Página de inicio</h2>
-    <p class="screenshot-card__body">
-      Página de inicio para cambiar de servicio y abrir las herramientas principales de la aplicación.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Captura de pantalla de la página de inicio de Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Página de inicio
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Vista de Deck</h2>
-    <p class="screenshot-card__body">
-      La vista de escritorio de varias columnas diseñada para ver varias líneas de tiempo más cómodamente.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Captura de pantalla de la vista de deck de Nora Desktop" />
-    </div>
-  </figure>
+![Captura de pantalla de la página de inicio de Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Página de inicio para cambiar de servicio y abrir las herramientas principales de la aplicación.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Flujo de descarga</h2>
-    <p class="screenshot-card__body">
-      Guardar medios de un servicio compatible en el escritorio.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Captura de pantalla de descarga de Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Vista de Deck
+
+![Captura de pantalla de la vista de deck de Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "La vista de escritorio de varias columnas diseñada para ver varias líneas de tiempo más cómodamente.")
+
+## Flujo de descarga
+
+![Captura de pantalla de descarga de Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Guardar medios de un servicio compatible en el escritorio.")
+:::
 
 Para conocer los instaladores y las notas de la versión más recientes, consulta la [página de versiones de Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

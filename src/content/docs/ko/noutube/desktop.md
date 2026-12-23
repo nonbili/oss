@@ -28,36 +28,18 @@ NouTube는 Linux, macOS 및 Windows용 데스크톱 빌드를 제공합니다.
 
 ## 스크린샷
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music 창</h2>
-    <p class="screenshot-card__body">
-      전체 데스크톱 창에서의 음악 재생 화면입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube Desktop YouTube Music 스크린샷" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music 창
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube 창</h2>
-    <p class="screenshot-card__body">
-      표준 YouTube 경험을 위한 데스크톱 탐색 보기입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube Desktop YouTube 스크린샷" />
-    </div>
-  </figure>
+![NouTube Desktop YouTube Music 스크린샷](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "전체 데스크톱 창에서의 음악 재생 화면입니다.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">피드</h2>
-    <p class="screenshot-card__body">
-      데스크톱에서의 피드 및 채널 팔로우 보기입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube Desktop 피드 스크린샷" />
-    </div>
-  </figure>
-</div>
+## YouTube 창
+
+![NouTube Desktop YouTube 스크린샷](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "표준 YouTube 경험을 위한 데스크톱 탐색 보기입니다.")
+
+## 피드
+
+![NouTube Desktop 피드 스크린샷](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "데스크톱에서의 피드 및 채널 팔로우 보기입니다.")
+:::
 
 최신 설치 프로그램과 릴리스 노트는 [NouTube Desktop 릴리스 페이지](https://github.com/nonbili/NouTube-Desktop/releases/latest)를 참고하세요.

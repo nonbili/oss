@@ -28,36 +28,18 @@ Desktop lebih cocok ketika Anda menginginkan NouTube sebagai aplikasi workstatio
 
 ## Screenshot
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Jendela YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Pemutaran musik dalam jendela desktop penuh.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube Desktop YouTube Music screenshot" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Jendela YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Jendela YouTube</h2>
-    <p class="screenshot-card__body">
-      Tampilan penjelajahan desktop untuk pengalaman standar YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube Desktop YouTube screenshot" />
-    </div>
-  </figure>
+![NouTube Desktop YouTube Music screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Pemutaran musik dalam jendela desktop penuh.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      Tampilan feed dan mengikuti saluran di desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube Desktop feeds screenshot" />
-    </div>
-  </figure>
-</div>
+## Jendela YouTube
+
+![NouTube Desktop YouTube screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Tampilan penjelajahan desktop untuk pengalaman standar YouTube.")
+
+## Feed
+
+![NouTube Desktop feeds screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Tampilan feed dan mengikuti saluran di desktop.")
+:::
 
 Untuk installer terbaru dan catatan rilis, lihat [halaman rilis NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

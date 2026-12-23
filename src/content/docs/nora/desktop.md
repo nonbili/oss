@@ -26,36 +26,18 @@ Desktop keeps the same overall product model as mobile:
 
 ## Screenshots
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Start Page</h2>
-    <p class="screenshot-card__body">
-      Start page for switching services and opening the app’s main tools.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktop start page screenshot" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Start Page
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Deck View</h2>
-    <p class="screenshot-card__body">
-      The multi-column desktop view designed for watching several timelines more comfortably.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktop deck view screenshot" />
-    </div>
-  </figure>
+![Nora Desktop start page screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Start page for switching services and opening the app’s main tools.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Download Flow</h2>
-    <p class="screenshot-card__body">
-      Saving media from a supported service on desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktop download screenshot" />
-    </div>
-  </figure>
-</div>
+## Deck View
+
+![Nora Desktop deck view screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "The multi-column desktop view designed for watching several timelines more comfortably.")
+
+## Download Flow
+
+![Nora Desktop download screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Saving media from a supported service on desktop.")
+:::
 
 For the latest installers and release notes, see the [Nora Desktop releases page](https://github.com/nonbili/Nora-Desktop/releases/latest).

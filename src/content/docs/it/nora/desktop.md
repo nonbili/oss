@@ -26,36 +26,18 @@ Il desktop mantiene lo stesso modello di prodotto generale della versione mobile
 
 ## Screenshot
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Pagina Iniziale</h2>
-    <p class="screenshot-card__body">
-      Pagina iniziale per cambiare servizi e aprire gli strumenti principali dell'app.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Screenshot pagina iniziale Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Pagina Iniziale
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Vista a Mazzi</h2>
-    <p class="screenshot-card__body">
-      La vista desktop multi-colonna progettata per guardare più timeline in modo più confortevole.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Screenshot vista a mazzi Nora Desktop" />
-    </div>
-  </figure>
+![Screenshot pagina iniziale Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Pagina iniziale per cambiare servizi e aprire gli strumenti principali dell'app.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Flusso di Download</h2>
-    <p class="screenshot-card__body">
-      Salvataggio di media da un servizio supportato su desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Screenshot download Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Vista a Mazzi
+
+![Screenshot vista a mazzi Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "La vista desktop multi-colonna progettata per guardare più timeline in modo più confortevole.")
+
+## Flusso di Download
+
+![Screenshot download Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Salvataggio di media da un servizio supportato su desktop.")
+:::
 
 Per gli ultimi installer e le note di rilascio, consulta la [pagina dei rilasci di Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

@@ -26,36 +26,18 @@ Nora は Linux、macOS、および Windows 用のデスクトップアプリと�
 
 ## スクリーンショット
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">スタートページ</h2>
-    <p class="screenshot-card__body">
-      サービスの切り替えやアプリの主要ツールの起動を行うためのスタートページ。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora デスクトップのスタートページのスクリーンショット" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## スタートページ
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">デッキビュー</h2>
-    <p class="screenshot-card__body">
-      複数のタイムラインをより快適に表示するために設計された、マルチカラムのデスクトップビュー。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora デスクトップのデッキビューのスクリーンショット" />
-    </div>
-  </figure>
+![Nora デスクトップのスタートページのスクリーンショット](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "サービスの切り替えやアプリの主要ツールの起動を行うためのスタートページ。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">ダウンロードフロー</h2>
-    <p class="screenshot-card__body">
-      デスクトップ上のサポートされているサービスからメディアを保存する。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora デスクトップのダウンロードのスクリーンショット" />
-    </div>
-  </figure>
-</div>
+## デッキビュー
+
+![Nora デスクトップのデッキビューのスクリーンショット](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "複数のタイムラインをより快適に表示するために設計された、マルチカラムのデスクトップビュー。")
+
+## ダウンロードフロー
+
+![Nora デスクトップのダウンロードのスクリーンショット](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "デスクトップ上のサポートされているサービスからメディアを保存する。")
+:::
 
 最新のインストーラーとリリースノートについては、[Nora Desktop のリリースページ](https://github.com/nonbili/Nora-Desktop/releases/latest) を参照してください。

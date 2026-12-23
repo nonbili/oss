@@ -26,36 +26,18 @@ sidebar:
 
 ## Στιγμιότυπα Οθόνης
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Αρχική Σελίδα</h2>
-    <p class="screenshot-card__body">
-      Αρχική σελίδα για την εναλλαγή υπηρεσιών και το άνοιγμα των κύριων εργαλείων της εφαρμογής.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Στιγμιότυπο αρχικής σελίδας Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Αρχική Σελίδα
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Προβολή Deck</h2>
-    <p class="screenshot-card__body">
-      Η προβολή desktop πολλαπλών στηλών σχεδιασμένη για την άνετη παρακολούθηση πολλών timelines.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Στιγμιότυπο προβολής deck Nora Desktop" />
-    </div>
-  </figure>
+![Στιγμιότυπο αρχικής σελίδας Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Αρχική σελίδα για την εναλλαγή υπηρεσιών και το άνοιγμα των κύριων εργαλείων της εφαρμογής.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Ροή Λήψης</h2>
-    <p class="screenshot-card__body">
-      Αποθήκευση πολυμέσων από μια υποστηριζόμενη υπηρεσία σε desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Στιγμιότυπο λήψης Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Προβολή Deck
+
+![Στιγμιότυπο προβολής deck Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Η προβολή desktop πολλαπλών στηλών σχεδιασμένη για την άνετη παρακολούθηση πολλών timelines.")
+
+## Ροή Λήψης
+
+![Στιγμιότυπο λήψης Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Αποθήκευση πολυμέσων από μια υποστηριζόμενη υπηρεσία σε desktop.")
+:::
 
 Για τα τελευταία προγράμματα εγκατάστασης και σημειώσεις έκδοσης, δείτε τη [σελίδα εκδόσεων Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

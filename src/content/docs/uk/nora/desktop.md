@@ -26,36 +26,18 @@ Nora постачається як програма для комп'ютерів
 
 ## Скриншоти
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Початкова сторінка</h2>
-    <p class="screenshot-card__body">
-      Початкова сторінка для перемикання сервісів і відкриття основних інструментів програми.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Скриншот початкової сторінки Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Початкова сторінка
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Колонковий вигляд (Deck View)</h2>
-    <p class="screenshot-card__body">
-      Багатоколонковий вигляд для комп'ютерів, створений для зручнішого відстеження кількох стрічок.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Скриншот колонкового вигляду Nora Desktop" />
-    </div>
-  </figure>
+![Скриншот початкової сторінки Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Початкова сторінка для перемикання сервісів і відкриття основних інструментів програми.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Процес завантаження</h2>
-    <p class="screenshot-card__body">
-      Збереження медіа з підтримуваного сервісу на комп'ютері.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Скриншот завантаження в Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Колонковий вигляд (Deck View)
+
+![Скриншот колонкового вигляду Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Багатоколонковий вигляд для комп'ютерів, створений для зручнішого відстеження кількох стрічок.")
+
+## Процес завантаження
+
+![Скриншот завантаження в Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Збереження медіа з підтримуваного сервісу на комп'ютері.")
+:::
 
 Останні інсталятори та примітки до випусків дивіться на [сторінці випусків Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

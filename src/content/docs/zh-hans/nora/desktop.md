@@ -26,36 +26,18 @@ Nora 作为桌面应用发布，支持 Linux, macOS, 和 Windows。
 
 ## 屏幕截图
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">起始页</h2>
-    <p class="screenshot-card__body">
-      用于切换服务和打开应用主要工具的起始页。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora 桌面端起始页截图" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## 起始页
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">面板视图 (Deck View)</h2>
-    <p class="screenshot-card__body">
-      专为更舒适地查看多个时间线而设计的多列桌面视图。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora 桌面端面板视图截图" />
-    </div>
-  </figure>
+![Nora 桌面端起始页截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "用于切换服务和打开应用主要工具的起始页。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">下载流程</h2>
-    <p class="screenshot-card__body">
-      在桌面端从支持的服务中保存媒体文件。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora 桌面端下载截图" />
-    </div>
-  </figure>
-</div>
+## 面板视图 (Deck View)
+
+![Nora 桌面端面板视图截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "专为更舒适地查看多个时间线而设计的多列桌面视图。")
+
+## 下载流程
+
+![Nora 桌面端下载截图](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "在桌面端从支持的服务中保存媒体文件。")
+:::
 
 有关最新的安装程序和发布说明，请参阅 [Nora Desktop 发布页面](https://github.com/nonbili/Nora-Desktop/releases/latest)。

@@ -28,36 +28,18 @@ NouTube 為 Linux、macOS 與 Windows 提供了桌面版本。
 
 ## 螢幕截圖
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music 視窗</h2>
-    <p class="screenshot-card__body">
-      在完整的桌面視窗中播放音樂。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube 桌面版 YouTube Music 螢幕截圖" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music 視窗
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube 視窗</h2>
-    <p class="screenshot-card__body">
-      標準 YouTube 體驗的桌面瀏覽視圖。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube 桌面版 YouTube 螢幕截圖" />
-    </div>
-  </figure>
+![NouTube 桌面版 YouTube Music 螢幕截圖](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "在完整的桌面視窗中播放音樂。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">訂閱內容</h2>
-    <p class="screenshot-card__body">
-      桌面版的訂閱內容與頻道關注視圖。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube 桌面版訂閱內容螢幕截圖" />
-    </div>
-  </figure>
-</div>
+## YouTube 視窗
+
+![NouTube 桌面版 YouTube 螢幕截圖](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "標準 YouTube 體驗的桌面瀏覽視圖。")
+
+## 訂閱內容
+
+![NouTube 桌面版訂閱內容螢幕截圖](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "桌面版的訂閱內容與頻道關注視圖。")
+:::
 
 有關最新的安裝程式與版本說明，請參閱 [NouTube Desktop 發行頁面](https://github.com/nonbili/NouTube-Desktop/releases/latest)。

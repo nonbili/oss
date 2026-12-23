@@ -7,20 +7,32 @@ const sections = [
 	{ content: new URL('../content/blog/', import.meta.url).href, assets: '/blog/' },
 	{ content: new URL('../content/docs/', import.meta.url).href, assets: '/screenshots/' },
 ];
-const blogContent = sections[0].content;
-const richGalleryClass = 'blog-screenshot-group';
+/** Docs also show screenshots straight from the apps' repositories. */
+const remoteAssets = 'https://raw.githubusercontent.com/nonbili/';
+const desktopClass = 'screenshot-card--desktop';
+const richGalleryClass = 'screenshot-group';
+/** Stands in for a docs card title until the card is built, so it isn't collected as a page heading. */
+const cardTitleTag = 'screenshot-title';
 
 /** @type {NonNullable<import('@astrojs/markdown-satteri').SatteriProcessorOptions['mdastPlugins']>[number]} */
-export const blogScreenshotDirectives = ({ fileURL }) => {
-	if (!fileURL?.href.startsWith(blogContent)) return;
+export const screenshotDirectives = ({ fileURL }) => {
+	if (!sections.some(({ content }) => fileURL?.href.startsWith(content))) return;
+	const inDocs = fileURL?.href.startsWith(sections[1].content);
 
 	return {
-		name: 'blog-screenshot-directives',
+		name: 'screenshot-directives',
 		containerDirective(node) {
 			if (node.name !== 'screenshots') return;
+			const className = [richGalleryClass];
+			// `:::screenshots{.desktop}` gives each card the wide desktop layout.
+			if (node.attributes?.class?.split(' ').includes('desktop')) className.push(desktopClass);
 			return {
 				...node,
-				data: { hName: 'div', hProperties: { className: [richGalleryClass] } },
+				// Not Markdown headings in docs, or Starlight lists every card in "On this page".
+				children: inDocs ? node.children.map((child) => child.type === 'heading'
+					? { type: 'paragraph', children: child.children, data: { hName: cardTitleTag } }
+					: child) : node.children,
+				data: { hName: 'div', hProperties: { className } },
 			};
 		},
 	};
@@ -51,32 +63,44 @@ function screenshotImages(block, assets) {
 	const images = children.filter((node) => node.type === 'element').filter(
 		({ tagName, properties: { src, title } }) =>
 			tagName === 'img' &&
-			typeof src === 'string' && src.startsWith(assets) &&
+			typeof src === 'string' && (src.startsWith(assets) || src.startsWith(remoteAssets)) &&
 			typeof title === 'string' && title.trim() !== '',
 	);
 	return images.length === children.length ? images : [];
 }
 
 /**
- * @param {import('hast').Element} image
+ * @param {string} src
  * @param {string} assets
- * @param {import('hast').ElementContent[]} heading
  */
-async function screenshotCard(image, assets, heading = []) {
-	const { src, alt, title } = image.properties;
-	const asset = new URL(String(src).slice(1), publicDir);
+async function localSize(src, assets) {
+	const asset = new URL(src.slice(1), publicDir);
 	if (!asset.href.startsWith(new URL(assets.slice(1), publicDir).href)) {
 		throw new Error(`Invalid screenshot path: ${src}`);
 	}
 	const { autoOrient } = await sharp(fileURLToPath(asset)).metadata();
-	return element('figure', { className: ['screenshot-card'] }, [
+	return { width: autoOrient.width, height: autoOrient.height };
+}
+
+/**
+ * @param {import('hast').Element} image
+ * @param {string} assets
+ * @param {import('hast').ElementContent[]} heading
+ * @param {boolean} desktop
+ */
+async function screenshotCard(image, assets, heading = [], desktop = false) {
+	const { src, alt, title } = image.properties;
+	const size = String(src).startsWith(remoteAssets) ? {} : await localSize(String(src), assets);
+	const className = ['screenshot-card'];
+	if (desktop) className.push(desktopClass);
+	return element('figure', { className }, [
 		...heading,
 		element(heading.length ? 'p' : 'figcaption', { className: ['screenshot-card__body'] }, [
 			{ type: 'text', value: String(title) },
 		]),
 		element('div', { className: ['screenshot-frame'] }, [
 			element('img', {
-				src, alt, width: autoOrient.width, height: autoOrient.height, loading: 'lazy',
+				src, alt, ...size, loading: 'lazy',
 			}),
 		]),
 	]);
@@ -90,20 +114,28 @@ async function screenshotCard(image, assets, heading = []) {
 function titledCards(block, fileURL, assets) {
 	const children = content(block.children);
 	const cards = [];
-	for (let i = 0; i < children.length; i += 3) {
-		const [title, label, imageBlock] = children.slice(i, i + 3);
+	while (children.length) {
+		const title = children.shift();
+		// The label between the title and the image is optional.
+		const next = children.shift();
+		const hasLabel = next?.type === 'element' && next.tagName === 'p' && !screenshotImages(next, assets).length;
+		const imageBlock = hasLabel ? children.shift() : next;
 		const images = imageBlock?.type === 'element' ? screenshotImages(imageBlock, assets) : [];
-		if (title?.type !== 'element' || title.tagName !== 'h2' ||
-			label?.type !== 'element' || label.tagName !== 'p' || images.length !== 1) {
-			throw new Error(`Each screenshots card needs an H2, a label, and a captioned image in ${fileURL.pathname}`);
+		if (title?.type !== 'element' || !['h2', cardTitleTag].includes(title.tagName) || images.length !== 1) {
+			throw new Error(`Each screenshots card needs an H2, an optional label, and a captioned image in ${fileURL.pathname}`);
 		}
-		const heading = [
-			element('div', { className: ['screenshot-card__eyebrow'] }, label.children),
-			element('h2', { className: ['screenshot-card__title'] }, title.children),
-		];
+		// Raw tags also keep Starlight from adding an anchor link to a docs card title.
+		const heading = title.tagName === cardTitleTag ? [
+			{ type: 'raw', value: '<h2 class="screenshot-card__title">' },
+			...title.children,
+			{ type: 'raw', value: '</h2>' },
+		] : [element('h2', { className: ['screenshot-card__title'] }, title.children)];
+		if (hasLabel) heading.unshift(element('div', { className: ['screenshot-card__eyebrow'] }, next.children));
 		cards.push({ image: images[0], heading });
 	}
-	return cards.map(({ image, heading }) => screenshotCard(image, assets, heading));
+	const classes = block.properties.className;
+	const desktop = Array.isArray(classes) && classes.includes(desktopClass);
+	return cards.map(({ image, heading }) => screenshotCard(image, assets, heading, desktop));
 }
 
 /** @type {NonNullable<import('@astrojs/markdown-satteri').SatteriProcessorOptions['hastPlugins']>[number]} */

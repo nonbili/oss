@@ -28,36 +28,18 @@ sidebar:
 
 ## Скриншоты
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Окно YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Воспроизведение музыки в полноразмерном окне на рабочем столе.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Скриншот YouTube Music в NouTube Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Окно YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Окно YouTube</h2>
-    <p class="screenshot-card__body">
-      Вид просмотра на рабочем столе для стандартного интерфейса YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Скриншот YouTube в NouTube Desktop" />
-    </div>
-  </figure>
+![Скриншот YouTube Music в NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Воспроизведение музыки в полноразмерном окне на рабочем столе.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Ленты</h2>
-    <p class="screenshot-card__body">
-      Просмотр лент и подписок на каналы на десктопе.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Скриншот лент в NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Окно YouTube
+
+![Скриншот YouTube в NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Вид просмотра на рабочем столе для стандартного интерфейса YouTube.")
+
+## Ленты
+
+![Скриншот лент в NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Просмотр лент и подписок на каналы на десктопе.")
+:::
 
 Информацию о последних установщиках и примечания к релизу см. на [странице релизов NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

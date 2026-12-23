@@ -26,36 +26,18 @@ sidebar:
 
 ## لقطات الشاشة
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">صفحة البداية</h2>
-    <p class="screenshot-card__body">
-      صفحة البداية للتبديل بين الخدمات وفتح أدوات التطبيق الرئيسية.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="لقطة شاشة لصفحة بداية Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## صفحة البداية
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">عرض المنصة (Deck View)</h2>
-    <p class="screenshot-card__body">
-      عرض سطح المكتب متعدد الأعمدة المصمم لمشاهدة عدة جداول زمنية بشكل أكثر راحة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="لقطة شاشة لعرض المنصة في Nora Desktop" />
-    </div>
-  </figure>
+![لقطة شاشة لصفحة بداية Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "صفحة البداية للتبديل بين الخدمات وفتح أدوات التطبيق الرئيسية.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">تدفق التنزيل</h2>
-    <p class="screenshot-card__body">
-      حفظ الوسائط من خدمة مدعومة على سطح المكتب.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="لقطة شاشة لتنزيل Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## عرض المنصة (Deck View)
+
+![لقطة شاشة لعرض المنصة في Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "عرض سطح المكتب متعدد الأعمدة المصمم لمشاهدة عدة جداول زمنية بشكل أكثر راحة.")
+
+## تدفق التنزيل
+
+![لقطة شاشة لتنزيل Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "حفظ الوسائط من خدمة مدعومة على سطح المكتب.")
+:::
 
 للحصول على أحدث أدوات التثبيت وملاحظات الإصدار، راجع [صفحة إصدارات Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

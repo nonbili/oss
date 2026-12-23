@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
 import starlight from '@astrojs/starlight';
-import { blogScreenshotDirectives, screenshots } from './src/lib/screenshots.mjs';
+import { screenshotDirectives, screenshots } from './src/lib/screenshots.mjs';
 import { locales, sidebarLabels } from './src/lib/locales.mjs';
 
 /** @param {string} label @param {string} directory */
@@ -19,7 +19,7 @@ export default defineConfig({
 	},
 	markdown: {
 		processor: satteri({
-			mdastPlugins: [blogScreenshotDirectives],
+			mdastPlugins: [screenshotDirectives],
 			hastPlugins: [screenshots],
 		}),
 	},

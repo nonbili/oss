@@ -28,36 +28,18 @@ sidebar:
 
 ## لقطات الشاشة
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">نافذة YouTube Music</h2>
-    <p class="screenshot-card__body">
-      تشغيل الموسيقى في نافذة سطح مكتب كاملة.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="لقطة شاشة NouTube Desktop YouTube Music" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## نافذة YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">نافذة YouTube</h2>
-    <p class="screenshot-card__body">
-      عرض تصفح سطح المكتب لتجربة YouTube القياسية.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="لقطة شاشة NouTube Desktop YouTube" />
-    </div>
-  </figure>
+![لقطة شاشة NouTube Desktop YouTube Music](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "تشغيل الموسيقى في نافذة سطح مكتب كاملة.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">الخلاصات</h2>
-    <p class="screenshot-card__body">
-      عرض الخلاصات ومتابعة القنوات على سطح المكتب.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="لقطة شاشة خلاصات NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## نافذة YouTube
+
+![لقطة شاشة NouTube Desktop YouTube](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "عرض تصفح سطح المكتب لتجربة YouTube القياسية.")
+
+## الخلاصات
+
+![لقطة شاشة خلاصات NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "عرض الخلاصات ومتابعة القنوات على سطح المكتب.")
+:::
 
 للحصول على أحدث أدوات التثبيت وملاحظات الإصدار، راجع [صفحة إصدارات NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

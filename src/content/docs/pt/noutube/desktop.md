@@ -28,36 +28,18 @@ A versão para computador é a melhor opção quando pretende o NouTube como apl
 
 ## Capturas de ecrã
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Janela do YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Reprodução de música numa janela completa de computador.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Captura de ecrã do YouTube Music no NouTube Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Janela do YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Janela do YouTube</h2>
-    <p class="screenshot-card__body">
-      Vista de navegação para computador para a experiência padrão do YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Captura de ecrã do YouTube no NouTube Desktop" />
-    </div>
-  </figure>
+![Captura de ecrã do YouTube Music no NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Reprodução de música numa janela completa de computador.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Feeds</h2>
-    <p class="screenshot-card__body">
-      Vista de feeds e acompanhamento de canais no computador.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Captura de ecrã de feeds no NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Janela do YouTube
+
+![Captura de ecrã do YouTube no NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Vista de navegação para computador para a experiência padrão do YouTube.")
+
+## Feeds
+
+![Captura de ecrã de feeds no NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Vista de feeds e acompanhamento de canais no computador.")
+:::
 
 Para os instaladores e notas de lançamento mais recentes, consulte a [página de lançamentos do NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

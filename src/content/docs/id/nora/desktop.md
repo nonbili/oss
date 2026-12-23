@@ -26,36 +26,18 @@ Desktop mempertahankan model produk keseluruhan yang sama dengan seluler:
 
 ## Screenshot
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Halaman Mulai</h2>
-    <p class="screenshot-card__body">
-      Halaman mulai untuk beralih layanan dan membuka alat utama aplikasi.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktop start page screenshot" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Halaman Mulai
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Tampilan Deck</h2>
-    <p class="screenshot-card__body">
-      Tampilan desktop multi-kolom yang dirancang untuk menonton beberapa timeline dengan lebih nyaman.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktop deck view screenshot" />
-    </div>
-  </figure>
+![Nora Desktop start page screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Halaman mulai untuk beralih layanan dan membuka alat utama aplikasi.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Alur Unduhan</h2>
-    <p class="screenshot-card__body">
-      Menyimpan media dari layanan yang didukung di desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktop download screenshot" />
-    </div>
-  </figure>
-</div>
+## Tampilan Deck
+
+![Nora Desktop deck view screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Tampilan desktop multi-kolom yang dirancang untuk menonton beberapa timeline dengan lebih nyaman.")
+
+## Alur Unduhan
+
+![Nora Desktop download screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Menyimpan media dari layanan yang didukung di desktop.")
+:::
 
 Untuk installer terbaru dan catatan rilis, lihat [halaman rilis Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

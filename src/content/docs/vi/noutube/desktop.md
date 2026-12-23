@@ -28,36 +28,18 @@ Bản máy tính phù hợp hơn khi bạn muốn dùng NouTube như một ứng
 
 ## Ảnh chụp màn hình
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Cửa sổ YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Phát nhạc trong một cửa sổ máy tính đầy đủ.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Ảnh chụp màn hình YouTube Music trên NouTube Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Cửa sổ YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Cửa sổ YouTube</h2>
-    <p class="screenshot-card__body">
-      Giao diện duyệt trên máy tính cho trải nghiệm YouTube tiêu chuẩn.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Ảnh chụp màn hình YouTube trên NouTube Desktop" />
-    </div>
-  </figure>
+![Ảnh chụp màn hình YouTube Music trên NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Phát nhạc trong một cửa sổ máy tính đầy đủ.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Bảng tin</h2>
-    <p class="screenshot-card__body">
-      Giao diện bảng tin và theo dõi kênh trên máy tính.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Ảnh chụp màn hình bảng tin NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Cửa sổ YouTube
+
+![Ảnh chụp màn hình YouTube trên NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Giao diện duyệt trên máy tính cho trải nghiệm YouTube tiêu chuẩn.")
+
+## Bảng tin
+
+![Ảnh chụp màn hình bảng tin NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Giao diện bảng tin và theo dõi kênh trên máy tính.")
+:::
 
 Để tải trình cài đặt và xem ghi chú phát hành mới nhất, hãy truy cập [trang phát hành NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

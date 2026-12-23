@@ -26,36 +26,18 @@ Phiên bản máy tính giữ nguyên mô hình sản phẩm tổng thể như d
 
 ## Ảnh chụp màn hình
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Trang bắt đầu</h2>
-    <p class="screenshot-card__body">
-      Trang bắt đầu để chuyển đổi dịch vụ và mở các công cụ chính của ứng dụng.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Ảnh chụp màn hình trang bắt đầu Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Trang bắt đầu
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Chế độ xem Deck</h2>
-    <p class="screenshot-card__body">
-      Chế độ xem nhiều cột trên máy tính được thiết kế để theo dõi nhiều dòng thời gian thoải mái hơn.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Ảnh chụp màn hình chế độ xem Deck của Nora Desktop" />
-    </div>
-  </figure>
+![Ảnh chụp màn hình trang bắt đầu Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Trang bắt đầu để chuyển đổi dịch vụ và mở các công cụ chính của ứng dụng.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Luồng tải xuống</h2>
-    <p class="screenshot-card__body">
-      Lưu phương tiện từ một dịch vụ được hỗ trợ trên máy tính.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Ảnh chụp màn hình tải xuống Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Chế độ xem Deck
+
+![Ảnh chụp màn hình chế độ xem Deck của Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Chế độ xem nhiều cột trên máy tính được thiết kế để theo dõi nhiều dòng thời gian thoải mái hơn.")
+
+## Luồng tải xuống
+
+![Ảnh chụp màn hình tải xuống Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Lưu phương tiện từ một dịch vụ được hỗ trợ trên máy tính.")
+:::
 
 Để tải trình cài đặt và xem ghi chú phát hành mới nhất, hãy truy cập [trang phát hành Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

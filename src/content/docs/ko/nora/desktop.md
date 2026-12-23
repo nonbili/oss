@@ -26,36 +26,18 @@ Nora는 Linux, macOS 및 Windows용 데스크톱 앱으로 제공됩니다.
 
 ## 스크린샷
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">시작 페이지</h2>
-    <p class="screenshot-card__body">
-      서비스를 전환하고 앱의 주요 도구를 여는 시작 페이지입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktop 시작 페이지 스크린샷" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## 시작 페이지
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">덱 보기</h2>
-    <p class="screenshot-card__body">
-      여러 타임라인을 더욱 편하게 볼 수 있도록 설계된 다중 열 데스크톱 보기입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktop 덱 보기 스크린샷" />
-    </div>
-  </figure>
+![Nora Desktop 시작 페이지 스크린샷](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "서비스를 전환하고 앱의 주요 도구를 여는 시작 페이지입니다.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">다운로드 흐름</h2>
-    <p class="screenshot-card__body">
-      데스크톱에서 지원되는 서비스의 미디어를 저장하는 화면입니다.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktop 다운로드 스크린샷" />
-    </div>
-  </figure>
-</div>
+## 덱 보기
+
+![Nora Desktop 덱 보기 스크린샷](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "여러 타임라인을 더욱 편하게 볼 수 있도록 설계된 다중 열 데스크톱 보기입니다.")
+
+## 다운로드 흐름
+
+![Nora Desktop 다운로드 스크린샷](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "데스크톱에서 지원되는 서비스의 미디어를 저장하는 화면입니다.")
+:::
 
 최신 설치 프로그램과 릴리스 노트는 [Nora Desktop 릴리스 페이지](https://github.com/nonbili/Nora-Desktop/releases/latest)를 참고하세요.

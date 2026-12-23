@@ -26,36 +26,18 @@ A versão para computador mantém o mesmo modelo geral de produto que a versão 
 
 ## Capturas de ecrã
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Página inicial</h2>
-    <p class="screenshot-card__body">
-      Página inicial para alternar entre serviços e abrir as ferramentas principais da aplicação.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Captura de ecrã da página inicial do Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Página inicial
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Vista em painel</h2>
-    <p class="screenshot-card__body">
-      A vista de várias colunas para computador concebida para acompanhar várias linhas cronológicas com maior conforto.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Captura de ecrã da vista em painel do Nora Desktop" />
-    </div>
-  </figure>
+![Captura de ecrã da página inicial do Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Página inicial para alternar entre serviços e abrir as ferramentas principais da aplicação.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Fluxo de transferência</h2>
-    <p class="screenshot-card__body">
-      Guardar conteúdos multimédia de um serviço suportado no computador.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Captura de ecrã de transferência do Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Vista em painel
+
+![Captura de ecrã da vista em painel do Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "A vista de várias colunas para computador concebida para acompanhar várias linhas cronológicas com maior conforto.")
+
+## Fluxo de transferência
+
+![Captura de ecrã de transferência do Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Guardar conteúdos multimédia de um serviço suportado no computador.")
+:::
 
 Para os instaladores e notas de lançamento mais recentes, consulte a [página de lançamentos do Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

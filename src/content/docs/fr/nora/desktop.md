@@ -26,36 +26,18 @@ La version de bureau conserve le même modèle de produit global que la version 
 
 ## Captures d'écran
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Page de démarrage</h2>
-    <p class="screenshot-card__body">
-      Page de démarrage pour changer de service et ouvrir les principaux outils de l'application.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Capture d'écran de la page de démarrage de Nora Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Page de démarrage
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Vue Deck</h2>
-    <p class="screenshot-card__body">
-      La vue de bureau multi-colonnes conçue pour surveiller plusieurs fils d'actualité plus confortablement.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Capture d'écran de la vue deck de Nora Desktop" />
-    </div>
-  </figure>
+![Capture d'écran de la page de démarrage de Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Page de démarrage pour changer de service et ouvrir les principaux outils de l'application.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Flux de téléchargement</h2>
-    <p class="screenshot-card__body">
-      Enregistrement de médias à partir d'un service pris en charge sur le bureau.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Capture d'écran de téléchargement sur Nora Desktop" />
-    </div>
-  </figure>
-</div>
+## Vue Deck
+
+![Capture d'écran de la vue deck de Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "La vue de bureau multi-colonnes conçue pour surveiller plusieurs fils d'actualité plus confortablement.")
+
+## Flux de téléchargement
+
+![Capture d'écran de téléchargement sur Nora Desktop](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Enregistrement de médias à partir d'un service pris en charge sur le bureau.")
+:::
 
 Pour les derniers programmes d'installation et les notes de version, consultez la [page des versions de Nora Desktop](https://github.com/nonbili/Nora-Desktop/releases/latest).

@@ -28,36 +28,18 @@ NouTube には、Linux、macOS、および Windows 用のデスクトップビ�
 
 ## スクリーンショット
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music ウィンドウ</h2>
-    <p class="screenshot-card__body">
-      フルデスクトップウィンドウでの音楽再生。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube デスクトップ YouTube Music のスクリーンショット" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music ウィンドウ
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube ウィンドウ</h2>
-    <p class="screenshot-card__body">
-      標準的な YouTube 体験のためのデスクトップブラウジングビュー。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube デスクトップ YouTube のスクリーンショット" />
-    </div>
-  </figure>
+![NouTube デスクトップ YouTube Music のスクリーンショット](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "フルデスクトップウィンドウでの音楽再生。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">フィード</h2>
-    <p class="screenshot-card__body">
-      デスクトップでのフィードおよびチャンネル登録ビュー。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube デスクトップフィードのスクリーンショット" />
-    </div>
-  </figure>
-</div>
+## YouTube ウィンドウ
+
+![NouTube デスクトップ YouTube のスクリーンショット](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "標準的な YouTube 体験のためのデスクトップブラウジングビュー。")
+
+## フィード
+
+![NouTube デスクトップフィードのスクリーンショット](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "デスクトップでのフィードおよびチャンネル登録ビュー。")
+:::
 
 最新のインストーラーとリリースノートについては、[NouTube Desktop のリリースページ](https://github.com/nonbili/NouTube-Desktop/releases/latest) を参照してください。

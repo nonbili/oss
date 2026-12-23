@@ -28,36 +28,18 @@ NouTube має збірку для комп'ютерів на Linux, macOS та 
 
 ## Скриншоти
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Вікно YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Відтворення музики в повноцінному вікні для комп'ютера.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Скриншот YouTube Music у NouTube Desktop" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Вікно YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Вікно YouTube</h2>
-    <p class="screenshot-card__body">
-      Перегляд на комп'ютері для звичайної роботи з YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Скриншот YouTube у NouTube Desktop" />
-    </div>
-  </figure>
+![Скриншот YouTube Music у NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Відтворення музики в повноцінному вікні для комп'ютера.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Стрічки</h2>
-    <p class="screenshot-card__body">
-      Перегляд стрічок і відстежуваних каналів на комп'ютері.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Скриншот стрічок у NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Вікно YouTube
+
+![Скриншот YouTube у NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Перегляд на комп'ютері для звичайної роботи з YouTube.")
+
+## Стрічки
+
+![Скриншот стрічок у NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Перегляд стрічок і відстежуваних каналів на комп'ютері.")
+:::
 
 Останні інсталятори та примітки до випусків дивіться на [сторінці випусків NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

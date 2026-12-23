@@ -28,36 +28,18 @@ Wersja na komputer jest lepszym wyborem, gdy chcesz używać NouTube jako codzie
 
 ## Zrzuty ekranu
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Okno YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Odtwarzanie muzyki w pełnym oknie desktopowym.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Zrzut ekranu NouTube Desktop YouTube Music" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Okno YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Okno YouTube</h2>
-    <p class="screenshot-card__body">
-      Widok przeglądania standardowej wersji YouTube na komputerze.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Zrzut ekranu NouTube Desktop YouTube" />
-    </div>
-  </figure>
+![Zrzut ekranu NouTube Desktop YouTube Music](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Odtwarzanie muzyki w pełnym oknie desktopowym.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Kanały</h2>
-    <p class="screenshot-card__body">
-      Widok kanałów i obserwowanych twórców w wersji desktopowej.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Zrzut ekranu kanałów NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Okno YouTube
+
+![Zrzut ekranu NouTube Desktop YouTube](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Widok przeglądania standardowej wersji YouTube na komputerze.")
+
+## Kanały
+
+![Zrzut ekranu kanałów NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Widok kanałów i obserwowanych twórców w wersji desktopowej.")
+:::
 
 Najnowsze instalatory i informacje o wydaniu znajdziesz na [stronie wydań NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

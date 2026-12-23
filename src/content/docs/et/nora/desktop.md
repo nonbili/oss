@@ -26,36 +26,18 @@ Töölaud säilitab sama üldise tootemudeli nagu mobiil:
 
 ## Ekraanipildid
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Avaleht</h2>
-    <p class="screenshot-card__body">
-      Avaleht teenuste vahetamiseks ja rakenduse peamiste tööriistade avamiseks.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktopi avalehe ekraanipilt" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Avaleht
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Mitmeveeruline vaade</h2>
-    <p class="screenshot-card__body">
-      Mitmeveeruline töölauavaade, mis on loodud mitme ajajoone mugavamaks jälgimiseks.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktopi mitmeveerulise vaate ekraanipilt" />
-    </div>
-  </figure>
+![Nora Desktopi avalehe ekraanipilt](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Avaleht teenuste vahetamiseks ja rakenduse peamiste tööriistade avamiseks.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Allalaadimisvoog</h2>
-    <p class="screenshot-card__body">
-      Meedia salvestamine toetatud teenusest töölaual.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktopi allalaadimise ekraanipilt" />
-    </div>
-  </figure>
-</div>
+## Mitmeveeruline vaade
+
+![Nora Desktopi mitmeveerulise vaate ekraanipilt](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Mitmeveeruline töölauavaade, mis on loodud mitme ajajoone mugavamaks jälgimiseks.")
+
+## Allalaadimisvoog
+
+![Nora Desktopi allalaadimise ekraanipilt](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Meedia salvestamine toetatud teenusest töölaual.")
+:::
 
 Uusimate paigaldajate ja väljalaskemärkmete jaoks vaata [Nora Desktopi väljalasete lehte](https://github.com/nonbili/Nora-Desktop/releases/latest).

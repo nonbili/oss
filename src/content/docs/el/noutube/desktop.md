@@ -28,36 +28,18 @@ sidebar:
 
 ## Στιγμιότυπα Οθόνης
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Παράθυρο YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Αναπαραγωγή μουσικής σε ένα πλήρες παράθυρο desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Στιγμιότυπο NouTube Desktop YouTube Music" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Παράθυρο YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Παράθυρο YouTube</h2>
-    <p class="screenshot-card__body">
-      Προβολή περιήγησης desktop για την τυπική εμπειρία YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Στιγμιότυπο NouTube Desktop YouTube" />
-    </div>
-  </figure>
+![Στιγμιότυπο NouTube Desktop YouTube Music](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Αναπαραγωγή μουσικής σε ένα πλήρες παράθυρο desktop.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Feeds</h2>
-    <p class="screenshot-card__body">
-      Προβολή feed και παρακολούθησης καναλιών σε desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Στιγμιότυπο NouTube Desktop feeds" />
-    </div>
-  </figure>
-</div>
+## Παράθυρο YouTube
+
+![Στιγμιότυπο NouTube Desktop YouTube](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Προβολή περιήγησης desktop για την τυπική εμπειρία YouTube.")
+
+## Feeds
+
+![Στιγμιότυπο NouTube Desktop feeds](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Προβολή feed και παρακολούθησης καναλιών σε desktop.")
+:::
 
 Για τα τελευταία προγράμματα εγκατάστασης και σημειώσεις έκδοσης, δείτε τη [σελίδα εκδόσεων NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

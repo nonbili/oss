@@ -26,36 +26,18 @@ Nora 作為 Linux、macOS 與 Windows 的桌面應用程式發布。
 
 ## 螢幕截圖
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">起始頁</h2>
-    <p class="screenshot-card__body">
-      用於切換服務與開啟應用程式主要工具的起始頁。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora 桌面版起始頁螢幕截圖" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## 起始頁
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Deck 檢視模式</h2>
-    <p class="screenshot-card__body">
-      專為更舒適地查看多個時間軸而設計的多欄桌面視圖。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora 桌面版 Deck 檢視模式螢幕截圖" />
-    </div>
-  </figure>
+![Nora 桌面版起始頁螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "用於切換服務與開啟應用程式主要工具的起始頁。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">下載流程</h2>
-    <p class="screenshot-card__body">
-      在桌面版從支援的服務儲存媒體。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora 桌面版下載螢幕截圖" />
-    </div>
-  </figure>
-</div>
+## Deck 檢視模式
+
+![Nora 桌面版 Deck 檢視模式螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "專為更舒適地查看多個時間軸而設計的多欄桌面視圖。")
+
+## 下載流程
+
+![Nora 桌面版下載螢幕截圖](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "在桌面版從支援的服務儲存媒體。")
+:::
 
 有關最新的安裝程式與版本說明，請參閱 [Nora Desktop 發行頁面](https://github.com/nonbili/Nora-Desktop/releases/latest)。

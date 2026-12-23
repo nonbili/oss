@@ -26,36 +26,18 @@ Desktop behält das gleiche Produktmodell wie Mobile bei:
 
 ## Screenshots
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Startseite</h2>
-    <p class="screenshot-card__body">
-      Startseite zum Wechseln der Dienste und zum Öffnen der Hauptwerkzeuge der App.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktop Startseite Screenshot" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Startseite
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Deck-Ansicht</h2>
-    <p class="screenshot-card__body">
-      Die mehrspaltige Desktop-Ansicht, die für das bequemere Betrachten mehrerer Timelines konzipiert ist.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktop Deck-Ansicht Screenshot" />
-    </div>
-  </figure>
+![Nora Desktop Startseite Screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Startseite zum Wechseln der Dienste und zum Öffnen der Hauptwerkzeuge der App.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Download-Flow</h2>
-    <p class="screenshot-card__body">
-      Speichern von Medien von einem unterstützten Dienst auf dem Desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktop Download Screenshot" />
-    </div>
-  </figure>
-</div>
+## Deck-Ansicht
+
+![Nora Desktop Deck-Ansicht Screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Die mehrspaltige Desktop-Ansicht, die für das bequemere Betrachten mehrerer Timelines konzipiert ist.")
+
+## Download-Flow
+
+![Nora Desktop Download Screenshot](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Speichern von Medien von einem unterstützten Dienst auf dem Desktop.")
+:::
 
 Die neuesten Installer und Release-Notizen finden Sie auf der [Nora Desktop Releases-Seite](https://github.com/nonbili/Nora-Desktop/releases/latest).

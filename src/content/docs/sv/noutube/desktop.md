@@ -28,36 +28,18 @@ Desktop passar bäst när du vill ha NouTube som en daglig arbetsstationsapp ist
 
 ## Skärmdumpar
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music-fönster</h2>
-    <p class="screenshot-card__body">
-      Musikuppspelning i ett fullständigt desktop-fönster.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Skärmdump av NouTube Desktop YouTube Music" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music-fönster
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube-fönster</h2>
-    <p class="screenshot-card__body">
-      Desktop-vy för standardupplevelsen av YouTube.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Skärmdump av NouTube Desktop YouTube" />
-    </div>
-  </figure>
+![Skärmdump av NouTube Desktop YouTube Music](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Musikuppspelning i ett fullständigt desktop-fönster.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Flöden</h2>
-    <p class="screenshot-card__body">
-      Flödes- och kanal-följningsvy på desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Skärmdump av NouTube Desktop flöden" />
-    </div>
-  </figure>
-</div>
+## YouTube-fönster
+
+![Skärmdump av NouTube Desktop YouTube](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Desktop-vy för standardupplevelsen av YouTube.")
+
+## Flöden
+
+![Skärmdump av NouTube Desktop flöden](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Flödes- och kanal-följningsvy på desktop.")
+:::
 
 För de senaste installerarna och releaseanteckningarna, se [sidan för NouTube Desktop-releaser](https://github.com/nonbili/NouTube-Desktop/releases/latest).

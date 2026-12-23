@@ -28,36 +28,18 @@ NouTube 为 Linux, macOS, 和 Windows 提供桌面端构建。
 
 ## 屏幕截图
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music 窗口</h2>
-    <p class="screenshot-card__body">
-      在完整的桌面窗口中播放音乐。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube Desktop YouTube Music 截图" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music 窗口
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube 窗口</h2>
-    <p class="screenshot-card__body">
-      用于标准 YouTube 体验的桌面浏览视图。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube Desktop YouTube 截图" />
-    </div>
-  </figure>
+![NouTube Desktop YouTube Music 截图](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "在完整的桌面窗口中播放音乐。")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Feed</h2>
-    <p class="screenshot-card__body">
-      桌面端上的 Feed 和频道关注视图。
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube Desktop feeds 截图" />
-    </div>
-  </figure>
-</div>
+## YouTube 窗口
+
+![NouTube Desktop YouTube 截图](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "用于标准 YouTube 体验的桌面浏览视图。")
+
+## Feed
+
+![NouTube Desktop feeds 截图](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "桌面端上的 Feed 和频道关注视图。")
+:::
 
 有关最新的安装程序和发布说明，请参阅 [NouTube Desktop 发布页面](https://github.com/nonbili/NouTube-Desktop/releases/latest)。

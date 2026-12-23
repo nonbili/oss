@@ -28,36 +28,18 @@ La version de bureau est mieux adaptée lorsque vous voulez utiliser NouTube com
 
 ## Captures d'écran
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Fenêtre YouTube Music</h2>
-    <p class="screenshot-card__body">
-      Lecture de musique dans une fenêtre de bureau complète.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="Capture d'écran de NouTube Desktop YouTube Music" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Fenêtre YouTube Music
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Fenêtre YouTube</h2>
-    <p class="screenshot-card__body">
-      Vue de navigation de bureau pour l'expérience YouTube standard.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="Capture d'écran de NouTube Desktop YouTube" />
-    </div>
-  </figure>
+![Capture d'écran de NouTube Desktop YouTube Music](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Lecture de musique dans une fenêtre de bureau complète.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Flux</h2>
-    <p class="screenshot-card__body">
-      Vue des flux et des abonnements aux chaînes sur le bureau.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="Capture d'écran des flux de NouTube Desktop" />
-    </div>
-  </figure>
-</div>
+## Fenêtre YouTube
+
+![Capture d'écran de NouTube Desktop YouTube](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Vue de navigation de bureau pour l'expérience YouTube standard.")
+
+## Flux
+
+![Capture d'écran des flux de NouTube Desktop](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Vue des flux et des abonnements aux chaînes sur le bureau.")
+:::
 
 Pour les derniers programmes d'installation et les notes de version, consultez la [page des versions de NouTube Desktop](https://github.com/nonbili/NouTube-Desktop/releases/latest).

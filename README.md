@@ -43,8 +43,9 @@ them form one gallery. A standalone screenshot uses the narrower single-image la
 ![Pinterest shortcut on a new tab](/blog/nora-0-9-8/pinterest-new-tab.webp "Pinterest appears in the shortcut grid.")
 ```
 
-In blog posts, for cards with a heading and a short label, use a `:::screenshots` block. Write each card as an H2,
-its label on a separate line, and a captioned image. Repeat those three blocks for each card.
+For cards with a heading, use a `:::screenshots` block. Write each card as an H2, an optional short
+label on a separate line, and a captioned image. Use `:::screenshots{.desktop}` for wide desktop
+screenshots. Docs can also use images from `https://raw.githubusercontent.com/nonbili/`.
 
 ```md
 :::screenshots
@@ -58,6 +59,8 @@ Feed
 
 Regular Markdown images also open in the page’s image viewer. The viewer moves through article
 images in page order, across sections and screenshot galleries.
+
+After changing `src/lib/screenshots.mjs`, run `bun run build --force`; Astro caches rendered Markdown.
 
 ## Development
 

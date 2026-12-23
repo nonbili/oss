@@ -26,36 +26,18 @@ Masaüstü, mobil ile aynı genel ürün modelini korur:
 
 ## Ekran Görüntüleri
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Başlangıç Sayfası</h2>
-    <p class="screenshot-card__body">
-      Hizmet değiştirmek ve uygulamanın ana araçlarını açmak için başlangıç sayfası.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Masaüstü başlangıç sayfası ekran görüntüsü" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Başlangıç Sayfası
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Deck Görünümü</h2>
-    <p class="screenshot-card__body">
-      Birkaç zaman tünelini daha rahat izlemek için tasarlanmış çok sütunlu masaüstü görünümü.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Masaüstü deck görünümü ekran görüntüsü" />
-    </div>
-  </figure>
+![Nora Masaüstü başlangıç sayfası ekran görüntüsü](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Hizmet değiştirmek ve uygulamanın ana araçlarını açmak için başlangıç sayfası.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">İndirme Akışı</h2>
-    <p class="screenshot-card__body">
-      Desteklenen bir hizmetten masaüstüne medya kaydetme.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Masaüstü indirme ekran görüntüsü" />
-    </div>
-  </figure>
-</div>
+## Deck Görünümü
+
+![Nora Masaüstü deck görünümü ekran görüntüsü](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Birkaç zaman tünelini daha rahat izlemek için tasarlanmış çok sütunlu masaüstü görünümü.")
+
+## İndirme Akışı
+
+![Nora Masaüstü indirme ekran görüntüsü](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Desteklenen bir hizmetten masaüstüne medya kaydetme.")
+:::
 
 En son yükleyiciler ve sürüm notları için [Nora Masaüstü sürümleri sayfasına](https://github.com/nonbili/Nora-Desktop/releases/latest) bakın.

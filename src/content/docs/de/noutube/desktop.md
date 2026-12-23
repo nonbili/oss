@@ -28,36 +28,18 @@ Desktop ist die bessere Wahl, wenn Sie NouTube als tägliche Workstation-App ans
 
 ## Screenshots
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Music Fenster</h2>
-    <p class="screenshot-card__body">
-      Musikwiedergabe in einem vollständigen Desktop-Fenster.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png" alt="NouTube Desktop YouTube Music Screenshot" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## YouTube Music Fenster
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">YouTube Fenster</h2>
-    <p class="screenshot-card__body">
-      Desktop-Browsing-Ansicht für das Standard-YouTube-Erlebnis.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png" alt="NouTube Desktop YouTube Screenshot" />
-    </div>
-  </figure>
+![NouTube Desktop YouTube Music Screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/1.png "Musikwiedergabe in einem vollständigen Desktop-Fenster.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Feeds</h2>
-    <p class="screenshot-card__body">
-      Feed- und Kanal-Abonnement-Ansicht auf dem Desktop.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png" alt="NouTube Desktop Feeds Screenshot" />
-    </div>
-  </figure>
-</div>
+## YouTube Fenster
+
+![NouTube Desktop YouTube Screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/2.png "Desktop-Browsing-Ansicht für das Standard-YouTube-Erlebnis.")
+
+## Feeds
+
+![NouTube Desktop Feeds Screenshot](https://raw.githubusercontent.com/nonbili/NouTube-Desktop/790def81a70e54f39833198a21c3e771d8f34779/metadata/screenshots/3.png "Feed- und Kanal-Abonnement-Ansicht auf dem Desktop.")
+:::
 
 Die neuesten Installer und Release-Notizen finden Sie auf der [NouTube Desktop Releases-Seite](https://github.com/nonbili/NouTube-Desktop/releases/latest).

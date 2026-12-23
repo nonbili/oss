@@ -26,36 +26,18 @@ Datora versija saglabā to pašu vispārējo produkta modeli kā mobilā versija
 
 ## Ekrānuzņēmumi
 
-<div class="screenshot-gallery">
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Sākuma lapa</h2>
-    <p class="screenshot-card__body">
-      Sākuma lapa pakalpojumu pārslēgšanai un lietotnes galveno rīku atvēršanai.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png" alt="Nora Desktop sākuma lapas ekrānuzņēmums" />
-    </div>
-  </figure>
+:::screenshots{.desktop}
+## Sākuma lapa
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Kolonnu skats</h2>
-    <p class="screenshot-card__body">
-      Vairāku kolonnu datora skats, kas izstrādāts ērtākai vairāku laika joslu skatīšanai.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png" alt="Nora Desktop kolonnu skata ekrānuzņēmums" />
-    </div>
-  </figure>
+![Nora Desktop sākuma lapas ekrānuzņēmums](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/1.png "Sākuma lapa pakalpojumu pārslēgšanai un lietotnes galveno rīku atvēršanai.")
 
-  <figure class="screenshot-card screenshot-card--desktop">
-    <h2 class="screenshot-card__title">Lejupielādes plūsma</h2>
-    <p class="screenshot-card__body">
-      Multivides saglabāšana no atbalstītā pakalpojuma datorā.
-    </p>
-    <div class="screenshot-frame">
-      <img src="https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png" alt="Nora Desktop lejupielādes ekrānuzņēmums" />
-    </div>
-  </figure>
-</div>
+## Kolonnu skats
+
+![Nora Desktop kolonnu skata ekrānuzņēmums](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/2.png "Vairāku kolonnu datora skats, kas izstrādāts ērtākai vairāku laika joslu skatīšanai.")
+
+## Lejupielādes plūsma
+
+![Nora Desktop lejupielādes ekrānuzņēmums](https://raw.githubusercontent.com/nonbili/Nora-Desktop/f06b6a0bedeb35428e6f72221ae81e03fd34d8ea/metadata/screenshots/3.png "Multivides saglabāšana no atbalstītā pakalpojuma datorā.")
+:::
 
 Jaunākos instalētājus un laidienu piezīmes skatiet [Nora Desktop laidienu lapā](https://github.com/nonbili/Nora-Desktop/releases/latest).
