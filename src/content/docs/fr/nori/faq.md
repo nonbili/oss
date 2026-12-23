@@ -17,6 +17,10 @@ Utilisez le menu de partage standard du système :
 
 Oui. Rendez-vous dans **Paramètres → Général** et activez **Ouvrir les liens dans le navigateur par défaut**. Lorsque cette option est activée, appuyer sur un favori transmet immédiatement l'URL à l'application de navigateur par défaut de votre téléphone.
 
+## Pourquoi mes publications sociales enregistrées ne s'affichent-elles pas ?
+
+Les publications enregistrées n'apparaissent que lorsque **Affichage des favoris** est défini sur **Aperçu** dans **Réglages → Apparence**. Si une publication s'affiche toujours comme un lien normal, [enregistrez-la vous-même](/fr/nori/saved-posts/).
+
 ## Comment importer mes favoris depuis des navigateurs pour ordinateur ?
 
 Exportez vos favoris actuels dans un fichier HTML :
@@ -44,7 +48,7 @@ Nori Sync connecte vos applications mobiles, vos applications de bureau et vos e
 
 ## L'extension de navigateur suit-elle mon activité de navigation ?
 
-Non. Nori ne surveille pas votre historique de navigation et ne lit pas le contenu des pages web. L'extension ne reçoit des URL que lorsque vous ouvrez la fenêtre contextuelle et cliquez pour enregistrer l'onglet en cours.
+Non. Nori ne surveille pas votre historique de navigation. L'extension ne reçoit des URL que lorsque vous ouvrez la fenêtre contextuelle et cliquez pour enregistrer l'onglet en cours. Si vous ajoutez une publication d'un réseau social à vos favoris, elle récupère aussi cette publication pour en [enregistrer une copie](/fr/nori/saved-posts/) sur votre appareil. Vous pouvez désactiver cette fonction dans les réglages.
 
 ## Où puis-je signaler un problème ou suggérer des fonctionnalités ?
 

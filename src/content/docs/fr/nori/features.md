@@ -31,6 +31,13 @@ sidebar:
 - **Cartes d'aperçu** : Cartes visuelles détaillées affichant les images de couverture et des extraits de description des sites.
 - **Densité d'affichage** : Choisissez entre une disposition sur 1 colonne ou 2 colonnes selon la taille de votre écran et vos préférences.
 
+## Publications sociales enregistrées
+
+- **Copies hors ligne** : Conservez le texte et les images des publications de Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok et X que vous ajoutez à vos favoris.
+- **Partage en image** : Transformez une publication enregistrée ou n'importe quel favori en une image à partager depuis l'application mobile.
+
+Consultez [Publications sociales enregistrées](/fr/nori/saved-posts/) pour savoir comment les afficher et les gérer.
+
 ## Tiroir de recherche et historique
 
 - **Recherche rapide** : Filtrez tous vos favoris par titre, URL ou étiquettes en temps réel.

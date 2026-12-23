@@ -31,6 +31,13 @@ sidebar:
 - **Eelvaatekaardid**: rikkalikud visuaalsed kaardid veebisaitide kaanepiltide ja kirjelduste katkenditega.
 - **Paigutuse tihedus**: vali 1-veerulise ja 2-veerulise paigutuse vahel vastavalt oma ekraani suurusele ja lugemisstiilile.
 
+## Salvestatud sotsiaalmeedia postitused
+
+- **Võrguühenduseta koopiad**: hoia alles Bluesky, Facebooki, Instagrami, Mastodoni, Redditi, Threadsi, TikToki ja X-i postituste tekst ja pildid, kui lisad need järjehoidjatesse.
+- **Jagamine pildina**: muuda salvestatud postitus või mis tahes järjehoidja pildiks, mida saad mobiilirakendusest jagada.
+
+Postituste vaatamise ja haldamise kohta loe lehelt [Salvestatud sotsiaalmeedia postitused](/et/nori/saved-posts/).
+
 ## Otsingusahtel ja ajalugu
 
 - **Kiirotsing**: filtreeri kõiki järjehoidjaid pealkirja, URL-i või kohandatud siltide järgi reaalajas.

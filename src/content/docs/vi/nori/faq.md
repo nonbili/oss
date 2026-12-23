@@ -17,6 +17,10 @@ Sử dụng menu chia sẻ chuẩn của hệ thống:
 
 Có. Vào **Settings → General** và bật **Open links in default browser**. Khi bật, việc nhấn vào bất kỳ dấu trang nào sẽ chuyển ngay URL sang ứng dụng trình duyệt mặc định trên điện thoại của bạn.
 
+## Tại sao tôi không thấy các bài viết mạng xã hội đã lưu?
+
+Bài viết đã lưu chỉ hiển thị khi **Chế độ xem dấu trang** được đặt thành **Xem trước** trong **Cài đặt → Giao diện**. Nếu một bài viết vẫn hiển thị như liên kết thông thường, hãy [tự lưu bài viết đó](/vi/nori/saved-posts/).
+
 ## Làm thế nào để nhập dấu trang từ trình duyệt máy tính?
 
 Xuất các dấu trang hiện có của bạn ra tệp HTML:
@@ -44,7 +48,7 @@ Nori Sync kết nối ứng dụng di động, ứng dụng máy tính và tiệ
 
 ## Tiện ích mở rộng trình duyệt có theo dõi hoạt động duyệt web của tôi không?
 
-Không. Nori không theo dõi lịch sử duyệt web hoặc đọc nội dung trang web của bạn. Tiện ích mở rộng chỉ nhận URL khi bạn mở cửa sổ bật lên và nhấp để lưu thẻ hiện tại.
+Không. Nori không theo dõi lịch sử duyệt web của bạn. Tiện ích mở rộng chỉ nhận URL khi bạn mở cửa sổ bật lên và nhấp để lưu thẻ hiện tại. Nếu bạn đánh dấu một bài viết mạng xã hội, tiện ích cũng tải bài viết đó về để [lưu một bản sao](/vi/nori/saved-posts/) trên thiết bị của bạn. Bạn có thể tắt tính năng này trong phần cài đặt.
 
 ## Tôi có thể báo cáo lỗi hoặc đề xuất tính năng ở đâu?
 

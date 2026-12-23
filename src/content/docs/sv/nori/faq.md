@@ -17,6 +17,10 @@ Använd systemets vanliga delningsmeny:
 
 Ja. Gå till **Inställningar → Allmänt** och aktivera **Öppna länkar i standardwebbläsare**. När det är aktiverat skickas webbadressen omedelbart till telefonens standardwebbläsare så fort du trycker på ett bokmärke.
 
+## Varför kan jag inte se mina sparade sociala inlägg?
+
+Sparade inlägg visas bara när **Bokmärkesvy** är inställd på **Förhandsvisning** i **Inställningar → Utseende**. Om ett inlägg fortfarande visas som en vanlig länk kan du [spara det själv](/sv/nori/saved-posts/).
+
 ## Hur importerar jag mina bokmärken från webbläsare på datorn?
 
 Exportera dina befintliga bokmärken till en HTML-fil:
@@ -44,7 +48,7 @@ Nori Sync kopplar ihop dina mobilappar, skrivbordsappar och webbläsartillägg:
 
 ## Spårar webbläsartillägget min surfaktivitet?
 
-Nej. Nori övervakar inte din surfhistorik och läser inte webbsidornas innehåll. Tillägget tar endast emot webbadresser när du öppnar popup-rutan och klickar för att bokmärka den aktuella fliken.
+Nej. Nori övervakar inte din surfhistorik. Tillägget tar endast emot webbadresser när du öppnar popup-rutan och klickar för att bokmärka den aktuella fliken. Om du bokmärker ett socialt inlägg hämtar det även inlägget för att [spara en kopia](/sv/nori/saved-posts/) på din enhet. Du kan stänga av detta i inställningarna.
 
 ## Var kan jag rapportera problem eller föreslå nya funktioner?
 

@@ -31,6 +31,13 @@ sidebar:
 - **Karty podglądu**: Wizualne karty z grafikami okładek stron i fragmentami opisów.
 - **Gęstość układu**: Wybierz układ 1-kolumnowy lub 2-kolumnowy w zależności od rozmiaru ekranu i stylu czytania.
 
+## Zapisane wpisy z serwisów społecznościowych
+
+- **Kopie offline**: Zachowuj tekst i obrazy wpisów, które dodajesz do zakładek z serwisów Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok i X.
+- **Udostępnij jako obraz**: Zamień zapisany wpis lub dowolną zakładkę w obraz, który możesz udostępnić z aplikacji mobilnej.
+
+Informacje o wyświetlaniu zapisanych wpisów i zarządzaniu nimi znajdziesz na stronie [Zapisane wpisy z serwisów społecznościowych](/pl/nori/saved-posts/).
+
 ## Panel wyszukiwania i historia
 
 - **Szybkie wyszukiwanie**: Filtruj wszystkie zakładki według tytułu, adresu URL lub własnych tagów w czasie rzeczywistym.

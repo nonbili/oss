@@ -17,6 +17,10 @@ Standart sistem paylaşım menüsünü kullanın:
 
 Evet. **Ayarlar → Genel** bölümüne gidin ve **Bağlantıları varsayılan tarayıcıda aç** seçeneğini açın. Etkinleştirildiğinde herhangi bir yer imine dokunmak, URL'yi hemen telefonunuzun varsayılan tarayıcı uygulamasına aktaracaktır.
 
+## Kaydedilen sosyal gönderilerimi neden göremiyorum?
+
+Kaydedilen gönderiler yalnızca **Ayarlar → Görünüm** bölümünde **Yer imi görünümü** için **Önizleme** seçiliyken görünür. Bir gönderi hâlâ normal bir bağlantı olarak görünüyorsa [gönderiyi kendiniz kaydedin](/tr/nori/saved-posts/).
+
 ## Masaüstü tarayıcılarımdaki yer imlerimi nasıl içe aktarırım?
 
 Mevcut yer imlerinizi bir HTML dosyasına aktarın:
@@ -44,7 +48,7 @@ Nori Sync; mobil uygulamalarınızı, masaüstü uygulamalarınızı ve tarayıc
 
 ## Tarayıcı uzantısı tarama etkinliğimi izler mi?
 
-Hayır. Nori tarama geçmişinizi izlemez veya web sayfası içeriğini okumaz. Uzantı yalnızca açılır pencereyi açıp geçerli sekmeyi yer imlerine eklemek için tıkladığınızda URL'leri alır.
+Hayır. Nori tarama geçmişinizi izlemez. Uzantı yalnızca açılır pencereyi açıp geçerli sekmeyi yer imlerine eklemek için tıkladığınızda URL'leri alır. Bir sosyal gönderiyi yer imlerine eklerseniz cihazınıza [bir kopyasını kaydetmek](/tr/nori/saved-posts/) için o gönderiyi de getirir. Bunu ayarlardan kapatabilirsiniz.
 
 ## Sorunları nereden bildirebilirim veya özellik talep edebilirim?
 

@@ -31,6 +31,13 @@ sidebar:
 - **Cartões de prévia**: Cartões visuais ricos com imagens de capa e resumos descritivos dos sites.
 - **Densidade de layout**: Escolha entre layouts de 1 coluna ou 2 colunas para se adaptar ao tamanho da tela e ao seu estilo de leitura.
 
+## Posts sociais salvos
+
+- **Cópias offline**: Guarde o texto e as imagens dos posts que você adiciona aos favoritos do Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok e X.
+- **Compartilhar como imagem**: Transforme um post salvo ou qualquer favorito em uma imagem para compartilhar pelo app móvel.
+
+Consulte [Posts sociais salvos](/pt-br/nori/saved-posts/) para saber como visualizá-los e gerenciá-los.
+
 ## Painel de busca e histórico
 
 - **Busca rápida**: Filtre todos os seus favoritos por título, URL ou tags personalizadas em tempo real.

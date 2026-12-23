@@ -17,6 +17,10 @@ Użyj standardowego systemowego menu udostępniania:
 
 Tak. Przejdź do **Ustawienia → Ogólne** i włącz opcję **Otwieraj linki w domyślnej przeglądarce**. Po włączeniu dotknięcie dowolnej zakładki natychmiast przekaże adres URL do domyślnej aplikacji przeglądarki w telefonie.
 
+## Dlaczego nie widzę zapisanych wpisów z serwisów społecznościowych?
+
+Zapisane wpisy są widoczne tylko wtedy, gdy opcja **Widok zakładek** w sekcji **Ustawienia → Wygląd** jest ustawiona na **Podgląd**. Jeśli wpis nadal wygląda jak zwykły link, [zapisz go samodzielnie](/pl/nori/saved-posts/).
+
 ## Jak zaimportować zakładki z przeglądarek na komputerze?
 
 Wyeksportuj istniejące zakładki do pliku HTML:
@@ -44,7 +48,7 @@ Nori Sync łączy Twoje aplikacje mobilne, aplikacje desktopowe i rozszerzenia p
 
 ## Czy rozszerzenie przeglądarki śledzi moją aktywność w sieci?
 
-Nie. Nori nie monitoruje historii przeglądania ani nie odczytuje zawartości stron internetowych. Rozszerzenie otrzymuje adresy URL tylko wtedy, gdy otworzysz wyskakujące okno i klikniesz przycisk zapisania bieżącej karty.
+Nie. Nori nie monitoruje historii przeglądania. Rozszerzenie otrzymuje adresy URL tylko wtedy, gdy otworzysz wyskakujące okno i klikniesz przycisk zapisania bieżącej karty. Jeśli dodasz do zakładek wpis z serwisu społecznościowego, rozszerzenie pobierze też ten wpis, aby [zapisać kopię](/pl/nori/saved-posts/) na Twoim urządzeniu. Możesz to wyłączyć w ustawieniach.
 
 ## Gdzie mogę zgłosić problem lub zaproponować nową funkcję?
 

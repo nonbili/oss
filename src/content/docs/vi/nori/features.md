@@ -31,6 +31,13 @@ sidebar:
 - **Thẻ xem trước**: Thẻ trực quan phong phú có ảnh bìa trang web và đoạn mô tả ngắn.
 - **Mật độ bố cục**: Chọn giữa bố cục 1 cột và 2 cột để phù hợp với kích thước màn hình và phong cách đọc của bạn.
 
+## Bài viết mạng xã hội đã lưu
+
+- **Bản sao ngoại tuyến**: Giữ lại văn bản và hình ảnh của các bài viết bạn đánh dấu từ Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok và X.
+- **Chia sẻ dưới dạng ảnh**: Biến một bài viết đã lưu hoặc bất kỳ dấu trang nào thành hình ảnh để chia sẻ từ ứng dụng di động.
+
+Xem [Bài viết mạng xã hội đã lưu](/vi/nori/saved-posts/) để biết cách xem và quản lý chúng.
+
 ## Ngăn tìm kiếm và lịch sử
 
 - **Tìm kiếm nhanh**: Lọc trên tất cả dấu trang theo tiêu đề, URL hoặc thẻ tùy chỉnh theo thời gian thực.

@@ -31,6 +31,13 @@ sidebar:
 - **Voorbeeldkaarten**: Rijke visuele kaarten met omslagafbeeldingen van websites en beschrijvingsfragmenten.
 - **Indelingsdichtheid**: Kies tussen indelingen met 1 kolom en 2 kolommen die passen bij je schermgrootte en leesstijl.
 
+## Opgeslagen socialmediaberichten
+
+- **Offline kopieën**: Bewaar de tekst en afbeeldingen van berichten van Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok en X die je als bladwijzer opslaat.
+- **Delen als afbeelding**: Maak van een opgeslagen bericht of een andere bladwijzer een afbeelding die je vanuit de mobiele app kunt delen.
+
+Lees bij [Opgeslagen socialmediaberichten](/nl/nori/saved-posts/) hoe je ze bekijkt en beheert.
+
 ## Zoeklade en geschiedenis
 
 - **Snel zoeken**: Filter in realtime door alle bladwijzers op titel, URL of aangepaste tags.

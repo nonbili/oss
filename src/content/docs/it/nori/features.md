@@ -31,6 +31,13 @@ sidebar:
 - **Schede di anteprima**: Schede visive arricchite con immagini di copertina dei siti web ed estratti di testo descrittivi.
 - **Densità del layout**: Scegli tra una disposizione a 1 colonna o a 2 colonne in base alle dimensioni dello schermo e alle preferenze di lettura.
 
+## Post social salvati
+
+- **Copie offline**: Conserva il testo e le immagini dei post che aggiungi ai segnalibri da Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok e X.
+- **Condividi come immagine**: Trasforma un post salvato o qualsiasi segnalibro in un'immagine da condividere dall'app mobile.
+
+Consulta [Post social salvati](/it/nori/saved-posts/) per sapere come visualizzarli e gestirli.
+
 ## Pannello di ricerca e cronologia
 
 - **Ricerca rapida**: Filtra tutti i segnalibri per titolo, URL o tag personalizzati in tempo reale.

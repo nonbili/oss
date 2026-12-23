@@ -17,6 +17,10 @@ Utiliza el menú compartir habitual del sistema:
 
 Sí. Ve a **Ajustes → General** y activa **Abrir enlaces en el navegador predeterminado**. Al activar esta opción, al pulsar cualquier marcador se enviará la URL de inmediato a la aplicación de navegador predeterminada de tu teléfono.
 
+## ¿Por qué no veo mis publicaciones sociales guardadas?
+
+Las publicaciones guardadas solo aparecen cuando **Vista de marcadores** está configurada como **Vista previa** en **Ajustes → Apariencia**. Si una publicación sigue apareciendo como un enlace normal, [guárdala manualmente](/es/nori/saved-posts/).
+
 ## ¿Cómo importo mis marcadores desde navegadores de escritorio?
 
 Exporta tus marcadores existentes a un archivo HTML:
@@ -44,7 +48,7 @@ Nori Sync conecta tus aplicaciones móviles, de escritorio y extensiones de nave
 
 ## ¿La extensión de navegador recopila mi actividad de navegación?
 
-No. Nori no supervisa tu historial ni lee el contenido de las páginas que visitas. La extensión únicamente recibe las URL de las pestañas cuando abres la ventana emergente y decides guardarlas expresamente.
+No. Nori no supervisa tu historial de navegación. La extensión únicamente recibe las URL de las pestañas cuando abres la ventana emergente y decides guardarlas expresamente. Si añades a marcadores una publicación de una red social, también la descarga para [guardar una copia](/es/nori/saved-posts/) en tu dispositivo. Puedes desactivarlo en los ajustes.
 
 ## ¿Dónde puedo informar de errores o solicitar nuevas funciones?
 

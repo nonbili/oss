@@ -31,6 +31,13 @@ sidebar:
 - **Förhandsvisningskort**: Visuella kort med webbplatsens omslagsbilder och utdrag ur beskrivningar.
 - **Layouttäthet**: Välj mellan 1 kolumn och 2 kolumner för att matcha din skärmstorlek och lässtil.
 
+## Sparade sociala inlägg
+
+- **Offlinekopior**: Behåll text och bilder från inlägg som du bokmärker från Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok och X.
+- **Dela som bild**: Gör om ett sparat inlägg eller valfritt bokmärke till en bild som du kan dela från mobilappen.
+
+Läs mer om hur du visar och hanterar dem i [Sparade sociala inlägg](/sv/nori/saved-posts/).
+
 ## Sökpanel och historik
 
 - **Snabbsökning**: Filtrera bland alla bokmärken efter titel, webbadress eller egna taggar i realtid.

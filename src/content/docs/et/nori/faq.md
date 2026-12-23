@@ -17,6 +17,10 @@ Kasuta tavalist süsteemi jagamismenüüd:
 
 Jah. Ava **Settings → General** ja lülita sisse **Open links in default browser**. Kui see on lubatud, annab mis tahes järjehoidja puudutamine URL-i kohe üle sinu telefoni vaikebrauseri rakendusele.
 
+## Miks ma ei näe oma salvestatud sotsiaalmeedia postitusi?
+
+Salvestatud postitused kuvatakse ainult siis, kui jaotises **Seaded → Välimus** on valiku **Järjehoidjate vaade** väärtuseks määratud **Eelvaade**. Kui postitus on endiselt näha tavalise lingina, [salvesta see ise](/et/nori/saved-posts/).
+
 ## Kuidas importida järjehoidjaid töölauabrauseritest?
 
 Ekspordi oma olemasolevad järjehoidjad HTML-faili:
@@ -44,7 +48,7 @@ Nori Sync ühendab sinu mobiilirakendused, töölauarakendused ja brauserilaiend
 
 ## Kas brauserilaiendus jälgib minu sirvimistegevust?
 
-Ei. Nori ei jälgi sinu sirvimisajalugu ega loe veebilehtede sisu. Laiendus saab URL-e ainult siis, kui avad hüpikakna ja klõpsad aktiivse vahekaardi järjehoidjasse lisamiseks.
+Ei. Nori ei jälgi sinu sirvimisajalugu. Laiendus saab URL-e ainult siis, kui avad hüpikakna ja klõpsad aktiivse vahekaardi järjehoidjasse lisamiseks. Kui lisad järjehoidjatesse sotsiaalmeedia postituse, laadib laiendus ka selle postituse, et [salvestada koopia](/et/nori/saved-posts/) sinu seadmesse. Saad selle seadetes välja lülitada.
 
 ## Kuhu peaksin teatama vigadest või küsima funktsioone?
 

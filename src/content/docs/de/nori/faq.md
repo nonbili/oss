@@ -17,6 +17,10 @@ Nutzen Sie das standardmäßige Freigabemenü des Systems:
 
 Ja. Gehen Sie zu **Einstellungen → Allgemein** und aktivieren Sie **Links im Standardbrowser öffnen**. Wenn diese Option aktiviert ist, übergibt das Antippen eines Lesezeichens die URL sofort an die Standard-Browser-App Ihres Telefons.
 
+## Warum sehe ich meine gespeicherten Social-Media-Beiträge nicht?
+
+Gespeicherte Beiträge erscheinen nur, wenn **Lesezeichenansicht** unter **Einstellungen → Darstellung** auf **Vorschau** gesetzt ist. Wird ein Beitrag weiterhin als normaler Link angezeigt, [speichern Sie ihn selbst](/de/nori/saved-posts/).
+
 ## Wie importiere ich meine Lesezeichen aus Desktop-Browsern?
 
 Exportieren Sie Ihre vorhandenen Lesezeichen in eine HTML-Datei:
@@ -44,7 +48,7 @@ Nori Sync verbindet Ihre mobilen Apps, Desktop-Apps und Browser-Erweiterungen:
 
 ## Verfolgt die Browser-Erweiterung meine Surfaktivitäten?
 
-Nein. Nori überwacht weder Ihren Browserverlauf noch liest es Inhalte von Webseiten aus. Die Erweiterung erhält nur dann URLs, wenn Sie das Popup öffnen und aktiv anklicken, um den aktuellen Tab als Lesezeichen zu speichern.
+Nein. Nori überwacht Ihren Browserverlauf nicht. Die Erweiterung erhält nur dann URLs, wenn Sie das Popup öffnen und aktiv anklicken, um den aktuellen Tab als Lesezeichen zu speichern. Wenn Sie einen Social-Media-Beitrag als Lesezeichen speichern, ruft sie außerdem diesen Beitrag ab, um [eine Kopie](/de/nori/saved-posts/) auf Ihrem Gerät zu speichern. Sie können dies in den Einstellungen deaktivieren.
 
 ## Wo kann ich Fehler melden oder Funktionen anfragen?
 

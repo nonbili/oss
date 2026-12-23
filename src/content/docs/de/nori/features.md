@@ -31,6 +31,13 @@ sidebar:
 - **Vorschaukarten**: Visuelle Karten mit Website-Vorschaubildern und Beschreibungstexten.
 - **Layout-Dichte**: Wählen Sie zwischen 1-spaltigen und 2-spaltigen Layouts passend zu Ihrer Bildschirmgröße und Lesegewohnheit.
 
+## Gespeicherte Social-Media-Beiträge
+
+- **Offline-Kopien**: Behalten Sie Text und Bilder von Beiträgen, die Sie von Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok und X als Lesezeichen speichern.
+- **Als Bild teilen**: Verwandeln Sie einen gespeicherten Beitrag oder ein beliebiges Lesezeichen in ein Bild, das Sie aus der mobilen App teilen können.
+
+Wie Sie die Beiträge ansehen und verwalten, erfahren Sie unter [Gespeicherte Social-Media-Beiträge](/de/nori/saved-posts/).
+
 ## Suchleiste und Verlauf
 
 - **Schnellsuche**: Durchsuchen Sie alle Lesezeichen nach Titel, URL oder benutzerdefinierten Tags in Echtzeit.

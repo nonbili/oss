@@ -31,6 +31,13 @@ sidebar:
 - **Cartões de pré-visualização**: Cartões visuais completos com imagens de capa dos sites e excertos de descrição.
 - **Densidade da disposição**: Escolha entre disposições de 1 coluna e 2 colunas para corresponder ao tamanho do seu ecrã e estilo de leitura.
 
+## Publicações sociais guardadas
+
+- **Cópias offline**: Conserve o texto e as imagens das publicações que adicionar aos marcadores a partir do Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok e X.
+- **Partilhar como imagem**: Transforme uma publicação guardada ou qualquer marcador numa imagem que pode partilhar a partir da aplicação móvel.
+
+Consulte [Publicações sociais guardadas](/pt/nori/saved-posts/) para saber como as ver e gerir.
+
 ## Gaveta de pesquisa e histórico
 
 - **Pesquisa rápida**: Filtre todos os marcadores por título, URL ou etiquetas personalizadas em tempo real.

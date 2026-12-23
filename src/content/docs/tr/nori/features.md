@@ -31,6 +31,13 @@ sidebar:
 - **Önizleme kartları**: Web sitesi kapak görselleri ve açıklama pasajları içeren zengin görsel kartlar.
 - **Düzen yoğunluğu**: Ekran boyutunuza ve okuma tarzınıza uygun olarak 1 sütunlu ve 2 sütunlu düzenler arasında seçim yapın.
 
+## Kaydedilen Sosyal Gönderiler
+
+- **Çevrimdışı kopyalar**: Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok ve X'ten yer imlerine eklediğiniz gönderilerin metnini ve görsellerini saklayın.
+- **Görsel olarak paylaş**: Kaydedilen bir gönderiyi veya herhangi bir yer imini, mobil uygulamadan paylaşabileceğiniz bir görsele dönüştürün.
+
+Bunları nasıl görüntüleyip yöneteceğinizi öğrenmek için [Kaydedilen Sosyal Gönderiler](/tr/nori/saved-posts/) sayfasına bakın.
+
 ## Arama Paneli ve Geçmiş
 
 - **Hızlı arama**: Tüm yer imlerini başlığa, URL'ye veya özel etiketlere göre gerçek zamanlı filtreleyin.

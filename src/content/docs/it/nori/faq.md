@@ -17,6 +17,10 @@ Usa il menu di condivisione standard del sistema:
 
 Sì. Vai su **Impostazioni → Generale** e attiva **Apri i link nel browser predefinito**. Quando l'opzione è abilitata, toccando un segnalibro l'URL verrà immediatamente aperto nell'app del browser predefinito del telefono.
 
+## Perché non vedo i miei post social salvati?
+
+I post salvati compaiono solo quando **Vista segnalibri** è impostata su **Anteprima** in **Impostazioni → Aspetto**. Se un post appare ancora come un normale link, [salvalo manualmente](/it/nori/saved-posts/).
+
 ## Come posso importare i miei segnalibri dai browser desktop?
 
 Esporta i segnalibri esistenti in un file HTML:
@@ -44,7 +48,7 @@ Nori Sync collega le tue app mobili, app desktop ed estensioni del browser:
 
 ## L'estensione per browser traccia la mia attività di navigazione?
 
-No. Nori non monitora la cronologia né legge il contenuto delle pagine web. L'estensione riceve gli URL solo quando apri la finestra popup e confermi di voler salvare la scheda aperta.
+No. Nori non monitora la cronologia di navigazione. L'estensione riceve gli URL solo quando apri la finestra popup e confermi di voler salvare la scheda aperta. Se aggiungi ai segnalibri un post social, l'estensione scarica anche quel post per [salvarne una copia](/it/nori/saved-posts/) sul tuo dispositivo. Puoi disattivare questa funzione nelle impostazioni.
 
 ## Dove posso segnalare problemi o suggerire nuove funzionalità?
 

@@ -31,6 +31,13 @@ sidebar:
 - **Kartu pratinjau**: Kartu visual kaya informasi yang menampilkan gambar sampul situs dan ringkasan deskripsi.
 - **Kepadatan tata letak**: Pilih antara tata letak 1 kolom dan kisi 2 kolom sesuai ukuran layar dan preferensi membaca Anda.
 
+## Postingan Sosial Tersimpan
+
+- **Salinan offline**: Simpan teks dan gambar dari postingan yang Anda markahi di Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok, dan X.
+- **Bagikan sebagai gambar**: Ubah postingan tersimpan atau markah apa pun menjadi gambar yang bisa Anda bagikan dari aplikasi seluler.
+
+Lihat [Postingan Sosial Tersimpan](/id/nori/saved-posts/) untuk cara melihat dan mengelolanya.
+
 ## Panel Pencarian dan Riwayat
 
 - **Pencarian cepat**: Filter semua markah secara real-time berdasarkan judul, URL, atau tag kustom.

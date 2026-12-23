@@ -17,6 +17,10 @@ Gebruik het standaard deelmenu van het systeem:
 
 Ja. Ga naar **Settings → General** en schakel **Open links in default browser** in. Wanneer dit is ingeschakeld, geeft het tikken op een bladwijzer de URL direct door aan de standaardbrowser-app van je telefoon.
 
+## Waarom zie ik mijn opgeslagen socialmediaberichten niet?
+
+Opgeslagen berichten verschijnen alleen als **Bookmark view** op **Preview** staat in **Settings → Appearance**. Zie je een bericht nog steeds als gewone link, [sla het dan zelf op](/nl/nori/saved-posts/).
+
 ## Hoe importeer ik mijn bladwijzers uit desktopbrowsers?
 
 Exporteer je bestaande bladwijzers naar een HTML-bestand:
@@ -44,7 +48,7 @@ Nori Sync verbindt je mobiele apps, desktop-apps en browserextensies:
 
 ## Volgt de browserextensie mijn browse-activiteit?
 
-Nee. Nori houdt je browsegeschiedenis niet bij en leest geen inhoud van webpagina's. De extensie ontvangt alleen URL's wanneer je de pop-up opent en klikt om het huidige tabblad als bladwijzer op te slaan.
+Nee. Nori houdt je browsegeschiedenis niet bij. De extensie ontvangt alleen URL's wanneer je de pop-up opent en klikt om het huidige tabblad als bladwijzer op te slaan. Als je een socialmediabericht als bladwijzer opslaat, haalt de extensie ook dat bericht op om [een kopie op te slaan](/nl/nori/saved-posts/) op je apparaat. Je kunt dit uitschakelen in de instellingen.
 
 ## Waar kan ik problemen melden of functies aanvragen?
 

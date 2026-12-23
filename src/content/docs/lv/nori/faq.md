@@ -17,6 +17,10 @@ Izmantojiet standarta sistēmas kopīgošanas izvēlni:
 
 Jā. Dodieties uz **Iestatījumi → Vispārīgi** un ieslēdziet **Atvērt saites noklusējuma pārlūkā**. Kad tas ir iespējots, pieskaroties jebkurai grāmatzīmei, URL nekavējoties tiks nodots tālruņa noklusējuma pārlūka lietotnei.
 
+## Kāpēc es neredzu savas saglabātās sociālo tīklu ziņas?
+
+Saglabātās ziņas ir redzamas tikai tad, ja sadaļā **Iestatījumi → Izskats** opcijai **Grāmatzīmju skats** ir izvēlēts **Priekšskatījums**. Ja ziņa joprojām tiek rādīta kā parasta saite, [saglabājiet to pats](/lv/nori/saved-posts/).
+
 ## Kā importēt grāmatzīmes no datora pārlūkiem?
 
 Eksportējiet esošās grāmatzīmes uz HTML failu:
@@ -44,7 +48,7 @@ Nori Sync savieno jūsu mobilās lietotnes, datora lietotnes un pārlūka papla�
 
 ## Vai pārlūka paplašinājums izseko manu pārlūkošanas darbību?
 
-Nē. Nori neuzrauga jūsu pārlūkošanas vēsturi un nelasa tīmekļa lapu saturu. Paplašinājums saņem URL tikai tad, kad atverat uznirstošo logu un noklikšķināt, lai pievienotu pašreizējo cilni grāmatzīmēm.
+Nē. Nori neuzrauga jūsu pārlūkošanas vēsturi. Paplašinājums saņem URL tikai tad, kad atverat uznirstošo logu un noklikšķināt, lai pievienotu pašreizējo cilni grāmatzīmēm. Ja pievienojat grāmatzīmēm sociālā tīkla ziņu, tas arī ielādē šo ziņu, lai [saglabātu kopiju](/lv/nori/saved-posts/) jūsu ierīcē. To varat izslēgt iestatījumos.
 
 ## Kur varu ziņot par problēmām vai pieprasīt funkcijas?
 

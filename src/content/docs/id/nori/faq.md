@@ -17,6 +17,10 @@ Gunakan menu berbagi sistem standar:
 
 Bisa. Buka **Pengaturan → Umum** dan aktifkan **Buka tautan di browser bawaan**. Saat aktif, mengetuk markah apa pun akan langsung meneruskan URL ke aplikasi browser default ponsel Anda.
 
+## Mengapa saya tidak bisa melihat postingan sosial yang tersimpan?
+
+Postingan tersimpan hanya muncul jika **Tampilan markah** diatur ke **Pratinjau** di **Pengaturan → Tampilan**. Jika sebuah postingan masih tampil sebagai tautan biasa, [simpan sendiri](/id/nori/saved-posts/).
+
 ## Bagaimana cara mengimpor markah dari browser desktop?
 
 Ekspor markah yang ada ke file HTML:
@@ -44,7 +48,7 @@ Nori Sync menghubungkan aplikasi seluler, aplikasi desktop, dan ekstensi browser
 
 ## Apakah ekstensi browser melacak aktivitas penjelajahan saya?
 
-Tidak. Nori tidak memantau riwayat penjelajahan Anda atau membaca konten halaman web. Ekstensi hanya menerima URL ketika Anda membuka popup dan mengklik untuk menyimpan tab saat ini.
+Tidak. Nori tidak memantau riwayat penjelajahan Anda. Ekstensi hanya menerima URL ketika Anda membuka popup dan mengklik untuk menyimpan tab saat ini. Jika Anda memarkahi postingan sosial, ekstensi juga mengambil postingan tersebut untuk [menyimpan salinannya](/id/nori/saved-posts/) di perangkat Anda. Anda dapat menonaktifkannya di pengaturan.
 
 ## Di mana saya dapat melaporkan masalah atau meminta fitur baru?
 

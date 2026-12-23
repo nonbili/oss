@@ -31,6 +31,13 @@ sidebar:
 - **Priekšskatījuma kartītes**: bagātīgas vizuālas kartītes ar vietņu vāka attēliem un apraksta fragmentiem.
 - **Izkārtojuma blīvums**: izvēlieties starp 1 kolonnas un 2 kolonnu izkārtojumiem, lai tie atbilstu jūsu ekrāna izmēram un lasīšanas stilam.
 
+## Saglabātās sociālo tīklu ziņas
+
+- **Bezsaistes kopijas**: saglabājiet tekstu un attēlus no Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok un X ziņām, ko pievienojat grāmatzīmēm.
+- **Kopīgošana kā attēlu**: pārvērtiet saglabātu ziņu vai jebkuru grāmatzīmi attēlā, ko varat kopīgot no mobilās lietotnes.
+
+Par to skatīšanu un pārvaldību lasiet sadaļā [Saglabātās sociālo tīklu ziņas](/lv/nori/saved-posts/).
+
 ## Meklēšanas atvilktne un vēsture
 
 - **Ātrā meklēšana**: filtrējiet visas grāmatzīmes pēc nosaukuma, URL vai pielāgotām birkām reāllaikā.

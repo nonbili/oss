@@ -17,6 +17,10 @@ Use o menu padrão de compartilhamento do sistema:
 
 Sim. Acesse **Configurações → Geral** e ative **Abrir links no navegador padrão**. Quando ativado, tocar em qualquer favorito enviará a URL imediatamente para o navegador padrão do seu telefone.
 
+## Por que não consigo ver meus posts sociais salvos?
+
+Os posts salvos só aparecem quando **Visualização dos favoritos** está definida como **Prévia** em **Configurações → Aparência**. Se um post ainda aparecer como um link comum, [salve-o manualmente](/pt-br/nori/saved-posts/).
+
 ## Como importo meus favoritos dos navegadores de computador?
 
 Exporte seus favoritos atuais para um arquivo HTML:
@@ -44,7 +48,7 @@ O Nori Sync conecta seus apps móveis, programas de desktop e extensões de nave
 
 ## A extensão de navegador monitora minha atividade de navegação?
 
-Não. O Nori não monitora seu histórico de navegação nem lê o conteúdo das páginas acessadas. A extensão só recebe URLs quando você abre a janela popup e clica para salvar a aba atual como favorito.
+Não. O Nori não monitora seu histórico de navegação. A extensão só recebe URLs quando você abre a janela popup e clica para salvar a aba atual como favorito. Se você adicionar um post social aos favoritos, ela também busca esse post para [salvar uma cópia](/pt-br/nori/saved-posts/) no seu dispositivo. Você pode desativar isso nas configurações.
 
 ## Onde posso relatar problemas ou solicitar novos recursos?
 

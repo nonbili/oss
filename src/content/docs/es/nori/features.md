@@ -31,6 +31,13 @@ sidebar:
 - **Tarjetas de vista previa**: Tarjetas visuales con imágenes de portada y resúmenes descriptivos de cada sitio.
 - **Densidad de diseño**: Elige entre distribuciones de 1 columna o 2 columnas según el tamaño de tu pantalla y preferencia de lectura.
 
+## Publicaciones sociales guardadas
+
+- **Copias sin conexión**: Conserva el texto y las imágenes de las publicaciones de Bluesky, Facebook, Instagram, Mastodon, Reddit, Threads, TikTok y X que añades a marcadores.
+- **Compartir como imagen**: Convierte una publicación guardada o cualquier marcador en una imagen que puedes compartir desde la aplicación móvil.
+
+Consulta [Publicaciones sociales guardadas](/es/nori/saved-posts/) para saber cómo verlas y gestionarlas.
+
 ## Panel de búsqueda e historial
 
 - **Búsqueda rápida**: Filtra todos tus marcadores por título, URL o etiquetas personalizadas en tiempo real.
