@@ -15,6 +15,8 @@ The site is built with Astro and Starlight.
   RSS feeds are generated from this folder by `src/pages/[...locale]/blog/`.
 - `src/i18n/locales/<locale>.json` – strings for the home page, header, and blog chrome.
 - `src/components/` – home page, footer, and Starlight overrides (header, page title).
+- `src/routeData.ts` – adds product names to page titles and share images (`public/og/`) to every page.
+  Regenerate the images with `node scripts/og-images.mjs`.
 - `src/styles/` – `theme.css` (Starlight tokens), `site.css` (home and blog), `docs.css` (docs widgets).
 
 ## Writing a blog post

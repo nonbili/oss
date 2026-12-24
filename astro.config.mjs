@@ -30,6 +30,7 @@ export default defineConfig({
 			logo: { src: './src/assets/nonbili.png', alt: '' },
 			customCss: ['./src/styles/theme.css', './src/styles/docs.css', './src/styles/site.css'],
 			favicon: '/favicon.png',
+			routeMiddleware: './src/routeData.ts',
 			head: [
 				{
 					tag: 'script',
