@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Översikt över Nori och dess modell för bokmärkeshantering och startverktyg.
+description: "Ordna bokmärken i listor, spara länkar från vilken app som helst och behåll inlägg från sociala medier för läsning offline. För Android, iOS, dator, Chrome och Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Bokmärkeshanterare och startverktyg med öppen källkod | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori-logotyp" />

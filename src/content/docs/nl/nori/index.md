@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Overzicht van Nori en het model voor bladwijzerbeheer en launcher.
+description: "Orden bladwijzers in lijsten, bewaar links vanuit elke app en bewaar socialemediaberichten om offline te lezen. Voor Android, iOS, desktop, Chrome en Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Opensource-bladwijzerbeheerder en launcher | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori-logo" />

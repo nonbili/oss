@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Pārskats par Nori un tās grāmatzīmju pārvaldības un palaidēja modeli.
+description: "Kārtojiet grāmatzīmes sarakstos, saglabājiet saites no jebkuras lietotnes un glabājiet sociālo tīklu ierakstus lasīšanai bezsaistē. Android, iOS, datoram, Chrome un Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Atvērtā pirmkoda grāmatzīmju pārvaldnieks un palaidējs | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logotips" />

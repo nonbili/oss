@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Översikt över Nora och dess sociala webbläsarmodell.
+description: "Använd X, Instagram, Facebook, Reddit med flera utan annonser. Nora håller flera konton åtskilda och sparar media, på Android, iOS och dator."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Annonsfri webbläsare för sociala medier | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

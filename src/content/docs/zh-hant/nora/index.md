@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora 概覽及其社群瀏覽模式。
+description: "無廣告瀏覽 X、Instagram、Facebook、Reddit 等社群網站。Nora 可分開管理多個帳號並儲存媒體，適用於 Android、iOS 與桌面。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora：無廣告的社群媒體瀏覽器 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora 標誌" />

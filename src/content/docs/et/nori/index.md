@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Nori ning selle järjehoidjate halduse ja käivitaja mudeli ülevaade.
+description: "Korralda järjehoidjad loenditesse, salvesta linke igast rakendusest ja hoia sotsiaalmeedia postitusi võrguühenduseta lugemiseks. Androidile, iOS-ile, töölauale, Chrome'ile ja Firefoxile."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Avatud lähtekoodiga järjehoidjate haldur ja käivitaja | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logo" />

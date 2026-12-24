@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Przegląd NouTube i cel jego powstania.
+description: "Korzystaj z YouTube i YouTube Music bez reklam. NouTube dodaje odtwarzanie w tle, pobieranie i bibliotekę bez konta, na Androidzie, iOS i komputerze."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Aplikacja do YouTube i YouTube Music bez reklam | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

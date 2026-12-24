@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Presentation de NouTube
+description: "Profitez de YouTube et YouTube Music sans publicité. NouTube ajoute la lecture en arrière-plan, les téléchargements et une bibliothèque sans compte, sur Android, iOS et ordinateur."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube : Application YouTube et YouTube Music sans publicité | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Nori の概要とブックマーク管理およびランチャーの仕組み。
+description: "ブックマークをリストで整理し、どのアプリからでもリンクを保存できます。SNS の投稿を保存してオフラインで読むことも可能。Android、iOS、デスクトップ、Chrome、Firefox に対応。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori：オープンソースのブックマークマネージャー兼ランチャー | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logo" />

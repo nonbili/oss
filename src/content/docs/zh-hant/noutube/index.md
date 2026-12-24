@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube 概覽及其設計初衷。
+description: "無廣告觀看 YouTube、收聽 YouTube Music。NouTube 支援背景播放、下載，以及無需帳號的媒體庫，適用於 Android、iOS 與桌面。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube：無廣告的 YouTube 與 YouTube Music 應用程式 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Ikhtisar Nori dan model pengelolaan serta peluncur markah.
+description: "Atur markah ke dalam daftar, simpan tautan dari aplikasi apa pun, dan simpan postingan media sosial untuk dibaca offline. Untuk Android, iOS, desktop, Chrome, dan Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Pengelola dan Peluncur Markah Sumber Terbuka | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Logo Nori" />

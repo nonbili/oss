@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube'a genel bakış ve ne için inşa edildiği.
+description: "YouTube ve YouTube Music'i reklamsız kullanın. NouTube; arka planda oynatma, indirme ve hesap gerektirmeyen bir kitaplık sunar. Android, iOS ve masaüstünde."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Reklamsız YouTube ve YouTube Music Uygulaması | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

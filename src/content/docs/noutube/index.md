@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Overview of NouTube and what it is built to do.
+description: "Watch YouTube and YouTube Music without ads. NouTube adds background playback, downloads, and a library that needs no account, on Android, iOS, and desktop."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Ad-Free YouTube and YouTube Music App | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

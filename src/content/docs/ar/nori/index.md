@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: نظرة عامة على Nori ونموذج إدارة الإشارات المرجعية والمشغل.
+description: "نظّم الإشارات المرجعية في قوائم، واحفظ الروابط من أي تطبيق، واحتفظ بالمنشورات الاجتماعية لقراءتها بدون اتصال. لأنظمة Android و iOS وسطح المكتب و Chrome و Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: مدير ومشغل إشارات مرجعية مفتوح المصدر | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="شعار Nori" />

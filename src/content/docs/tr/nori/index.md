@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Nori'ye genel bakış, yer imi yönetimi ve başlatıcı modeli.
+description: "Yer imlerini listeler halinde düzenleyin, her uygulamadan bağlantı kaydedin ve sosyal medya gönderilerini çevrimdışı okumak için saklayın. Android, iOS, masaüstü, Chrome ve Firefox için."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Açık Kaynaklı Yer İmi Yöneticisi ve Başlatıcı | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logosu" />

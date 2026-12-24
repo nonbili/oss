@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube 概览
+description: "无广告观看 YouTube、收听 YouTube Music。NouTube 支持后台播放、下载和无需账号的本地库，适用于 Android、iOS 和桌面端。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube：无广告的 YouTube 和 YouTube Music 应用 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

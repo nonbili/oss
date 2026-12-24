@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Обзор NouTube и того, для чего он создан.
+description: "Смотрите YouTube и слушайте YouTube Music без рекламы. В NouTube есть фоновое воспроизведение, загрузки и библиотека без аккаунта. Для Android, iOS и компьютера."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: YouTube и YouTube Music без рекламы | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

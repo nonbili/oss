@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora'ya genel bakış ve sosyal tarama modeli.
+description: "X, Instagram, Facebook, Reddit ve daha fazlasında reklamsız gezinin. Nora birden fazla hesabı ayrı tutar ve medyayı kaydeder. Android, iOS ve masaüstünde."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Reklamsız Sosyal Medya Tarayıcısı | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

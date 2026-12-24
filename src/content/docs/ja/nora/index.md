@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora の概要と、ソーシャルサイトを閲覧する仕組み。
+description: "X、Instagram、Facebook、Reddit などを広告なしで閲覧できます。複数アカウントを分けて使え、メディアの保存にも対応。Android、iOS、デスクトップで使えます。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora：広告なしの SNS ブラウザ | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora のロゴ" />

@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Visão geral do Nora e do seu modelo de navegação social.
+description: "Navegue no X, Instagram, Facebook, Reddit e outros sem anúncios. O Nora mantém várias contas separadas e guarda multimédia, no Android, iOS e computador."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Navegador de redes sociais sem anúncios | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logótipo do Nora" />

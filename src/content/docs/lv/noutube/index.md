@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Pārskats par NouTube un to, kam tā ir izstrādāta.
+description: "Skatieties YouTube un klausieties YouTube Music bez reklāmām. NouTube piedāvā atskaņošanu fonā, lejupielādes un bibliotēku bez konta Android, iOS un datorā."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: YouTube un YouTube Music lietotne bez reklāmām | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logotips" />

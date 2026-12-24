@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora 개요 및 소셜 브라우징 모델.
+description: "X, Instagram, Facebook, Reddit 등을 광고 없이 둘러보세요. Nora는 여러 계정을 분리하고 미디어를 저장합니다. Android, iOS, 데스크톱을 지원합니다."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: 광고 없는 소셜 미디어 브라우저 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora 로고" />

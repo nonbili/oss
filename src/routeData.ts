@@ -27,6 +27,11 @@ export const onRequest = defineRouteMiddleware((context) => {
 		}
 	}
 
+	// Pages that set their own <title> in frontmatter use it for shared links too.
+	const custom = entry.data.head.find((tag) => tag.tag === 'title')?.content;
+	const ogTitle = head.find((tag) => tag.attrs?.property === 'og:title');
+	if (custom && ogTitle?.attrs) ogTitle.attrs.content = custom.replace(` | ${siteTitle}`, '');
+
 	const image = new URL(`/og/${name ? product : 'default'}.png`, context.site).href;
 	const meta = (property: string, content: string) =>
 		head.push({ tag: 'meta', attrs: { property, content } });

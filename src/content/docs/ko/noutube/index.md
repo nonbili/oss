@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube 개요 및 제작 목적.
+description: "YouTube와 YouTube Music을 광고 없이 즐기세요. NouTube는 백그라운드 재생, 다운로드, 계정이 필요 없는 라이브러리를 Android, iOS, 데스크톱에서 제공합니다."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: 광고 없는 YouTube 및 YouTube Music 앱 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube 로고" />

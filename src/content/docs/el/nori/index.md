@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Επισκόπηση του Nori, της διαχείρισης σελιδοδεικτών και του μοντέλου εκκίνησης.
+description: "Οργανώστε σελιδοδείκτες σε λίστες, αποθηκεύστε συνδέσμους από κάθε εφαρμογή και κρατήστε αναρτήσεις για ανάγνωση εκτός σύνδεσης. Για Android, iOS, υπολογιστή, Chrome και Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Διαχείριση και εκκίνηση σελιδοδεικτών ανοιχτού κώδικα | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Λογότυπο Nori" />

@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Overzicht van Nora en het model voor sociaal browsen.
+description: "Bekijk X, Instagram, Facebook, Reddit en meer zonder reclame. Nora houdt meerdere accounts gescheiden en slaat media op, op Android, iOS en desktop."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Reclamevrije browser voor sociale media | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora-logo" />

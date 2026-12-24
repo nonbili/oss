@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Pārskats par Nora un tās sociālo tīklu pārlūkošanas modeli.
+description: "Pārlūkojiet X, Instagram, Facebook, Reddit un citus tīklus bez reklāmām. Nora nodala vairākus kontus un saglabā multividi Android, iOS un datorā."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Sociālo tīklu pārlūks bez reklāmām | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logotips" />

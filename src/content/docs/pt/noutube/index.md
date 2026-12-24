@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Visão geral do NouTube e daquilo para que foi construído.
+description: "Veja o YouTube e ouça o YouTube Music sem anúncios. O NouTube acrescenta reprodução em segundo plano, transferências e uma biblioteca sem conta, no Android, iOS e computador."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Aplicação de YouTube e YouTube Music sem anúncios | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="Logótipo do NouTube" />

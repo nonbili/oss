@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Tổng quan về NouTube và mục đích xây dựng ứng dụng.
+description: "Xem YouTube và nghe YouTube Music không quảng cáo. NouTube hỗ trợ phát nền, tải xuống và thư viện không cần tài khoản, trên Android, iOS và máy tính."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Ứng dụng YouTube và YouTube Music không quảng cáo | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="Logo NouTube" />

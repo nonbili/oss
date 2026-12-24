@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Überblick über Nori und sein Modell zur Lesezeichenverwaltung und als Starter.
+description: "Lesezeichen in Listen ordnen, Links aus jeder App speichern und Social-Media-Beiträge offline lesen. Für Android, iOS, Desktop, Chrome und Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Open-Source-Lesezeichen-Manager und Starter | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori Logo" />

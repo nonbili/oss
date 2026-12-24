@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Огляд Nora та її моделі перегляду соціальних мереж.
+description: "Переглядайте X, Instagram, Facebook, Reddit та інші мережі без реклами. Nora розділяє кілька облікових записів і зберігає медіафайли. Для Android, iOS та комп'ютера."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Браузер для соціальних мереж без реклами | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

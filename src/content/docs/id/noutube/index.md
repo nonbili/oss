@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Ikhtisar NouTube dan tujuan pembuatannya.
+description: "Nikmati YouTube dan YouTube Music tanpa iklan. NouTube menambahkan pemutaran latar belakang, unduhan, dan pustaka tanpa akun, di Android, iOS, dan desktop."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Aplikasi YouTube dan YouTube Music Bebas Iklan | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

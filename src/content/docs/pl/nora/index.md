@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Przegląd Nora i jej modelu przeglądania serwisów społecznościowych.
+description: "Przeglądaj X, Instagram, Facebook, Reddit i inne serwisy bez reklam. Nora rozdziela wiele kont i zapisuje multimedia, na Androidzie, iOS i komputerze."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Przeglądarka mediów społecznościowych bez reklam | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Overview of Nori and its bookmark management and launcher model.
+description: "Organize bookmarks into lists, save links from any app, and keep social posts to read offline. For Android, iOS, desktop, Chrome, and Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Open-Source Bookmark Manager and Launcher | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logo" />

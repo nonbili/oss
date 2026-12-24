@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Επισκόπηση του Nora και του μοντέλου κοινωνικής περιήγησής του.
+description: "Περιηγηθείτε σε X, Instagram, Facebook, Reddit και άλλα χωρίς διαφημίσεις. Το Nora κρατά χωριστούς τους λογαριασμούς σας και αποθηκεύει πολυμέσα, σε Android, iOS και υπολογιστή."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Πρόγραμμα περιήγησης για κοινωνικά δίκτυα χωρίς διαφημίσεις | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

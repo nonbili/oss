@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Overview of Nora and its social browsing model.
+description: "Browse X, Instagram, Facebook, Reddit, and more without ads. Nora keeps multiple accounts separate and saves media, on Android, iOS, and desktop."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Ad-Free Social Media Browser | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

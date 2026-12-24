@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora 及其社交浏览方式概览。
+description: "无广告浏览 X、Instagram、Facebook、Reddit 等社交网站。Nora 支持多账号隔离和媒体保存，适用于 Android、iOS 和桌面端。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora：无广告的社交媒体浏览器 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora 标志" />

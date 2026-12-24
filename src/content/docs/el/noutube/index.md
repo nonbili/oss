@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Επισκόπηση του NouTube και του σκοπού για τον οποίο δημιουργήθηκε.
+description: "Δείτε YouTube και YouTube Music χωρίς διαφημίσεις. Το NouTube προσθέτει αναπαραγωγή στο παρασκήνιο, λήψεις και βιβλιοθήκη χωρίς λογαριασμό, σε Android, iOS και υπολογιστή."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Εφαρμογή YouTube και YouTube Music χωρίς διαφημίσεις | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: Overzicht van NouTube en waarvoor het is gebouwd.
+description: "Gebruik YouTube en YouTube Music zonder reclame. NouTube biedt afspelen op de achtergrond, downloads en een bibliotheek zonder account, op Android, iOS en desktop."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Reclamevrije app voor YouTube en YouTube Music | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube-logo" />

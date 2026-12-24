@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: نظرة عامة على Nora ونموذج التصفح الاجتماعي الخاص به.
+description: "تصفّح X و Instagram و Facebook و Reddit وغيرها بدون إعلانات. يفصل Nora بين حساباتك المتعددة ويحفظ الوسائط، على Android و iOS وسطح المكتب."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: متصفح للشبكات الاجتماعية بدون إعلانات | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

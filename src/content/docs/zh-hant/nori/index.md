@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Nori 概覽以及書籤管理與啟動器工作模式。
+description: "用列表整理書籤，從任何應用程式儲存連結，並保存社群貼文以供離線閱讀。支援 Android、iOS、桌面、Chrome 與 Firefox。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori：開源書籤管理器與啟動器 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori 圖示" />

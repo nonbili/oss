@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube の概要
+description: "YouTube と YouTube Music を広告なしで楽しめます。バックグラウンド再生、ダウンロード、アカウント不要のライブラリに対応。Android、iOS、デスクトップで使えます。"
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube：広告なしの YouTube・YouTube Music アプリ | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

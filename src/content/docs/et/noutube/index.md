@@ -1,8 +1,11 @@
 ---
 title: NouTube
-description: NouTube'i ülevaade ja milleks see on loodud.
+description: "Vaata YouTube'i ja kuula YouTube Musicut reklaamideta. NouTube lisab taustaesituse, allalaadimised ja kontota kasutatava teegi Androidis, iOS-is ja töölaual."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "NouTube: Reklaamivaba YouTube'i ja YouTube Musicu rakendus | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/noutube.png" alt="NouTube logo" />

@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Tổng quan về Nori và mô hình quản lý, khởi chạy dấu trang.
+description: "Sắp xếp dấu trang theo danh sách, lưu liên kết từ mọi ứng dụng và giữ bài đăng mạng xã hội để đọc ngoại tuyến. Cho Android, iOS, máy tính, Chrome và Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Trình quản lý và khởi chạy dấu trang mã nguồn mở | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Logo Nori" />

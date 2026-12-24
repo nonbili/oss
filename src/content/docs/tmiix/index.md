@@ -1,8 +1,11 @@
 ---
 title: Tmiix
-description: Overview of Tmiix, a tmux and SSH client for desktop and mobile.
+description: "An open-source terminal with built-in tmux, SSH, and snippets. Manage local and remote tmux sessions on Linux, macOS, and Windows."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Tmiix: tmux and SSH Client | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/tmiix.png" alt="Tmiix logo" />

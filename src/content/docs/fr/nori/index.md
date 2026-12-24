@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Présentation de Nori et de son modèle de gestion et de lancement de favoris.
+description: "Organisez vos favoris en listes, enregistrez des liens depuis n'importe quelle application et gardez des publications à lire hors ligne. Pour Android, iOS, ordinateur, Chrome et Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori : Gestionnaire et lanceur de favoris open source | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Logo Nori" />

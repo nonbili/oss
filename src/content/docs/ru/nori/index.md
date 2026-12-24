@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Обзор Nori и модели управления закладками и запуска ссылок.
+description: "Упорядочивайте закладки по спискам, сохраняйте ссылки из любого приложения и храните посты из соцсетей для чтения офлайн. Для Android, iOS, компьютера, Chrome и Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Менеджер закладок с открытым исходным кодом | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Логотип Nori" />

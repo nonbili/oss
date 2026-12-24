@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Présentation de Nora et de son approche de la navigation sur les réseaux sociaux.
+description: "Parcourez X, Instagram, Facebook, Reddit et d'autres réseaux sans publicité. Nora sépare vos comptes et enregistre les médias, sur Android, iOS et ordinateur."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora : Navigateur de réseaux sociaux sans publicité | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logo de Nora" />

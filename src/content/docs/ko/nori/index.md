@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Nori 개요 및 북마크 관리·런처 모델.
+description: "북마크를 목록으로 정리하고, 어떤 앱에서든 링크를 저장하고, 소셜 게시물을 보관해 오프라인으로 읽으세요. Android, iOS, 데스크톱, Chrome, Firefox를 지원합니다."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: 오픈소스 북마크 관리자 겸 런처 | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori 로고" />

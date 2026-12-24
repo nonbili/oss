@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Visão geral do Nori e do seu modelo de gestão e lançamento de marcadores.
+description: "Organize marcadores em listas, guarde ligações a partir de qualquer aplicação e conserve publicações para ler offline. Para Android, iOS, computador, Chrome e Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Gestor e iniciador de marcadores de código aberto | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Logótipo do Nori" />

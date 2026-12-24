@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Nora ja selle sotsiaalvõrgustike sirvimismudeli ülevaade.
+description: "Sirvi X-i, Instagrami, Facebooki, Redditit ja muid võrgustikke reklaamideta. Nora hoiab mitu kontot eraldi ja salvestab meediat Androidis, iOS-is ja töölaual."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Reklaamivaba sotsiaalvõrgustike brauser | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Nora logo" />

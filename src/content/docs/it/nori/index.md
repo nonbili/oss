@@ -1,8 +1,11 @@
 ---
 title: Nori
-description: Panoramica di Nori e del suo modello di gestione e avvio dei segnalibri.
+description: "Organizza i segnalibri in liste, salva link da qualsiasi app e conserva i post dei social da leggere offline. Per Android, iOS, desktop, Chrome e Firefox."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nori: Gestore e avviatore di segnalibri open source | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nori.png" alt="Nori logo" />

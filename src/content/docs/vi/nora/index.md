@@ -1,8 +1,11 @@
 ---
 title: Nora
-description: Tổng quan về Nora và mô hình duyệt mạng xã hội.
+description: "Duyệt X, Instagram, Facebook, Reddit và nhiều mạng khác không quảng cáo. Nora tách biệt nhiều tài khoản và lưu ảnh, video, trên Android, iOS và máy tính."
 sidebar:
   order: 1
+head:
+  - tag: title
+    content: "Nora: Trình duyệt mạng xã hội không quảng cáo | Nonbili OSS"
 ---
 <div class="product-overview-header">
   <img class="product-overview-header__logo" src="/app-logos/nora.png" alt="Logo Nora" />
