@@ -52,7 +52,7 @@ Skrypt może odczytywać i zmieniać wszystko w YouTube, także na Twoim koncie,
 
 ## Kopia zapasowa stylów i skryptów
 
-Opcja **Eksportuj ustawienia** w sekcji **Ustawienia → Import i eksport** zapisuje style i skrypty razem z ustawieniami. Zobacz stronę [Biblioteka i kanały](/pl/noutube/library/).
+Opcja **Eksportuj ustawienia** w sekcji **Ustawienia → Import i eksport** zapisuje style i skrypty razem z ustawieniami. Zobacz stronę [Synchronizacja i kopia zapasowa](/pl/noutube/sync-and-backup/).
 
 ## Gdy coś przestanie działać
 

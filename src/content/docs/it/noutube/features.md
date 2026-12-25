@@ -28,7 +28,7 @@ Vedi [Libreria e feed](/it/noutube/library/) per sapere come usarle.
 
 ## Download
 
-- Supporto per il download di video
+- [Supporto per il download di video](/it/noutube/downloads/)
 
 ## Personalizzazione
 

@@ -1,10 +1,22 @@
 ---
 title: 播放與無干擾觀看
-description: 在 NouTube 中設定播放速度和畫質、用小視窗繼續播放影片、使用睡眠定時器，以及隱藏 Shorts、留言或頻道。
+description: 在 NouTube 中背景播放影片、將接下來的影片加入佇列、設定播放速度和畫質、使用睡眠定時器，以及隱藏 Shorts、留言或頻道。
 sidebar:
   order: 3.3
 ---
 NouTube 為 YouTube 加入播放控制功能，並讓你隱藏不想看到的部分。**設定** 中有兩個 **偏好設定** 項目。本頁介紹的選項位於頂端的 **YouTube** 下方。
+
+## 背景播放
+
+開始播放影片或歌曲，然後切換到其他應用程式或關閉螢幕。播放會繼續，不需要開啟任何設定。
+
+你可以在通知或鎖定畫面上控制播放。要選擇按鈕，請開啟 **設定 → 外觀**：
+
+- **Android：** 在 **媒體通知按鈕** 下開啟你需要的按鈕。Android 最多在播放按鈕旁顯示四個。
+- **iOS：** 在 **Lock screen buttons** 下開啟 **顯示倒轉按鈕** 和 **顯示快轉按鈕**，即可在影片內倒轉和快轉。關閉它們則改為切換到上一部或下一部影片。
+
+![Android 媒體控制項中的 NouTube 影片，帶有上一部、下一部、倒轉和快轉按鈕](/screenshots/noutube/playback/media-notification.webp "使用其他應用程式時，播放仍會繼續。")
+![NouTube 的媒體通知按鈕設定，其中四個按鈕已開啟](/screenshots/noutube/playback/media-buttons.webp "選擇媒體通知中的按鈕。")
 
 ## 設定速度和畫質
 
@@ -44,6 +56,16 @@ NouTube 會記住你選擇的速度和畫質，並用於之後的影片。如果
 
 - **阻擋廣告：** 預設為開啟。你可以將它關閉，以支持創作者。
 - **Sponsor block：** 預設為開啟。它會略過由 SponsorBlock 社群標記的贊助內容、片頭和其他片段。為了找出這些片段，NouTube 會將影片 ID 傳送到 `sponsor.ajay.app`。
+
+## 將影片加入佇列或重複播放
+
+要在 YouTube 上連續播放影片，請開啟影片的 **⋮** 選單，然後點按 **Add to queue**。工具列中隨即會出現佇列按鈕。點按它可以調整順序、移除影片或清空清單。YouTube Music 有自己的佇列。
+
+關閉 NouTube 後，佇列會一直保留，直到你將其清空。在 Android 和 iOS 上，在 **NouTube** 偏好設定中開啟 **Open queue on launch**，即可在開啟應用程式時繼續播放佇列。
+
+要重複播放一部影片，請先在 **設定 → 外觀** 中將循環按鈕加入工具列。它在 Android 上名為 **Loop**，在 iOS 和桌面版上名為 **Show Loop button in toolbar**。然後在影片頁面點按它。
+
+![NouTube 的佇列，其中有三部影片和用於調整順序的箭頭](/screenshots/noutube/playback/queue.webp "使用箭頭調整接下來播放的內容。")
 
 ## 阻止播放下一部影片
 

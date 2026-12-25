@@ -52,7 +52,7 @@ Ein Skript kann auf YouTube alles lesen und ändern, auch Ihr Konto, wenn Sie an
 
 ## Stile und Skripte sichern
 
-**Einstellungen exportieren** unter **Einstellungen → Import & Export** speichert Ihre Stile und Skripte zusammen mit Ihren Einstellungen. Siehe [Bibliothek und Feeds](/de/noutube/library/).
+**Einstellungen exportieren** unter **Einstellungen → Import & Export** speichert Ihre Stile und Skripte zusammen mit Ihren Einstellungen. Siehe [Synchronisierung und Sicherung](/de/noutube/sync-and-backup/).
 
 ## Wenn etwas nicht mehr funktioniert
 

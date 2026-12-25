@@ -22,7 +22,7 @@ See mähib mobiilsed YouTube'i ja YouTube Musicu veebirakendused endasse ning li
 - [Taustaesitus](/et/noutube/playback/)
 - Video ja muusika tugi ühes rakenduses
 - Teegi ja ajaloo haldus ilma sisse logimata
-- Videote allalaadimine
+- [Videote allalaadimine](/et/noutube/downloads/)
 - RSS-voolugeja YouTube'i kanalitele
 - Otsevestluse tugi
 - [Oma CSS ja JavaScript](/et/noutube/customization/)

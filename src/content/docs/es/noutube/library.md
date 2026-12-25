@@ -38,4 +38,4 @@ En **Ajustes → Importar y exportar**, elige **Exportar marcadores a un archivo
 
 **Exportar configuración** guarda tus ajustes, lista de bloqueo, estilos y scripts en un archivo aparte. No incluye tu biblioteca.
 
-El plan de pago opcional de NouTube sincroniza tu biblioteca, carpetas, ajustes y estilos entre dispositivos. Abre **Ajustes → Sincronizar** para iniciar sesión o lee la [política de privacidad](https://inks.page/p/privacy).
+El plan de pago opcional de NouTube sincroniza tu biblioteca, carpetas, ajustes y estilos entre dispositivos. Consulta [Sincronización y copia de seguridad](/es/noutube/sync-and-backup/) para saber qué se incluye y cómo restaurar una copia.

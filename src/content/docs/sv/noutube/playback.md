@@ -1,10 +1,22 @@
 ---
 title: Uppspelning och distraktionsfritt tittande
-description: Ställ in hastighet och kvalitet, fortsätt titta i ett litet fönster, använd insomningstimern och dölj Shorts, kommentarer eller kanaler i NouTube.
+description: Spela videor i bakgrunden, köa nästa, ställ in hastighet och kvalitet, använd insomningstimern och dölj Shorts, kommentarer eller kanaler i NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube lägger till uppspelningskontroller i YouTube och låter dig dölja de delar du inte vill se. I **Inställningar** finns **Preferenser** på två ställen. Alternativen på den här sidan finns under **YouTube**, högst upp.
+
+## Spela i bakgrunden
+
+Starta en video eller låt och byt sedan till en annan app eller stäng av skärmen. Uppspelningen fortsätter och du behöver inte slå på något.
+
+Styr den från aviseringen eller låsskärmen. Öppna **Inställningar → Utseende** för att välja knappar:
+
+- **Android:** Slå på de du vill ha under **Knappar i medieavisering**. Android visar upp till fyra bredvid uppspelningsknappen.
+- **iOS:** Slå på **Visa Spola tillbaka-knappen** och **Visa Spola framåt-knappen** under **Låsskärmsknappar** för att hoppa i en video. Stäng av dem för att i stället gå till föregående eller nästa video.
+
+![En NouTube-video i Androids mediekontroller med knappar för föregående, nästa, spola tillbaka och spola framåt](/screenshots/noutube/playback/media-notification.webp "Uppspelningen fortsätter medan du använder andra appar.")
+![Inställningar för knappar i medieaviseringen i NouTube med fyra knappar på](/screenshots/noutube/playback/media-buttons.webp "Välj knapparna för medieaviseringen.")
 
 ## Ställ in hastighet och kvalitet
 
@@ -44,6 +56,16 @@ Medan timern är igång visas en månknapp i verktygsfältet. Tryck på den för
 
 - **Blockera annonser:** På som standard. Du kan stänga av det för att stötta kreatörer.
 - **Sponsor block:** På som standard. Hoppar över sponsrade delar, intron och andra avsnitt som SponsorBlock-communityn har markerat. För att hitta dem skickar NouTube videons ID till `sponsor.ajay.app`.
+
+## Köa eller upprepa videor
+
+För att köa videor på YouTube öppnar du menyn **⋮** för en video och trycker på **Add to queue**. Då visas en köknapp i verktygsfältet. Tryck på den för att ändra ordningen, ta bort en video eller rensa listan. YouTube Music har en egen kö.
+
+Kön finns kvar när du har stängt NouTube, tills du rensar den. Slå på **Öppna kö vid uppstart** i inställningarna för **NouTube** på Android och iOS för att fortsätta med den när du öppnar appen.
+
+För att upprepa en video lägger du först till loopknappen i verktygsfältet i **Inställningar → Utseende**. Den heter **Loop** på Android och **Visa Loop-knapp i verktygsfältet** på iOS och dator. Tryck sedan på den på videosidan.
+
+![NouTubes kö med tre videor och pilar för att ändra ordningen](/screenshots/noutube/playback/queue.webp "Använd pilarna för att ändra vad som spelas härnäst.")
 
 ## Stoppa nästa video
 

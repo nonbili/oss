@@ -22,7 +22,7 @@ Tā ietver mobilās YouTube un YouTube Music tīmekļa lietotnes un pievieno nat
 - [Atskaņošana fonā](/lv/noutube/playback/)
 - Video un mūzikas atbalsts vienā lietotnē
 - Bibliotēkas un vēstures pārvaldība bez pierakstīšanās
-- Video lejupielādes
+- [Video lejupielādes](/lv/noutube/downloads/)
 - RSS plūsmu lasītājs YouTube kanāliem
 - Tiešraides tērzēšanas atbalsts
 - [Savs CSS un JavaScript](/lv/noutube/customization/)

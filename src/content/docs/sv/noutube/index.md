@@ -22,7 +22,7 @@ Den wrappar YouTubes och YouTube Musics mobilwebbappar och lägger till native b
 - [Bakgrundsuppspelning](/sv/noutube/playback/)
 - Stöd för video och musik i en app
 - Biblioteks- och historikhantering utan att logga in
-- Videonedladdningar
+- [Videonedladdningar](/sv/noutube/downloads/)
 - RSS-flödesläsare för YouTube-kanaler
 - Stöd för livechatt
 - [Egen CSS och JavaScript](/sv/noutube/customization/)

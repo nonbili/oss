@@ -1,10 +1,22 @@
 ---
 title: 播放和无干扰模式
-description: 在 NouTube 中设置播放速度和画质、用小窗口继续播放视频、使用睡眠定时器，以及隐藏 Shorts、评论或频道。
+description: 在 NouTube 中后台播放视频、将接下来的视频加入队列、设置播放速度和画质、使用睡眠定时器，以及隐藏 Shorts、评论或频道。
 sidebar:
   order: 3.3
 ---
 NouTube 为 YouTube 增加了播放控制功能，并让你隐藏不想看到的部分。**设置** 中有两个 **偏好设置** 条目。本页介绍的选项位于顶部的 **YouTube** 下方。
+
+## 后台播放
+
+开始播放视频或歌曲，然后切换到其他应用或关闭屏幕。播放会继续，无需开启任何设置。
+
+你可以在通知或锁定屏幕上控制播放。要选择按钮，请打开 **设置 → 外观**：
+
+- **Android：** 在 **媒体通知按钮** 下开启你需要的按钮。Android 最多在播放按钮旁显示四个。
+- **iOS：** 在 **Lock screen buttons** 下开启 **显示“快退”按钮** 和 **显示“快进”按钮**，即可在视频内快退和快进。关闭它们则改为切换到上一个或下一个视频。
+
+![Android 媒体控件中的 NouTube 视频，带有上一个、下一个、快退和快进按钮](/screenshots/noutube/playback/media-notification.webp "使用其他应用时，播放仍会继续。")
+![NouTube 的媒体通知按钮设置，其中四个按钮已开启](/screenshots/noutube/playback/media-buttons.webp "选择媒体通知中的按钮。")
 
 ## 设置速度和画质
 
@@ -44,6 +56,16 @@ NouTube 会记住你选择的速度和画质，并用于之后的视频。如果
 
 - **拦截广告：** 默认开启。你可以将其关闭，以支持创作者。
 - **Sponsor block：** 默认开启。它会跳过由 SponsorBlock 社区标记的赞助内容、片头和其他片段。为了查找这些片段，NouTube 会将视频 ID 发送到 `sponsor.ajay.app`。
+
+## 将视频加入队列或循环播放
+
+要在 YouTube 上连续播放视频，请打开视频的 **⋮** 菜单，然后点按 **Add to queue**。工具栏中随即会出现队列按钮。点按它可以调整顺序、移除视频或清空列表。YouTube Music 有自己的队列。
+
+关闭 NouTube 后，队列会一直保留，直到你将其清空。在 Android 和 iOS 上，在 **NouTube** 偏好设置中开启 **Open queue on launch**，即可在打开应用时继续播放队列。
+
+要循环播放一个视频，请先在 **设置 → 外观** 中将循环按钮添加到工具栏。它在 Android 上名为 **Loop**，在 iOS 和桌面版上名为 **Show Loop button in toolbar**。然后在视频页面点按它。
+
+![NouTube 的队列，其中有三个视频和用于调整顺序的箭头](/screenshots/noutube/playback/queue.webp "使用箭头调整接下来播放的内容。")
 
 ## 阻止播放下一个视频
 

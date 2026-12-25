@@ -52,7 +52,7 @@ Un script peut lire et modifier tout le contenu de YouTube, y compris votre comp
 
 ## Sauvegarder vos styles et scripts
 
-**Paramètres d'exportation**, dans **Paramètres → Import & export**, enregistre vos styles et vos scripts avec vos paramètres. Voir [Bibliothèque et flux](/fr/noutube/library/).
+**Paramètres d'exportation**, dans **Paramètres → Import & export**, enregistre vos styles et vos scripts avec vos paramètres. Voir [Synchro et sauvegarde](/fr/noutube/sync-and-backup/).
 
 ## Quand quelque chose ne fonctionne plus
 

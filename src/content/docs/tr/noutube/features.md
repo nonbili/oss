@@ -28,7 +28,7 @@ Nasıl kullanıldıklarını öğrenmek için [Kitaplık ve Akışlar](/tr/noutu
 
 ## İndirmeler
 
-- Video indirme desteği
+- [Video indirme desteği](/tr/noutube/downloads/)
 
 ## Özelleştirme
 

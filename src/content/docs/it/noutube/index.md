@@ -22,7 +22,7 @@ Avvolge le web app mobili di YouTube e YouTube Music e aggiunge comportamenti na
 - [Riproduzione in background](/it/noutube/playback/)
 - Supporto video e musica in un'unica app
 - Gestione della libreria e della cronologia senza effettuare l'accesso
-- Download dei video
+- [Download dei video](/it/noutube/downloads/)
 - Lettore di feed RSS per i canali YouTube
 - Supporto per la live chat
 - [CSS e JavaScript personalizzati](/it/noutube/customization/)

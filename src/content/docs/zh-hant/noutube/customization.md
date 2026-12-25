@@ -52,7 +52,7 @@ window.scrollTo({ top: 0, behavior: 'smooth' })
 
 ## 備份樣式和腳本
 
-**設定 → 匯入與匯出** 中的 **匯出設定** 會將你的樣式和腳本與設定一起儲存。請參閱[媒體庫與訂閱源](/zh-hant/noutube/library/)。
+**設定 → 匯入與匯出** 中的 **匯出設定** 會將你的樣式和腳本與設定一起儲存。請參閱[同步與備份](/zh-hant/noutube/sync-and-backup/)。
 
 ## 如果無法正常運作
 

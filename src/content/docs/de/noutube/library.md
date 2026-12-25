@@ -38,4 +38,4 @@ Wählen Sie unter **Einstellungen → Import & Export** die Option **Lesezeichen
 
 **Einstellungen exportieren** speichert Ihre Einstellungen, die Blockierliste, Stile und Skripte in einer separaten Datei. Ihre Bibliothek ist darin nicht enthalten.
 
-Der optionale kostenpflichtige Plan von NouTube synchronisiert Ihre Bibliothek, Ordner, Einstellungen und Stile zwischen Geräten. Öffnen Sie **Einstellungen → Synchronisieren**, um sich anzumelden, oder lesen Sie die [Datenschutzerklärung](https://inks.page/p/privacy).
+Der optionale kostenpflichtige Plan von NouTube synchronisiert Ihre Bibliothek, Ordner, Einstellungen und Stile zwischen Geräten. Unter [Synchronisierung und Sicherung](/de/noutube/sync-and-backup/) lesen Sie, was enthalten ist und wie Sie eine Sicherung wiederherstellen.

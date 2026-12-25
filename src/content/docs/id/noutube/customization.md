@@ -52,7 +52,7 @@ Skrip dapat membaca dan mengubah semua hal di YouTube, termasuk akun Anda jika A
 
 ## Cadangkan Gaya dan Skrip Anda
 
-**Ekspor pengaturan** di **Pengaturan → Impor & ekspor** menyimpan gaya dan skrip bersama pengaturan Anda. Lihat [Pustaka dan Feed](/id/noutube/library/).
+**Ekspor pengaturan** di **Pengaturan → Impor & ekspor** menyimpan gaya dan skrip bersama pengaturan Anda. Lihat [Sinkronisasi dan Cadangan](/id/noutube/sync-and-backup/).
 
 ## Jika Ada yang Berhenti Berfungsi
 

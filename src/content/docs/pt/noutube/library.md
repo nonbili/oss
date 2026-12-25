@@ -38,4 +38,4 @@ Em **Configurações → Importar & Exportar**, escolha **Exportar favoritos par
 
 **Exportar definições** guarda as suas configurações, lista de bloqueio, estilos e scripts num ficheiro separado. Não inclui a biblioteca.
 
-O plano pago opcional do NouTube sincroniza a biblioteca, as pastas, as configurações e os estilos entre dispositivos. Abra **Configurações → Sincronizar** para iniciar sessão ou leia a [política de privacidade](https://inks.page/p/privacy).
+O plano pago opcional do NouTube sincroniza a biblioteca, as pastas, as configurações e os estilos entre dispositivos. Consulte [Sincronização e cópia de segurança](/pt/noutube/sync-and-backup/) para saber o que está incluído e como restaurar uma cópia.

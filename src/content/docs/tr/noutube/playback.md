@@ -1,10 +1,22 @@
 ---
 title: Oynatma ve Dikkat Dağıtmayan İzleme
-description: NouTube'da hızı ve kaliteyi ayarlayın, videoları küçük bir pencerede izlemeyi sürdürün, uyku zamanlayıcısını kullanın ve Shorts'u, yorumları veya kanalları gizleyin.
+description: NouTube'da videoları arka planda oynatın, sıradakileri kuyruğa ekleyin, hızı ve kaliteyi ayarlayın, uyku zamanlayıcısını kullanın ve Shorts'u, yorumları veya kanalları gizleyin.
 sidebar:
   order: 3.3
 ---
 NouTube, YouTube'a oynatma denetimleri ekler ve görmek istemediğiniz bölümleri gizlemenizi sağlar. **Ayarlar** bölümünde iki **Tercihler** girişi vardır. Bu sayfadakiler en üstte, **YouTube** altındaki girişte yer alır.
+
+## Arka Planda Oynatma
+
+Bir video veya şarkı başlatın, ardından başka bir uygulamaya geçin ya da ekranı kapatın. Oynatma devam eder, herhangi bir şeyi açmanız gerekmez.
+
+Oynatmayı bildirimden veya kilit ekranından denetleyin. Düğmeleri seçmek için **Ayarlar → Görünüm** bölümünü açın:
+
+- **Android:** **Medya bildirim düğmeleri** altında istediklerinizi açın. Android, oynat düğmesinin yanında en fazla dört düğme gösterir.
+- **iOS:** Video içinde atlamak için **Lock screen buttons** altında **Geri sar düğmesini göster** ve **İleri düğmesini göster** seçeneklerini açın. Bunun yerine önceki veya sonraki videoya geçmek için bunları kapatın.
+
+![Önceki, sonraki, geri sar ve ileri sar düğmeleriyle Android medya denetimlerinde bir NouTube videosu](/screenshots/noutube/playback/media-notification.webp "Diğer uygulamaları kullanırken oynatma devam eder.")
+![Dördü açık olan NouTube medya bildirim düğmeleri ayarları](/screenshots/noutube/playback/media-buttons.webp "Medya bildirimindeki düğmeleri seçin.")
 
 ## Hızı ve Kaliteyi Ayarlama
 
@@ -44,6 +56,16 @@ Zamanlayıcı çalışırken araç çubuğunda ay simgeli bir düğme görünür
 
 - **Reklamları engelle:** Varsayılan olarak açıktır. İçerik üreticilerini desteklemek için kapatabilirsiniz.
 - **Sponsor block:** Varsayılan olarak açıktır. SponsorBlock topluluğunun işaretlediği sponsorlu kısımları, girişleri ve diğer bölümleri atlar. NouTube bunları bulmak için videonun kimliğini `sponsor.ajay.app` adresine gönderir.
+
+## Videoları Kuyruğa Ekleme veya Yineleme
+
+YouTube'da videoları sıraya koymak için bir videonun **⋮** menüsünü açın ve **Add to queue** seçeneğine dokunun. Ardından araç çubuğunda bir kuyruk düğmesi görünür. Sırayı değiştirmek, bir videoyu kaldırmak veya listeyi temizlemek için ona dokunun. YouTube Music'in kendi kuyruğu vardır.
+
+Kuyruk, siz temizleyene kadar NouTube'u kapattıktan sonra da kalır. Android ve iOS'ta uygulamayı açtığınızda kuyruğa devam etmek için **NouTube** tercihlerinde **Open queue on launch** seçeneğini açın.
+
+Tek bir videoyu yinelemek için önce **Ayarlar → Görünüm** bölümünde döngü düğmesini araç çubuğuna ekleyin. Adı Android'de **Loop**, iOS ve masaüstünde **Show Loop button in toolbar** olarak geçer. Ardından video sayfasında düğmeye dokunun.
+
+![Üç video ve sıralarını değiştiren oklarla NouTube kuyruğu](/screenshots/noutube/playback/queue.webp "Sırada ne oynatılacağını oklarla değiştirin.")
 
 ## Sonraki Videoyu Durdurma
 

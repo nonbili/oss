@@ -38,4 +38,4 @@ Sadaļā **Iestatījumi → Importēšana un eksportēšana** izvēlieties **Eks
 
 **Eksportēt iestatījumus** saglabā jūsu iestatījumus, bloķēšanas sarakstu, stilus un skriptus atsevišķā failā. Bibliotēka tajā nav iekļauta.
 
-NouTube izvēles maksas plāns sinhronizē starp ierīcēm jūsu bibliotēku, mapes, iestatījumus un stilus. Atveriet **Iestatījumi → Sinhronizācija**, lai pierakstītos, vai izlasiet [privātuma politiku](https://inks.page/p/privacy).
+NouTube izvēles maksas plāns sinhronizē starp ierīcēm jūsu bibliotēku, mapes, iestatījumus un stilus. Skatiet lapu [Sinhronizācija un rezerves kopijas](/lv/noutube/sync-and-backup/), lai uzzinātu, kas ir iekļauts un kā atjaunot kopiju.

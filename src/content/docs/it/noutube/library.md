@@ -38,4 +38,4 @@ In **Impostazioni → Importa ed esporta**, scegli **Esporta i preferiti in un f
 
 **Esporta impostazioni** salva impostazioni, lista di blocco, stili e script in un file separato. La libreria non è inclusa.
 
-Il piano a pagamento facoltativo di NouTube sincronizza libreria, cartelle, impostazioni e stili tra i dispositivi. Apri **Impostazioni → Sincronizzazione** per accedere oppure leggi l'[informativa sulla privacy](https://inks.page/p/privacy).
+Il piano a pagamento facoltativo di NouTube sincronizza libreria, cartelle, impostazioni e stili tra i dispositivi. Vedi [Sincronizzazione e backup](/it/noutube/sync-and-backup/) per sapere cosa è incluso e come ripristinare un backup.

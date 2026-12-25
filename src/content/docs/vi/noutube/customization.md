@@ -52,7 +52,7 @@ Script có thể đọc và thay đổi mọi thứ trên YouTube, kể cả tà
 
 ## Sao lưu kiểu và script
 
-**Xuất cài đặt** trong **Cài đặt → Nhập & xuất** lưu các kiểu và script cùng với cài đặt của bạn. Xem [Thư viện và bảng tin](/vi/noutube/library/).
+**Xuất cài đặt** trong **Cài đặt → Nhập & xuất** lưu các kiểu và script cùng với cài đặt của bạn. Xem [Đồng bộ và sao lưu](/vi/noutube/sync-and-backup/).
 
 ## Khi có thứ ngừng hoạt động
 

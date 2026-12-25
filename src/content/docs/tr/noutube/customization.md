@@ -52,7 +52,7 @@ Betikler, oturum açtıysanız hesabınız dahil, YouTube'daki her şeyi okuyabi
 
 ## Stillerinizi ve Betiklerinizi Yedekleme
 
-**Ayarlar → İçe ve dışa aktar** bölümündeki **Ayarları dışa aktar** seçeneği, stillerinizi ve betiklerinizi ayarlarınızla birlikte kaydeder. [Kitaplık ve Akışlar](/tr/noutube/library/) sayfasına bakın.
+**Ayarlar → İçe ve dışa aktar** bölümündeki **Ayarları dışa aktar** seçeneği, stillerinizi ve betiklerinizi ayarlarınızla birlikte kaydeder. [Senkronizasyon ve Yedekleme](/tr/noutube/sync-and-backup/) sayfasına bakın.
 
 ## Bir Şey Çalışmayı Bırakırsa
 

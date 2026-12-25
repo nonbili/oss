@@ -52,7 +52,7 @@ Um script pode ler e alterar tudo no YouTube, incluindo a sua conta, se tiver se
 
 ## Fazer uma cópia de segurança dos estilos e scripts
 
-**Exportar definições**, em **Configurações → Importar & Exportar**, guarda os seus estilos e scripts juntamente com as configurações. Consulte [Biblioteca e feeds](/pt/noutube/library/).
+**Exportar definições**, em **Configurações → Importar & Exportar**, guarda os seus estilos e scripts juntamente com as configurações. Consulte [Sincronização e cópia de segurança](/pt/noutube/sync-and-backup/).
 
 ## Quando algo deixa de funcionar
 

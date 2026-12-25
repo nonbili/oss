@@ -22,7 +22,7 @@ Mobil YouTube ve YouTube Music web uygulamalarını bir kabuk içine alır ve re
 - [Arka planda oynatma](/tr/noutube/playback/)
 - Tek bir uygulamada video ve müzik desteği
 - Oturum açmadan kitaplık ve geçmiş yönetimi
-- Video indirmeleri
+- [Video indirmeleri](/tr/noutube/downloads/)
 - YouTube kanalları için RSS feed okuyucu
 - Canlı sohbet desteği
 - [Özel CSS ve JavaScript](/tr/noutube/customization/)

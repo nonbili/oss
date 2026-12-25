@@ -38,4 +38,4 @@ Vali jaotises **Seaded → Import ja eksport** käsk **Ekspordi järjehoidjad CS
 
 **Ekspordi seaded** salvestab sinu seaded, keeluloendi, stiilid ja skriptid eraldi faili. Teeki see ei sisalda.
 
-NouTube'i valikuline tasuline pakett sünkroonib seadmete vahel sinu teegi, kaustad, seaded ja stiilid. Sisselogimiseks ava **Seaded → Sünkroonimine** või loe [privaatsuspoliitikat](https://inks.page/p/privacy).
+NouTube'i valikuline tasuline pakett sünkroonib seadmete vahel sinu teegi, kaustad, seaded ja stiilid. Vaata lehelt [Sünkroonimine ja varundus](/et/noutube/sync-and-backup/), mida see hõlmab ja kuidas varukoopiat taastada.

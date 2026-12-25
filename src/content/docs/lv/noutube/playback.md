@@ -1,10 +1,22 @@
 ---
 title: Atskaņošana un skatīšanās bez traucēkļiem
-description: Iestatiet ātrumu un kvalitāti, turpiniet skatīties video mazā logā, izmantojiet miega taimeri un paslēpiet Shorts, komentārus vai kanālus lietotnē NouTube.
+description: Atskaņojiet video fonā, pievienojiet nākamos rindai, iestatiet ātrumu un kvalitāti, izmantojiet miega taimeri un paslēpiet Shorts, komentārus vai kanālus lietotnē NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube papildina YouTube ar atskaņošanas vadīklām un ļauj paslēpt to, ko nevēlaties redzēt. Sadaļā **Iestatījumi** ir divi ieraksti ar nosaukumu **Preferences**. Šajā lapā aprakstītās opcijas ir augšdaļā zem **YouTube**.
+
+## Atskaņošana fonā
+
+Sāciet video vai dziesmu un tad pārejiet uz citu lietotni vai izslēdziet ekrānu. Atskaņošana turpinās, un nekas nav jāieslēdz.
+
+Vadiet to no paziņojuma vai bloķēšanas ekrāna. Lai izvēlētos pogas, atveriet **Iestatījumi → Izskats**:
+
+- **Android:** Sadaļā **Multivides paziņojuma pogas** ieslēdziet vajadzīgās. Android rāda līdz četrām blakus atskaņošanas pogai.
+- **iOS:** Sadaļā **Lock screen buttons** ieslēdziet **Rādīt pogu Attīt atpakaļ** un **Rādīt pogu Pārtīt uz priekšu**, lai pārvietotos video ietvaros. Izslēdziet tās, lai pārietu uz iepriekšējo vai nākamo video.
+
+![NouTube video Android multivides vadīklās ar iepriekšējā, nākamā, attīšanas un patīšanas pogām](/screenshots/noutube/playback/media-notification.webp "Atskaņošana turpinās, kamēr lietojat citas lietotnes.")
+![NouTube multivides paziņojuma pogu iestatījumi, četras no tām ir ieslēgtas](/screenshots/noutube/playback/media-buttons.webp "Izvēlieties multivides paziņojuma pogas.")
 
 ## Ātruma un kvalitātes iestatīšana
 
@@ -44,6 +56,16 @@ Kamēr taimeris darbojas, rīkjoslā ir redzama mēness poga. Pieskarieties tai,
 
 - **Bloķēt reklāmas:** Pēc noklusējuma ieslēgts. Varat to izslēgt, lai atbalstītu satura veidotājus.
 - **Sponsor block:** Pēc noklusējuma ieslēgts. Izlaiž sponsorētās daļas, ievadus un citus fragmentus, ko atzīmējusi SponsorBlock kopiena. Lai tos atrastu, NouTube nosūta video ID uz `sponsor.ajay.app`.
+
+## Video rinda un atkārtošana
+
+Lai pievienotu video rindai vietnē YouTube, atveriet video izvēlni **⋮** un pieskarieties **Add to queue**. Tad rīkjoslā parādās rindas poga. Pieskarieties tai, lai mainītu secību, noņemtu video vai notīrītu sarakstu. YouTube Music ir sava rinda.
+
+Rinda saglabājas pēc NouTube aizvēršanas, līdz to notīrāt. Android un iOS ierīcēs ieslēdziet **Open queue on launch** **NouTube** preferencēs, lai turpinātu rindu, atverot lietotni.
+
+Lai atkārtotu vienu video, vispirms pievienojiet atkārtošanas pogu rīkjoslai sadaļā **Iestatījumi → Izskats**. Android ierīcēs tās nosaukums ir **Loop**, bet iOS ierīcēs un datorā — **Show Loop button in toolbar**. Pēc tam pieskarieties tai video lapā.
+
+![NouTube rinda ar trim video un bultiņām secības maiņai](/screenshots/noutube/playback/queue.webp "Ar bultiņām mainiet, kas tiks atskaņots nākamais.")
 
 ## Nākamā video apturēšana
 

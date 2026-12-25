@@ -28,7 +28,7 @@ Kasutamise kohta loe lehelt [Teek ja vood](/et/noutube/library/).
 
 ## Allalaadimised
 
-- Videote allalaadimise tugi
+- [Videote allalaadimise tugi](/et/noutube/downloads/)
 
 ## Kohandamine
 

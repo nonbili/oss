@@ -28,7 +28,7 @@ Lihat [Pustaka dan Feed](/id/noutube/library/) untuk cara menggunakannya.
 
 ## Unduhan
 
-- Dukungan unduhan video
+- [Dukungan unduhan video](/id/noutube/downloads/)
 
 ## Kustomisasi
 

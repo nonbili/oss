@@ -52,7 +52,7 @@ window.scrollTo({ top: 0, behavior: 'smooth' })
 
 ## 备份样式和脚本
 
-**设置 → 导入和导出** 中的 **导出设置** 会将你的样式和脚本与设置一起保存。请参阅[媒体库和订阅源](/zh-hans/noutube/library/)。
+**设置 → 导入和导出** 中的 **导出设置** 会将你的样式和脚本与设置一起保存。请参阅[同步与备份](/zh-hans/noutube/sync-and-backup/)。
 
 ## 如果出现问题
 

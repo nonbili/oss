@@ -28,7 +28,7 @@ Wie Sie diese Funktionen verwenden, erfahren Sie unter [Bibliothek und Feeds](/d
 
 ## Downloads
 
-- Video-Download-Unterstützung
+- [Video-Download-Unterstützung](/de/noutube/downloads/)
 
 ## Anpassung
 

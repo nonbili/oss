@@ -1,10 +1,22 @@
 ---
 title: Lecture et mode sans distraction
-description: Réglez la vitesse et la qualité, continuez à regarder dans une petite fenêtre, utilisez la minuterie de mise en veille et masquez les Shorts, les commentaires ou des chaînes dans NouTube.
+description: Lisez des vidéos en arrière-plan, préparez une file d'attente, réglez la vitesse et la qualité, utilisez la minuterie de mise en veille et masquez les Shorts, les commentaires ou des chaînes dans NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube ajoute des commandes de lecture à YouTube et vous permet de masquer ce que vous ne voulez pas voir. **Paramètres** contient deux entrées **Préférences**. Les options de cette page se trouvent sous **YouTube**, en haut.
+
+## Lire en arrière-plan
+
+Lancez une vidéo ou un morceau, puis passez à une autre application ou éteignez l'écran. La lecture continue, sans rien à activer.
+
+Contrôlez-la depuis la notification ou l'écran de verrouillage. Pour choisir les boutons, ouvrez **Paramètres → Apparence** :
+
+- **Android :** Sous **Boutons de notification multimédia**, activez ceux que vous voulez. Android en affiche jusqu'à quatre à côté du bouton de lecture.
+- **iOS :** Sous **Boutons de l'écran de verrouillage**, activez **Afficher le bouton « Retour en arrière »** et **Afficher le bouton « Suivant »** pour avancer ou reculer dans une vidéo. Désactivez-les pour passer plutôt à la vidéo précédente ou suivante.
+
+![Vidéo NouTube dans les commandes multimédias d'Android avec les boutons précédent, suivant, retour et avance rapides](/screenshots/noutube/playback/media-notification.webp "La lecture continue pendant que vous utilisez d'autres applications.")
+![Réglages des boutons de notification multimédia de NouTube, dont quatre sont activés](/screenshots/noutube/playback/media-buttons.webp "Choisissez les boutons de la notification multimédia.")
 
 ## Régler la vitesse et la qualité
 
@@ -44,6 +56,16 @@ Tant que la minuterie est active, un bouton en forme de lune apparaît dans la b
 
 - **Bloquer les publicités :** Activé par défaut. Vous pouvez désactiver cette option pour soutenir les créateurs.
 - **Sponsor block :** Activé par défaut. Cette option passe les séquences sponsorisées, les intros et d'autres segments signalés par la communauté SponsorBlock. Pour les trouver, NouTube envoie l'identifiant de la vidéo à `sponsor.ajay.app`.
+
+## Mettre en file d'attente ou répéter des vidéos
+
+Pour enchaîner des vidéos sur YouTube, ouvrez le menu **⋮** d'une vidéo et touchez **Add to queue**. Un bouton de file d'attente apparaît alors dans la barre d'outils. Touchez-le pour changer l'ordre, retirer une vidéo ou vider la liste. YouTube Music a sa propre file d'attente.
+
+La file d'attente est conservée après la fermeture de NouTube, jusqu'à ce que vous la vidiez. Sur Android et iOS, activez **Ouvrir la file d'attente au démarrage** dans les préférences **NouTube** pour la reprendre à l'ouverture de l'application.
+
+Pour répéter une vidéo, ajoutez d'abord le bouton de boucle à la barre d'outils dans **Paramètres → Apparence**. Il s'appelle **Boucle** sur Android et **Afficher le bouton « Boucle » dans la barre d'outils** sur iOS et ordinateur. Touchez-le ensuite sur la page de la vidéo.
+
+![File d'attente de NouTube avec trois vidéos et des flèches pour changer leur ordre](/screenshots/noutube/playback/queue.webp "Utilisez les flèches pour changer la suite de la lecture.")
 
 ## Empêcher la lecture de la vidéo suivante
 

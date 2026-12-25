@@ -28,7 +28,7 @@ Zie [Bibliotheek en feeds](/nl/noutube/library/) om te lezen hoe je ze gebruikt.
 
 ## Downloads
 
-- Ondersteuning voor het downloaden van video's
+- [Ondersteuning voor het downloaden van video's](/nl/noutube/downloads/)
 
 ## Aanpassing
 

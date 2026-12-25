@@ -38,4 +38,4 @@ Trong **Cài đặt → Nhập & xuất**, chọn **Xuất dấu trang ra tệp 
 
 **Xuất cài đặt** lưu cài đặt, danh sách chặn, kiểu và script vào một tệp riêng. Tệp này không bao gồm thư viện của bạn.
 
-Gói trả phí tùy chọn của NouTube đồng bộ thư viện, thư mục, cài đặt và kiểu giữa các thiết bị. Mở **Cài đặt → Đồng bộ hóa** để đăng nhập hoặc đọc [chính sách quyền riêng tư](https://inks.page/p/privacy).
+Gói trả phí tùy chọn của NouTube đồng bộ thư viện, thư mục, cài đặt và kiểu giữa các thiết bị. Xem [Đồng bộ và sao lưu](/vi/noutube/sync-and-backup/) để biết những gì được bao gồm và cách khôi phục bản sao lưu.

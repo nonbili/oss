@@ -1,10 +1,22 @@
 ---
 title: Pemutaran dan Tampilan Bebas Gangguan
-description: Atur kecepatan dan kualitas, tetap putar video di jendela kecil, gunakan pengatur waktu tidur, serta sembunyikan Shorts, komentar, atau channel di NouTube.
+description: Putar video di latar belakang, antrekan video berikutnya, atur kecepatan dan kualitas, gunakan pengatur waktu tidur, serta sembunyikan Shorts, komentar, atau channel di NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube menambahkan kontrol pemutaran ke YouTube dan memungkinkan Anda menyembunyikan bagian yang tidak ingin dilihat. Di **Pengaturan** ada dua entri **Preferensi**. Opsi di halaman ini berada di bawah **YouTube**, di bagian atas.
+
+## Putar di Latar Belakang
+
+Putar video atau lagu, lalu beralih ke aplikasi lain atau matikan layar. Pemutaran tetap berjalan tanpa perlu mengaktifkan apa pun.
+
+Kendalikan dari notifikasi atau layar kunci. Untuk memilih tombolnya, buka **Pengaturan → Tampilan**:
+
+- **Android:** Di bawah **Tombol notifikasi media**, aktifkan yang Anda inginkan. Android menampilkan hingga empat tombol di samping tombol putar.
+- **iOS:** Di bawah **Lock screen buttons**, aktifkan **Tampilkan tombol Mundur** dan **Tampilkan tombol Maju** untuk melompat di dalam video. Matikan keduanya untuk berpindah ke video sebelumnya atau berikutnya.
+
+![Video NouTube di kontrol media Android dengan tombol sebelumnya, berikutnya, mundur, dan maju](/screenshots/noutube/playback/media-notification.webp "Pemutaran berlanjut saat Anda memakai aplikasi lain.")
+![Pengaturan tombol notifikasi media NouTube dengan empat tombol aktif](/screenshots/noutube/playback/media-buttons.webp "Pilih tombol untuk notifikasi media.")
 
 ## Atur Kecepatan dan Kualitas
 
@@ -44,6 +56,16 @@ Selama pengatur waktu berjalan, tombol bulan muncul di bilah alat. Ketuk untuk m
 
 - **Blokir iklan:** Aktif secara default. Anda dapat menonaktifkannya untuk mendukung kreator.
 - **Sponsor block:** Aktif secara default. Opsi ini melewati bagian bersponsor, intro, dan segmen lain yang ditandai oleh komunitas SponsorBlock. Untuk menemukannya, NouTube mengirim ID video ke `sponsor.ajay.app`.
+
+## Antrekan atau Ulangi Video
+
+Untuk mengantrekan video di YouTube, buka menu **⋮** pada video, lalu ketuk **Add to queue**. Tombol antrean akan muncul di bilah alat. Ketuk untuk mengubah urutan, menghapus video, atau mengosongkan daftar. YouTube Music memiliki antreannya sendiri.
+
+Antrean tetap ada setelah Anda menutup NouTube, sampai Anda mengosongkannya. Di Android dan iOS, aktifkan **Open queue on launch** di preferensi **NouTube** untuk melanjutkannya saat membuka aplikasi.
+
+Untuk mengulang satu video, tambahkan dulu tombol ulang ke bilah alat di **Pengaturan → Tampilan**. Namanya **Loop** di Android dan **Show Loop button in toolbar** di iOS dan desktop. Lalu ketuk tombol itu di halaman video.
+
+![Antrean NouTube dengan tiga video dan panah untuk mengubah urutannya](/screenshots/noutube/playback/queue.webp "Gunakan panah untuk mengubah video yang diputar berikutnya.")
 
 ## Hentikan Video Berikutnya
 

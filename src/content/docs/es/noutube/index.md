@@ -22,7 +22,7 @@ Envuelve las aplicaciones web móviles de YouTube y YouTube Music y añade compo
 - [Reproducción en segundo plano](/es/noutube/playback/)
 - Soporte de vídeo y música en una sola aplicación
 - Gestión de biblioteca e historial sin iniciar sesión
-- Descargas de vídeo
+- [Descargas de vídeo](/es/noutube/downloads/)
 - Lector de feeds RSS para canales de YouTube
 - Soporte de chat en vivo
 - [CSS y JavaScript personalizados](/es/noutube/customization/)

@@ -38,4 +38,4 @@ W sekcji **Ustawienia → Import i eksport** wybierz **Eksportuj zakładki do pl
 
 Opcja **Eksportuj ustawienia** zapisuje ustawienia, listę blokowania, style i skrypty w osobnym pliku. Nie obejmuje on biblioteki.
 
-Opcjonalny płatny plan NouTube synchronizuje bibliotekę, foldery, ustawienia i style między urządzeniami. Otwórz **Ustawienia → Synchronizacja**, aby się zalogować, lub przeczytaj [politykę prywatności](https://inks.page/p/privacy).
+Opcjonalny płatny plan NouTube synchronizuje bibliotekę, foldery, ustawienia i style między urządzeniami. Na stronie [Synchronizacja i kopia zapasowa](/pl/noutube/sync-and-backup/) sprawdzisz, co jest uwzględnione i jak przywrócić kopię.

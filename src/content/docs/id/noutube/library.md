@@ -38,4 +38,4 @@ Di **Pengaturan → Impor & ekspor**, pilih **Ekspor bookmark ke file CSV**. And
 
 **Ekspor pengaturan** menyimpan pengaturan, daftar blokir, gaya, dan skrip Anda dalam file terpisah. Pustaka Anda tidak disertakan.
 
-Paket berbayar opsional NouTube menyinkronkan pustaka, folder, pengaturan, dan gaya Anda antarperangkat. Buka **Pengaturan → Sinkronisasi** untuk masuk, atau baca [kebijakan privasi](https://inks.page/p/privacy).
+Paket berbayar opsional NouTube menyinkronkan pustaka, folder, pengaturan, dan gaya Anda antarperangkat. Lihat [Sinkronisasi dan Cadangan](/id/noutube/sync-and-backup/) untuk mengetahui apa saja yang disertakan dan cara memulihkan cadangan.

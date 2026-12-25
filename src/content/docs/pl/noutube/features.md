@@ -28,7 +28,7 @@ Jak z nich korzystać, przeczytasz na stronie [Biblioteka i kanały](/pl/noutube
 
 ## Pobieranie
 
-- Obsługa pobierania wideo
+- [Obsługa pobierania wideo](/pl/noutube/downloads/)
 
 ## Personalizacja
 

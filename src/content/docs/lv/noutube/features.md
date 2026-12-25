@@ -28,7 +28,7 @@ Par to izmantošanu lasiet lapā [Bibliotēka un plūsmas](/lv/noutube/library/)
 
 ## Lejupielādes
 
-- Video lejupielādes atbalsts
+- [Video lejupielādes atbalsts](/lv/noutube/downloads/)
 
 ## Pielāgošana
 

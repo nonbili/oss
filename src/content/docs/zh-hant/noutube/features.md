@@ -28,7 +28,7 @@ NouTube 包含不依賴登入的本地管理功能：
 
 ## 下載
 
-- 支援影片下載
+- [支援影片下載](/zh-hant/noutube/downloads/)
 
 ## 自定義
 

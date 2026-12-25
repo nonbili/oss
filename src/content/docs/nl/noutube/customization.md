@@ -52,7 +52,7 @@ Een script kan alles op YouTube lezen en wijzigen, ook je account als je bent in
 
 ## Een back-up van je stijlen en scripts maken
 
-**Instellingen exporteren** in **Instellingen → Import en export** slaat je stijlen en scripts samen met je instellingen op. Zie [Bibliotheek en feeds](/nl/noutube/library/).
+**Instellingen exporteren** in **Instellingen → Import en export** slaat je stijlen en scripts samen met je instellingen op. Zie [Synchronisatie en back-up](/nl/noutube/sync-and-backup/).
 
 ## Als iets niet meer werkt
 

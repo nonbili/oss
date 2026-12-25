@@ -28,7 +28,7 @@ Consulte [Biblioteca e feeds](/pt/noutube/library/) para saber como as utilizar.
 
 ## Transferências
 
-- Suporte para transferência de vídeo
+- [Suporte para transferência de vídeo](/pt/noutube/downloads/)
 
 ## Personalização
 

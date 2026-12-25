@@ -38,4 +38,4 @@ Dans **Paramètres → Import & export**, choisissez **Exporter les signets vers
 
 **Paramètres d'exportation** enregistre vos paramètres, votre liste de blocage, vos styles et vos scripts dans un fichier séparé. Votre bibliothèque n'y est pas incluse.
 
-L'abonnement payant facultatif de NouTube synchronise votre bibliothèque, vos dossiers, vos paramètres et vos styles entre vos appareils. Ouvrez **Paramètres → Synchronisation** pour vous connecter, ou lisez la [politique de confidentialité](https://inks.page/p/privacy).
+L'abonnement payant facultatif de NouTube synchronise votre bibliothèque, vos dossiers, vos paramètres et vos styles entre vos appareils. Voir [Synchro et sauvegarde](/fr/noutube/sync-and-backup/) pour savoir ce qui est inclus et comment restaurer une sauvegarde.

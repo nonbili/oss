@@ -1,10 +1,22 @@
 ---
 title: Taasesitus ja häiringuvaba vaatamine
-description: Määra NouTube'is kiirus ja kvaliteet, vaata videoid edasi väikeses aknas, kasuta unetaimerit ning peida Shorts, kommentaarid või kanalid.
+description: Esita NouTube'is videoid taustal, lisa järgmised järjekorda, määra kiirus ja kvaliteet, kasuta unetaimerit ning peida Shorts, kommentaarid või kanalid.
 sidebar:
   order: 3.3
 ---
 NouTube lisab YouTube'ile taasesituse juhtnupud ja laseb peita osad, mida sa näha ei soovi. Jaotises **Seaded** on kaks kirjet nimega **Eelistused**. Selle lehe valikud on ülaosas, pealkirja **YouTube** all.
+
+## Taustal esitamine
+
+Käivita video või lugu ja liigu siis teise rakendusse või lülita ekraan välja. Esitus jätkub ja midagi ei pea sisse lülitama.
+
+Juhi esitust teavituse või lukustuskuva kaudu. Nuppude valimiseks ava **Seaded → Välimus**:
+
+- **Android:** Lülita jaotises **Meediamärguande nupud** sisse soovitud nupud. Android näitab esitusnupu kõrval kuni nelja.
+- **iOS:** Lülita jaotises **Lock screen buttons** sisse **Kuva tagasikerimise nupp** ja **Kuva edasikerimise nupp**, et videos edasi ja tagasi liikuda. Lülita need välja, et liikuda hoopis eelmise või järgmise video juurde.
+
+![NouTube'i video Androidi meediajuhikutes eelmise, järgmise, tagasikerimise ja edasikerimise nupuga](/screenshots/noutube/playback/media-notification.webp "Esitus jätkub, kui kasutad teisi rakendusi.")
+![NouTube'i meediamärguande nuppude seaded, millest neli on sisse lülitatud](/screenshots/noutube/playback/media-buttons.webp "Vali meediamärguande nupud.")
 
 ## Määra kiirus ja kvaliteet
 
@@ -44,6 +56,16 @@ Taimeri töötamise ajal on tööriistaribal kuunupp. Puuduta seda, et näha jä
 
 - **Blokeeri reklaamid:** Vaikimisi sisse lülitatud. Sisuloojate toetamiseks võid selle välja lülitada.
 - **Sponsor block:** Vaikimisi sisse lülitatud. See jätab vahele sponsoreeritud osad, sissejuhatused ja muud lõigud, mille on märkinud SponsorBlocki kogukond. Nende leidmiseks saadab NouTube video ID aadressile `sponsor.ajay.app`.
+
+## Videote järjekorda lisamine ja kordamine
+
+Videote järjekorda lisamiseks ava YouTube'is video menüü **⋮** ja puuduta **Add to queue**. Seejärel ilmub tööriistaribale järjekorranupp. Puuduta seda, et muuta järjestust, eemaldada video või tühjendada loend. YouTube Musicul on oma järjekord.
+
+Järjekord jääb pärast NouTube'i sulgemist alles, kuni selle tühjendad. Androidis ja iOS-is lülita **NouTube'i** eelistustes sisse **Open queue on launch**, et rakendust avades järjekorraga jätkata.
+
+Ühe video kordamiseks lisa esmalt kordusnupp tööriistaribale jaotises **Seaded → Välimus**. Selle nimi on Androidis **Loop** ning iOS-is ja arvutis **Show Loop button in toolbar**. Seejärel puuduta seda video lehel.
+
+![NouTube'i järjekord kolme video ja nooltega järjestuse muutmiseks](/screenshots/noutube/playback/queue.webp "Nooltega saad muuta, mida järgmisena esitatakse.")
 
 ## Peata järgmine video
 

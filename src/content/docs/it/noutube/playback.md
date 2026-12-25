@@ -1,10 +1,22 @@
 ---
 title: Riproduzione e visione senza distrazioni
-description: Imposta velocità e qualità, continua a guardare i video in una piccola finestra, usa il timer di spegnimento e nascondi Shorts, commenti o canali in NouTube.
+description: Riproduci i video in background, metti in coda i successivi, imposta velocità e qualità, usa il timer di spegnimento e nascondi Shorts, commenti o canali in NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube aggiunge a YouTube i controlli di riproduzione e ti permette di nascondere le parti che non vuoi vedere. In **Impostazioni** ci sono due voci **Preferenze**. Le opzioni di questa pagina si trovano sotto **YouTube**, in alto.
+
+## Riproduci in background
+
+Avvia un video o un brano, poi passa a un'altra app o spegni lo schermo. La riproduzione continua, senza dover attivare nulla.
+
+Controllala dalla notifica o dalla schermata di blocco. Per scegliere i pulsanti, apri **Impostazioni → Aspetto**:
+
+- **Android:** In **Pulsanti della notifica multimediale**, attiva quelli che vuoi. Android ne mostra fino a quattro accanto al pulsante di riproduzione.
+- **iOS:** In **Pulsanti della schermata di blocco**, attiva **Mostra il pulsante Indietro veloce** e **Mostra il pulsante Avanti veloce** per spostarti all'interno di un video. Disattivali per passare invece al video precedente o successivo.
+
+![Video di NouTube nei controlli multimediali di Android con i pulsanti precedente, successivo, indietro e avanti](/screenshots/noutube/playback/media-notification.webp "La riproduzione continua mentre usi altre app.")
+![Impostazioni dei pulsanti della notifica multimediale di NouTube con quattro pulsanti attivi](/screenshots/noutube/playback/media-buttons.webp "Scegli i pulsanti della notifica multimediale.")
 
 ## Imposta velocità e qualità
 
@@ -44,6 +56,16 @@ Mentre il timer è attivo, nella barra degli strumenti compare un pulsante a for
 
 - **Blocca le pubblicità:** Attivo per impostazione predefinita. Puoi disattivarlo per sostenere i creator.
 - **Sponsor block:** Attivo per impostazione predefinita. Salta le parti sponsorizzate, le intro e altri segmenti segnalati dalla community di SponsorBlock. Per trovarli, NouTube invia l'ID del video a `sponsor.ajay.app`.
+
+## Metti in coda o ripeti i video
+
+Per mettere in coda i video su YouTube, apri il menu **⋮** di un video e tocca **Add to queue**. Nella barra degli strumenti compare un pulsante per la coda. Toccalo per cambiare l'ordine, rimuovere un video o svuotare l'elenco. YouTube Music ha una propria coda.
+
+La coda resta anche dopo aver chiuso NouTube, finché non la svuoti. Su Android e iOS, attiva **Apri la coda all'avvio** nelle preferenze di **NouTube** per riprenderla quando apri l'app.
+
+Per ripetere un video, aggiungi prima il pulsante di ripetizione alla barra degli strumenti in **Impostazioni → Aspetto**. Si chiama **Ripeti** su Android e **Mostra il pulsante Ripeti nella barra degli strumenti** su iOS e desktop. Poi toccalo nella pagina del video.
+
+![Coda di NouTube con tre video e frecce per cambiarne l'ordine](/screenshots/noutube/playback/queue.webp "Usa le frecce per cambiare cosa viene riprodotto dopo.")
 
 ## Ferma il video successivo
 

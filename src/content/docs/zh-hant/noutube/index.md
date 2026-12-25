@@ -22,7 +22,7 @@ NouTube 是一款適用於 Android、iOS、桌面版與瀏覽器擴充功能的 
 - [背景播放](/zh-hant/noutube/playback/)
 - 在單一應用程式中支援影片與音樂
 - 無需登入即可進行媒體庫與歷史紀錄管理
-- 影片下載
+- [影片下載](/zh-hant/noutube/downloads/)
 - 適用於 YouTube 頻道的 RSS 訂閱閱讀器
 - 即時聊天支援
 - [自訂 CSS 和 JavaScript](/zh-hant/noutube/customization/)

@@ -52,7 +52,7 @@ Un script puede leer y cambiar todo en YouTube, incluida tu cuenta si has inicia
 
 ## Haz una copia de seguridad de tus estilos y scripts
 
-**Exportar configuración**, en **Ajustes → Importar y exportar**, guarda tus estilos y scripts junto con tus ajustes. Consulta [Biblioteca y feeds](/es/noutube/library/).
+**Exportar configuración**, en **Ajustes → Importar y exportar**, guarda tus estilos y scripts junto con tus ajustes. Consulta [Sincronización y copia de seguridad](/es/noutube/sync-and-backup/).
 
 ## Si algo deja de funcionar
 

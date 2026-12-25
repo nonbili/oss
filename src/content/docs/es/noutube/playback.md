@@ -1,10 +1,22 @@
 ---
 title: Reproducción y modo sin distracciones
-description: Ajusta la velocidad y la calidad, sigue viendo vídeos en una ventana pequeña, usa el temporizador de apagado y oculta Shorts, comentarios o canales en NouTube.
+description: Reproduce vídeos en segundo plano, pon en cola los siguientes, ajusta la velocidad y la calidad, usa el temporizador de apagado y oculta Shorts, comentarios o canales en NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube añade controles de reproducción a YouTube y te permite ocultar las partes que no quieres ver. En **Ajustes** hay dos apartados llamados **Preferencias**. Las opciones de esta página están en el de **YouTube**, en la parte superior.
+
+## Reproduce en segundo plano
+
+Empieza un vídeo o una canción y cambia a otra aplicación o apaga la pantalla. Sigue reproduciéndose sin tener que activar nada.
+
+Contrólalo desde la notificación o la pantalla de bloqueo. Para elegir los botones, abre **Ajustes → Apariencia**:
+
+- **Android:** En **Botones de notificación multimedia**, activa los que quieras. Android muestra hasta cuatro junto al botón de reproducción.
+- **iOS:** En **Lock screen buttons**, activa **Mostrar botón Rebobinar** y **Mostrar botón Adelantar** para saltar dentro de un vídeo. Desactívalos para pasar al vídeo anterior o al siguiente.
+
+![Vídeo de NouTube en los controles multimedia de Android con botones de anterior, siguiente, rebobinar y avanzar](/screenshots/noutube/playback/media-notification.webp "La reproducción continúa mientras usas otras aplicaciones.")
+![Ajustes de los botones de notificación multimedia de NouTube con cuatro activados](/screenshots/noutube/playback/media-buttons.webp "Elige los botones de la notificación multimedia.")
 
 ## Ajusta la velocidad y la calidad
 
@@ -44,6 +56,16 @@ Mientras el temporizador está en marcha, aparece un botón con una luna en la b
 
 - **Bloquear anuncios:** Activado de forma predeterminada. Puedes desactivarlo para apoyar a los creadores.
 - **Sponsor block:** Activado de forma predeterminada. Omite las partes patrocinadas, las intros y otros segmentos marcados por la comunidad de SponsorBlock. Para encontrarlos, NouTube envía el ID del vídeo a `sponsor.ajay.app`.
+
+## Pon vídeos en cola o repítelos
+
+Para poner vídeos en cola en YouTube, abre el menú **⋮** de un vídeo y toca **Add to queue**. Aparece entonces un botón de cola en la barra de herramientas. Tócalo para cambiar el orden, quitar un vídeo o vaciar la lista. YouTube Music tiene su propia cola.
+
+La cola se conserva al cerrar NouTube, hasta que la vacíes. En Android e iOS, activa **Open queue on launch** en las preferencias de **NouTube** para continuarla al abrir la aplicación.
+
+Para repetir un vídeo, añade primero el botón de bucle a la barra de herramientas en **Ajustes → Apariencia**. Se llama **Loop** en Android y **Show Loop button in toolbar** en iOS y escritorio. Después, tócalo en la página del vídeo.
+
+![Cola de NouTube con tres vídeos y flechas para cambiar su orden](/screenshots/noutube/playback/queue.webp "Usa las flechas para cambiar lo que se reproduce después.")
 
 ## Evita que empiece otro vídeo
 

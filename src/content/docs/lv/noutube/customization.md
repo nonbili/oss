@@ -52,7 +52,7 @@ Skripts var lasīt un mainīt visu vietnē YouTube, arī jūsu kontu, ja esat pi
 
 ## Stilu un skriptu rezerves kopija
 
-**Eksportēt iestatījumus** sadaļā **Iestatījumi → Importēšana un eksportēšana** saglabā jūsu stilus un skriptus kopā ar iestatījumiem. Skatiet lapu [Bibliotēka un plūsmas](/lv/noutube/library/).
+**Eksportēt iestatījumus** sadaļā **Iestatījumi → Importēšana un eksportēšana** saglabā jūsu stilus un skriptus kopā ar iestatījumiem. Skatiet lapu [Sinhronizācija un rezerves kopijas](/lv/noutube/sync-and-backup/).
 
 ## Ja kaut kas vairs nedarbojas
 

@@ -28,7 +28,7 @@ NouTube 包含不依赖登录的本地管理功能：
 
 ## 下载
 
-- 支持视频下载
+- [支持视频下载](/zh-hans/noutube/downloads/)
 
 ## 个性化
 

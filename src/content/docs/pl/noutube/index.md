@@ -22,7 +22,7 @@ Stanowi powłokę dla mobilnych wersji przeglądarkowych YouTube i YouTube Music
 - [Odtwarzanie w tle](/pl/noutube/playback/)
 - Obsługa wideo i muzyki w jednej aplikacji
 - Zarządzanie biblioteką i historią bez konieczności logowania
-- Pobieranie wideo
+- [Pobieranie wideo](/pl/noutube/downloads/)
 - Czytnik kanałów RSS dla kanałów YouTube
 - Obsługa czatu na żywo
 - [Własny CSS i JavaScript](/pl/noutube/customization/)

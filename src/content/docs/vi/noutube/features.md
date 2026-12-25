@@ -28,7 +28,7 @@ Xem [Thư viện và bảng tin](/vi/noutube/library/) để biết cách sử d
 
 ## Tải xuống
 
-- Hỗ trợ tải xuống video
+- [Hỗ trợ tải xuống video](/vi/noutube/downloads/)
 
 ## Tùy chỉnh
 

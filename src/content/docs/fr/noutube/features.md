@@ -28,7 +28,7 @@ Consultez [Bibliothèque et flux](/fr/noutube/library/) pour savoir comment les 
 
 ## Téléchargements
 
-- Prise en charge du téléchargement vidéo
+- [Prise en charge du téléchargement vidéo](/fr/noutube/downloads/)
 
 ## Personnalisation
 

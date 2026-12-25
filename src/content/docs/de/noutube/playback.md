@@ -1,10 +1,22 @@
 ---
 title: Wiedergabe und ablenkungsfreies Ansehen
-description: Stellen Sie in NouTube Geschwindigkeit und Qualität ein, sehen Sie Videos in einem kleinen Fenster weiter, verwenden Sie den Schlaf-Timer und blenden Sie Shorts, Kommentare oder Kanäle aus.
+description: Spielen Sie in NouTube Videos im Hintergrund ab, reihen Sie die nächsten ein, stellen Sie Geschwindigkeit und Qualität ein, verwenden Sie den Schlaf-Timer und blenden Sie Shorts, Kommentare oder Kanäle aus.
 sidebar:
   order: 3.3
 ---
 NouTube ergänzt YouTube um Wiedergabefunktionen und lässt Sie ausblenden, was Sie nicht sehen möchten. In den **Einstellungen** gibt es zwei Einträge namens **Voreinstellungen**. Die Optionen auf dieser Seite finden Sie oben unter **YouTube**.
+
+## Im Hintergrund abspielen
+
+Starten Sie ein Video oder einen Song und wechseln Sie dann zu einer anderen App oder schalten Sie den Bildschirm aus. Die Wiedergabe läuft weiter, Sie müssen dafür nichts einschalten.
+
+Steuern Sie die Wiedergabe über die Benachrichtigung oder den Sperrbildschirm. Die Schaltflächen wählen Sie unter **Einstellungen → Aussehen**:
+
+- **Android:** Schalten Sie unter **Schaltflächen der Medienbenachrichtigung** die gewünschten ein. Android zeigt bis zu vier neben der Wiedergabetaste.
+- **iOS:** Schalten Sie unter **Lock screen buttons** die Optionen **„Zurückspulen“-Schaltfläche anzeigen** und **„Vorspulen“-Schaltfläche anzeigen** ein, um innerhalb eines Videos zu springen. Schalten Sie sie aus, um stattdessen zum vorherigen oder nächsten Video zu wechseln.
+
+![NouTube-Video in der Mediensteuerung von Android mit Schaltflächen für Zurück, Weiter, Zurückspulen und Vorspulen](/screenshots/noutube/playback/media-notification.webp "Die Wiedergabe läuft weiter, während Sie andere Apps verwenden.")
+![Einstellungen für die Schaltflächen der Medienbenachrichtigung in NouTube, vier davon eingeschaltet](/screenshots/noutube/playback/media-buttons.webp "Wählen Sie die Schaltflächen für die Medienbenachrichtigung.")
 
 ## Geschwindigkeit und Qualität einstellen
 
@@ -44,6 +56,16 @@ Solange der Timer läuft, erscheint in der Werkzeugleiste eine Schaltfläche mit
 
 - **Werbung blockieren:** Standardmäßig eingeschaltet. Sie können die Option ausschalten, um Creator zu unterstützen.
 - **Sponsor block:** Standardmäßig eingeschaltet. Überspringt gesponserte Teile, Intros und andere Abschnitte, die von der SponsorBlock-Community markiert wurden. Um sie zu finden, sendet NouTube die ID des Videos an `sponsor.ajay.app`.
+
+## Videos einreihen oder wiederholen
+
+Um Videos auf YouTube einzureihen, öffnen Sie das Menü **⋮** eines Videos und tippen Sie auf **Add to queue**. Danach erscheint in der Symbolleiste eine Schaltfläche für die Warteschlange. Tippen Sie darauf, um die Reihenfolge zu ändern, ein Video zu entfernen oder die Liste zu leeren. YouTube Music hat eine eigene Warteschlange.
+
+Die Warteschlange bleibt auch nach dem Schließen von NouTube erhalten, bis Sie sie leeren. Schalten Sie auf Android und iOS in den Einstellungen für **NouTube** die Option **Open queue on launch** ein, um sie beim Öffnen der App fortzusetzen.
+
+Um ein Video zu wiederholen, fügen Sie der Symbolleiste zuerst unter **Einstellungen → Aussehen** die Wiederholen-Schaltfläche hinzu. Sie heißt auf Android **Loop** und auf iOS und dem Desktop **Show Loop button in toolbar**. Tippen Sie dann auf der Videoseite darauf.
+
+![Warteschlange von NouTube mit drei Videos und Pfeilen zum Ändern der Reihenfolge](/screenshots/noutube/playback/queue.webp "Mit den Pfeilen ändern Sie, was als Nächstes läuft.")
 
 ## Nächstes Video verhindern
 

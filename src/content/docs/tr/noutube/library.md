@@ -38,4 +38,4 @@ Elinizde YouTube bağlantılarından oluşan bir liste varsa bunun yerine **Bağ
 
 **Ayarları dışa aktar** seçeneği ayarlarınızı, engelleme listenizi, stillerinizi ve betiklerinizi ayrı bir dosyaya kaydeder. Kitaplığınız bu dosyaya dahil değildir.
 
-NouTube'un isteğe bağlı ücretli planı kitaplığınızı, klasörlerinizi, ayarlarınızı ve stillerinizi cihazlar arasında senkronize eder. Oturum açmak için **Ayarlar → Eşzamanla** bölümünü açın veya [gizlilik politikasını](https://inks.page/p/privacy) okuyun.
+NouTube'un isteğe bağlı ücretli planı kitaplığınızı, klasörlerinizi, ayarlarınızı ve stillerinizi cihazlar arasında senkronize eder. Nelerin dahil olduğunu ve yedeğin nasıl geri yükleneceğini görmek için [Senkronizasyon ve Yedekleme](/tr/noutube/sync-and-backup/) sayfasına bakın.

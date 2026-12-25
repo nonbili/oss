@@ -1,10 +1,22 @@
 ---
 title: Afspelen en afleidingsvrij kijken
-description: Stel in NouTube de snelheid en kwaliteit in, laat video's doorspelen in een klein venster, gebruik de sleeptimer en verberg Shorts, reacties of kanalen.
+description: Speel in NouTube video's op de achtergrond af, zet de volgende in de wachtrij, stel snelheid en kwaliteit in, gebruik de sleeptimer en verberg Shorts, reacties of kanalen.
 sidebar:
   order: 3.3
 ---
 NouTube voegt afspeelfuncties toe aan YouTube en laat je onderdelen verbergen die je niet wilt zien. In **Instellingen** staat **Voorkeuren** twee keer. De opties op deze pagina vind je bovenaan, onder **YouTube**.
+
+## Afspelen op de achtergrond
+
+Start een video of nummer en ga dan naar een andere app of zet het scherm uit. Het afspelen gaat door, je hoeft er niets voor aan te zetten.
+
+Bedien het vanuit de melding of het vergrendelscherm. Open **Instellingen → Uiterlijk** om de knoppen te kiezen:
+
+- **Android:** Zet onder **Knoppen voor mediamelding** de gewenste knoppen aan. Android toont er maximaal vier naast de afspeelknop.
+- **iOS:** Zet onder **Lock screen buttons** de opties **Knop 'Terugspoelen' tonen** en **Knop 'Doorspoelen' tonen** aan om binnen een video te springen. Zet ze uit om in plaats daarvan naar de vorige of volgende video te gaan.
+
+![NouTube-video in de mediabediening van Android met knoppen voor vorige, volgende, terugspoelen en vooruitspoelen](/screenshots/noutube/playback/media-notification.webp "Het afspelen gaat door terwijl je andere apps gebruikt.")
+![Instellingen voor de knoppen van de mediamelding in NouTube, waarvan er vier aan staan](/screenshots/noutube/playback/media-buttons.webp "Kies de knoppen voor de mediamelding.")
 
 ## Snelheid en kwaliteit instellen
 
@@ -44,6 +56,16 @@ Zolang de timer loopt, staat er een maanknop in de werkbalk. Tik erop om de rest
 
 - **Advertenties blokkeren:** Staat standaard aan. Je kunt dit uitzetten om makers te steunen.
 - **Sponsor block:** Staat standaard aan. Dit slaat gesponsorde stukken, intro's en andere segmenten over die de SponsorBlock-community heeft gemarkeerd. Om die te vinden, stuurt NouTube de ID van de video naar `sponsor.ajay.app`.
+
+## Video's in de wachtrij zetten of herhalen
+
+Open op YouTube het menu **⋮** van een video en tik op **Add to queue** om video's klaar te zetten. Daarna verschijnt er een wachtrijknop in de werkbalk. Tik erop om de volgorde te wijzigen, een video te verwijderen of de lijst te wissen. YouTube Music heeft een eigen wachtrij.
+
+De wachtrij blijft bewaard nadat je NouTube sluit, totdat je haar wist. Zet op Android en iOS **Open queue on launch** aan in de voorkeuren voor **NouTube** om verder te gaan zodra je de app opent.
+
+Om één video te herhalen, voeg je eerst de herhaalknop toe aan de werkbalk in **Instellingen → Uiterlijk**. Die heet **Loop** op Android en **Show Loop button in toolbar** op iOS en desktop. Tik er daarna op de videopagina op.
+
+![Wachtrij van NouTube met drie video's en pijlen om de volgorde te wijzigen](/screenshots/noutube/playback/queue.webp "Gebruik de pijlen om te wijzigen wat hierna wordt afgespeeld.")
 
 ## De volgende video tegenhouden
 

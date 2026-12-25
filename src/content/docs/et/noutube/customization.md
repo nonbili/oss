@@ -52,7 +52,7 @@ Skript saab lugeda ja muuta kõike YouTube'is, sealhulgas sinu kontot, kui oled 
 
 ## Varunda oma stiilid ja skriptid
 
-**Ekspordi seaded** jaotises **Seaded → Import ja eksport** salvestab sinu stiilid ja skriptid koos seadetega. Vaata lehte [Teek ja vood](/et/noutube/library/).
+**Ekspordi seaded** jaotises **Seaded → Import ja eksport** salvestab sinu stiilid ja skriptid koos seadetega. Vaata lehte [Sünkroonimine ja varundus](/et/noutube/sync-and-backup/).
 
 ## Kui miski enam ei tööta
 

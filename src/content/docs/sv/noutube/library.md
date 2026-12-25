@@ -38,4 +38,4 @@ Välj **Exportera bokmärken till en CSV-fil** i **Inställningar → Importera 
 
 **Exportera inställningar** sparar dina inställningar, din blockeringslista, dina stilar och dina skript i en separat fil. Biblioteket ingår inte.
 
-NouTubes valfria betalplan synkroniserar ditt bibliotek, dina mappar, inställningar och stilar mellan enheter. Öppna **Inställningar → Synkronisering** för att logga in, eller läs [integritetspolicyn](https://inks.page/p/privacy).
+NouTubes valfria betalplan synkroniserar ditt bibliotek, dina mappar, inställningar och stilar mellan enheter. Se [Synkronisering och säkerhetskopiering](/sv/noutube/sync-and-backup/) för vad som ingår och hur du återställer en säkerhetskopia.

@@ -1,10 +1,22 @@
 ---
 title: Odtwarzanie i oglądanie bez rozpraszania
-description: Ustaw prędkość i jakość, oglądaj filmy w małym oknie, używaj wyłącznika czasowego i ukrywaj Shorts, komentarze lub kanały w NouTube.
+description: Odtwarzaj filmy w tle, dodawaj kolejne do kolejki, ustaw prędkość i jakość, używaj wyłącznika czasowego i ukrywaj Shorts, komentarze lub kanały w NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube dodaje do YouTube sterowanie odtwarzaniem i pozwala ukryć to, czego nie chcesz widzieć. W sekcji **Ustawienia** są dwie pozycje **Preferencje**. Opcje z tej strony znajdują się w tej u góry, w grupie **YouTube**.
+
+## Odtwarzanie w tle
+
+Włącz film lub utwór, a potem przejdź do innej aplikacji albo wyłącz ekran. Odtwarzanie trwa dalej i nie trzeba niczego włączać.
+
+Steruj nim z powiadomienia lub ekranu blokady. Aby wybrać przyciski, otwórz **Ustawienia → Wygląd**:
+
+- **Android:** W sekcji **Przyciski powiadomień multimedialnych** włącz te, które chcesz. Android pokazuje do czterech obok przycisku odtwarzania.
+- **iOS:** W sekcji **Przyciski na ekranie blokady** włącz **Pokaż przycisk Przewiń do tyłu** i **Pokaż przycisk Przewiń do przodu**, aby przewijać film. Wyłącz je, aby zamiast tego przechodzić do poprzedniego lub następnego filmu.
+
+![Film z NouTube w sterowaniu multimediami Androida z przyciskami poprzedni, następny oraz przewijania w tył i w przód](/screenshots/noutube/playback/media-notification.webp "Odtwarzanie trwa, gdy korzystasz z innych aplikacji.")
+![Ustawienia przycisków powiadomień multimedialnych w NouTube, cztery z nich są włączone](/screenshots/noutube/playback/media-buttons.webp "Wybierz przyciski powiadomienia multimedialnego.")
 
 ## Ustawianie prędkości i jakości
 
@@ -44,6 +56,16 @@ Gdy odliczanie trwa, na pasku narzędzi widać przycisk z księżycem. Dotknij g
 
 - **Blokuj reklamy:** Domyślnie włączone. Możesz wyłączyć tę opcję, aby wspierać twórców.
 - **Sponsor block:** Domyślnie włączone. Pomija fragmenty sponsorowane, czołówki i inne segmenty oznaczone przez społeczność SponsorBlock. Aby je znaleźć, NouTube wysyła identyfikator filmu do `sponsor.ajay.app`.
+
+## Kolejka i powtarzanie filmów
+
+Aby ustawić filmy w kolejce na YouTube, otwórz menu **⋮** filmu i dotknij **Add to queue**. Na pasku narzędzi pojawi się wtedy przycisk kolejki. Dotknij go, aby zmienić kolejność, usunąć film lub wyczyścić listę. YouTube Music ma własną kolejkę.
+
+Kolejka pozostaje po zamknięciu NouTube, dopóki jej nie wyczyścisz. Na Androidzie i iOS włącz **Otwórz kolejkę przy uruchomieniu** w preferencjach **NouTube**, aby wznawiać ją po otwarciu aplikacji.
+
+Aby powtarzać jeden film, najpierw dodaj przycisk powtarzania do paska narzędzi w sekcji **Ustawienia → Wygląd**. Na Androidzie nazywa się **Powtarzanie**, a na iOS i komputerze **Pokaż przycisk powtarzania na pasku narzędzi**. Potem dotknij go na stronie filmu.
+
+![Kolejka NouTube z trzema filmami i strzałkami do zmiany kolejności](/screenshots/noutube/playback/queue.webp "Strzałkami zmienisz, co zostanie odtworzone jako następne.")
 
 ## Zatrzymywanie następnego filmu
 

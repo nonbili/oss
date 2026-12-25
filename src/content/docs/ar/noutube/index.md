@@ -22,7 +22,7 @@ NouTube هو تطبيق لـ Android و iOS وسطح المكتب وامتداد
 - [تشغيل في الخلفية](/ar/noutube/playback/)
 - دعم الفيديو والموسيقى في تطبيق واحد
 - إدارة المكتبة والسجل بدون تسجيل الدخول
-- تنزيل الفيديو
+- [تنزيل الفيديو](/ar/noutube/downloads/)
 - قارئ خلاصة RSS لقنوات YouTube
 - دعم الدردشة المباشرة
 - [CSS و JavaScript مخصصان](/ar/noutube/customization/)

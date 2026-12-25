@@ -52,7 +52,7 @@ Ett skript kan läsa och ändra allt på YouTube, även ditt konto om du är inl
 
 ## Säkerhetskopiera dina stilar och skript
 
-**Exportera inställningar** i **Inställningar → Importera och exportera** sparar dina stilar och skript tillsammans med dina inställningar. Se [Bibliotek och flöden](/sv/noutube/library/).
+**Exportera inställningar** i **Inställningar → Importera och exportera** sparar dina stilar och skript tillsammans med dina inställningar. Se [Synkronisering och säkerhetskopiering](/sv/noutube/sync-and-backup/).
 
 ## När något slutar fungera
 

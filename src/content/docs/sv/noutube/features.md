@@ -28,7 +28,7 @@ Se [Bibliotek och flöden](/sv/noutube/library/) för hur du använder dem.
 
 ## Nedladdningar
 
-- Stöd för videonedladdning
+- [Stöd för videonedladdning](/sv/noutube/downloads/)
 
 ## Anpassning
 

@@ -38,4 +38,4 @@ Kies in **Instellingen → Import en export** de optie **Bladwijzers exporteren 
 
 **Instellingen exporteren** slaat je instellingen, blokkeerlijst, stijlen en scripts op in een apart bestand. Je bibliotheek zit daar niet bij.
 
-Het optionele betaalde abonnement van NouTube synchroniseert je bibliotheek, mappen, instellingen en stijlen tussen apparaten. Open **Instellingen → Synchronisatie** om in te loggen of lees het [privacybeleid](https://inks.page/p/privacy).
+Het optionele betaalde abonnement van NouTube synchroniseert je bibliotheek, mappen, instellingen en stijlen tussen apparaten. Zie [Synchronisatie en back-up](/nl/noutube/sync-and-backup/) voor wat er wordt meegenomen en hoe je een back-up terugzet.

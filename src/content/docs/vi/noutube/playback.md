@@ -1,10 +1,22 @@
 ---
 title: Phát video và xem không xao nhãng
-description: Đặt tốc độ và chất lượng, tiếp tục phát video trong cửa sổ nhỏ, hẹn giờ ngủ và ẩn Shorts, bình luận hoặc kênh trong NouTube.
+description: Phát video trong nền, xếp hàng chờ video tiếp theo, đặt tốc độ và chất lượng, hẹn giờ ngủ và ẩn Shorts, bình luận hoặc kênh trong NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube bổ sung các nút điều khiển phát cho YouTube và cho phép bạn ẩn những phần không muốn thấy. **Cài đặt** có hai mục **Tùy chọn**. Các tùy chọn trên trang này nằm bên dưới **YouTube**, ở trên cùng.
+
+## Phát trong nền
+
+Phát một video hoặc bài hát, rồi chuyển sang ứng dụng khác hoặc tắt màn hình. Nội dung vẫn tiếp tục phát mà không cần bật gì thêm.
+
+Điều khiển từ thông báo hoặc màn hình khóa. Để chọn các nút, mở **Cài đặt → Giao diện**:
+
+- **Android:** Trong **Các nút thông báo phát phương tiện**, bật những nút bạn muốn. Android hiển thị tối đa bốn nút bên cạnh nút phát.
+- **iOS:** Trong **Lock screen buttons**, bật **Hiện nút Tua lại** và **Hiện nút Tua đi** để tua trong video. Tắt chúng để chuyển sang video trước hoặc video tiếp theo.
+
+![Video NouTube trong phần điều khiển đa phương tiện của Android với các nút trước, tiếp theo, tua lại và tua tới](/screenshots/noutube/playback/media-notification.webp "Video vẫn phát trong khi bạn dùng ứng dụng khác.")
+![Cài đặt các nút thông báo phát phương tiện của NouTube với bốn nút đang bật](/screenshots/noutube/playback/media-buttons.webp "Chọn các nút cho thông báo phát phương tiện.")
 
 ## Đặt tốc độ và chất lượng
 
@@ -44,6 +56,16 @@ Trong lúc đếm ngược, một nút hình mặt trăng xuất hiện trên th
 
 - **Chặn quảng cáo:** Bật theo mặc định. Bạn có thể tắt để ủng hộ người sáng tạo.
 - **Sponsor block:** Bật theo mặc định. Tính năng này bỏ qua các phần tài trợ, đoạn mở đầu và những đoạn khác do cộng đồng SponsorBlock đánh dấu. Để tìm các đoạn đó, NouTube gửi ID của video đến `sponsor.ajay.app`.
+
+## Xếp hàng chờ hoặc lặp lại video
+
+Để xếp video vào hàng chờ trên YouTube, mở menu **⋮** của video rồi nhấn **Add to queue**. Sau đó nút hàng chờ sẽ xuất hiện trên thanh công cụ. Nhấn vào đó để đổi thứ tự, gỡ video hoặc xóa danh sách. YouTube Music có hàng chờ riêng.
+
+Hàng chờ vẫn còn sau khi bạn đóng NouTube, cho đến khi bạn xóa nó. Trên Android và iOS, bật **Open queue on launch** trong tùy chọn **NouTube** để tiếp tục hàng chờ khi mở ứng dụng.
+
+Để lặp lại một video, trước tiên hãy thêm nút lặp vào thanh công cụ trong **Cài đặt → Giao diện**. Nút này có tên **Loop** trên Android và **Show Loop button in toolbar** trên iOS và máy tính. Sau đó nhấn nút trên trang video.
+
+![Hàng chờ của NouTube với ba video và các mũi tên để đổi thứ tự](/screenshots/noutube/playback/queue.webp "Dùng mũi tên để đổi video phát tiếp theo.")
 
 ## Ngăn phát video tiếp theo
 
