@@ -23,7 +23,7 @@ See [Library and Feeds](/noutube/library/) for how to use them.
 
 ## Discovery And Feeds
 
-- RSS feed reader for YouTube channels
+- [RSS feed reader](/noutube/feeds/) for YouTube channels
 - [Shorts hiding](/noutube/playback/)
 
 ## Downloads
