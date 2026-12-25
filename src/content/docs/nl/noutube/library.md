@@ -8,24 +8,13 @@ NouTube heeft een eigen bibliotheek, kanaalfeeds en kijkgeschiedenis. Je hoeft n
 
 ## Opslaan in je bibliotheek
 
-Open een video, kanaal of afspeellijst en tik op de ster in de werkbalk. In YouTube Music kun je op dezelfde manier nummers, artiesten en afspeellijsten opslaan. Tik nog een keer op de ster om het item te verwijderen.
+Open een video, kanaal of afspeellijst en tik op de ster in de werkbalk. In YouTube Music kun je op dezelfde manier nummers, artiesten en afspeellijsten opslaan. Wil je een item verwijderen, tik dan nog een keer op de ster en kies **Verwijderen**.
 
 Open de bibliotheek vanuit de werkbalk om te zien wat je hebt opgeslagen. YouTube en YouTube Music tonen elk hun eigen items. Gebruik het **⋮**-menu van een item om het met **Verplaatsen naar** in een map te zetten.
 
 ## Kanalen volgen
 
-Kanalen die je een ster geeft, verschijnen ook in **Feeds**, dat je opent met de feedknop in de werkbalk. Dit werkt voor YouTube, niet voor YouTube Music.
-
-- **Updates** toont nieuwe video's van je kanalen. Je kunt ze filteren op map of kanaal.
-- **Beheren** toont een lijst met je kanalen. Je kunt ze sorteren op laatste video of op hoe vaak ze iets plaatsen, en een kanaal vernieuwen of verwijderen.
-
-NouTube controleert elk kanaal hooguit om de twee uur en bewaart maximaal 50 recente items per kanaal. Als je een kanaal verwijdert uit **Feeds**, verdwijnt het ook uit je bibliotheek.
-
-Deze opties vind je in **Instellingen**:
-
-- **Kanalenfeed:** Staat standaard aan. Zet dit uit als je geen feeds gebruikt.
-- **Community-berichten in feed:** Toont ook communityberichten van kanalen. Dit verbruikt meer data.
-- **Meldingen voor nieuwe feedvideo's:** Controleert op de achtergrond op nieuwe video's. Je telefoon kan deze controles uitstellen, en als je NouTube geforceerd afsluit, stoppen ze totdat je de app weer opent.
+Nieuwe video's van de YouTube-kanalen die je een ster geeft, verschijnen in **Feeds**, dat je opent met de feedknop in de werkbalk. Op [Feeds](/nl/noutube/feeds/) lees je hoe je kanalen in mappen ordent, communityberichten toont en meldingen over nieuwe video's krijgt.
 
 ## Een kijkgeschiedenis bijhouden
 

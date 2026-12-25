@@ -23,7 +23,7 @@ sidebar:
 
 ## الاكتشاف والخلاصات
 
-- قارئ خلاصة RSS لقنوات YouTube
+- [قارئ خلاصة RSS](/ar/noutube/feeds/) لقنوات YouTube
 - [إخفاء الفيديوهات القصيرة (Shorts)](/ar/noutube/playback/)
 
 ## التنزيلات

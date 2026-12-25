@@ -8,24 +8,13 @@ NouTube ir sava bibliotēka, kanālu plūsmas un skatīšanās vēsture. Lai tā
 
 ## Saglabāšana bibliotēkā
 
-Atveriet video, kanālu vai atskaņošanas sarakstu un rīkjoslā pieskarieties zvaigznītei. YouTube Music tāpat varat saglabāt dziesmas, izpildītājus un atskaņošanas sarakstus. Lai vienumu noņemtu, pieskarieties zvaigznītei vēlreiz.
+Atveriet video, kanālu vai atskaņošanas sarakstu un rīkjoslā pieskarieties zvaigznītei. YouTube Music tāpat varat saglabāt dziesmas, izpildītājus un atskaņošanas sarakstus. Lai vienumu noņemtu, pieskarieties zvaigznītei vēlreiz un izvēlieties **Noņemt**.
 
 Lai redzētu saglabāto, atveriet bibliotēku no rīkjoslas. YouTube un YouTube Music katrs rāda savus vienumus. Lai ievietotu vienumu mapē, tā **⋮** izvēlnē izmantojiet **Pārvietot uz**.
 
 ## Sekošana kanāliem
 
-Ar zvaigznīti atzīmētie kanāli ir redzami arī sadaļā **Plūsmas**, ko atver ar plūsmu pogu rīkjoslā. Tas darbojas YouTube, nevis YouTube Music.
-
-- **Atjauninājumi** rāda jaunus video no jūsu kanāliem. Varat tos filtrēt pēc mapes vai kanāla.
-- **Pārvaldīt** rāda jūsu kanālu sarakstu. Kārtojiet tos pēc pēdējā video vai publicēšanas biežuma, atsvaidziniet kādu kanālu vai noņemiet to.
-
-NouTube pārbauda katru kanālu ne biežāk kā reizi divās stundās un glabā līdz 50 jaunākajiem vienumiem katram kanālam. Noņemot kanālu no sadaļas **Plūsmas**, tas tiek noņemts arī no bibliotēkas.
-
-Šīs opcijas ir sadaļā **Iestatījumi**:
-
-- **Kanālu plūsma:** Pēc noklusējuma ieslēgta. Izslēdziet, ja plūsmas neizmantojat.
-- **Kopienas ziņas plūsmā:** Rādiet arī kanālu kopienas ziņas. Tas patērē vairāk datu.
-- **Paziņojumi par jauniem video plūsmā:** Pārbaudiet fonā, vai ir jauni video. Tālrunis šīs pārbaudes var aizkavēt, un, ja NouTube aizverat piespiedu kārtā, tās nenotiek, līdz lietotni atkal atverat.
+Jauni video no YouTube kanāliem, kas atzīmēti ar zvaigznīti, parādās sadaļā **Plūsmas**, ko atver ar plūsmu pogu rīkjoslā. Lapā [Plūsmas](/lv/noutube/feeds/) ir paskaidrots, kā kārtot kanālus mapēs, rādīt kopienas ziņas un saņemt paziņojumus par jauniem video.
 
 ## Skatīšanās vēstures glabāšana
 

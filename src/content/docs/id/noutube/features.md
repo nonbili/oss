@@ -23,7 +23,7 @@ Lihat [Pustaka dan Feed](/id/noutube/library/) untuk cara menggunakannya.
 
 ## Penemuan dan Feed
 
-- Pembaca RSS feed untuk saluran YouTube
+- [Pembaca RSS feed](/id/noutube/feeds/) untuk saluran YouTube
 - [Menyembunyikan Shorts](/id/noutube/playback/)
 
 ## Unduhan

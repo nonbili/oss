@@ -8,24 +8,13 @@ NouTube hat eine eigene Bibliothek, eigene Kanal-Feeds und einen eigenen Wiederg
 
 ## In der Bibliothek speichern
 
-Öffnen Sie ein Video, einen Kanal oder eine Playlist und tippen Sie dann auf den Stern in der Symbolleiste. In YouTube Music können Sie Songs, Künstler und Playlists auf dieselbe Weise speichern. Tippen Sie erneut auf den Stern, um den Eintrag zu entfernen.
+Öffnen Sie ein Video, einen Kanal oder eine Playlist und tippen Sie dann auf den Stern in der Symbolleiste. In YouTube Music können Sie Songs, Künstler und Playlists auf dieselbe Weise speichern. Um einen Eintrag zu entfernen, tippen Sie erneut auf den Stern und wählen Sie **Entfernen**.
 
 Öffnen Sie die Bibliothek über die Symbolleiste, um Ihre gespeicherten Einträge zu sehen. YouTube und YouTube Music zeigen jeweils ihre eigenen Einträge. Im **⋮**-Menü eines Eintrags können Sie ihn mit **Verschieben nach** in einen Ordner legen.
 
 ## Kanälen folgen
 
-Kanäle, die Sie mit dem Stern speichern, erscheinen auch unter **Feeds**. Diese Ansicht öffnen Sie über die Feed-Schaltfläche in der Symbolleiste. Das funktioniert für YouTube, nicht für YouTube Music.
-
-- **Aktualisierungen** zeigt neue Videos Ihrer Kanäle. Sie können sie nach Ordner oder Kanal filtern.
-- **Verwalten** listet Ihre Kanäle auf. Sie können sie nach dem letzten Video oder der Häufigkeit neuer Videos sortieren, einen Kanal aktualisieren oder entfernen.
-
-NouTube prüft jeden Kanal höchstens alle zwei Stunden und behält bis zu 50 aktuelle Einträge pro Kanal. Wenn Sie einen Kanal aus **Feeds** entfernen, wird er auch aus Ihrer Bibliothek entfernt.
-
-Diese Optionen finden Sie in den **Einstellungen**:
-
-- **Kanäle feed:** Standardmäßig eingeschaltet. Schalten Sie die Option aus, wenn Sie keine Feeds verwenden.
-- **Community-Beiträge im Feed:** Zeigt auch Community-Beiträge der Kanäle. Das verbraucht mehr Daten.
-- **Benachrichtigungen über neue Feed-Videos:** Prüft im Hintergrund auf neue Videos. Ihr Smartphone kann diese Prüfungen verzögern, und wenn Sie das Beenden von NouTube erzwingen, finden bis zum nächsten Öffnen keine mehr statt.
+Neue Videos der YouTube-Kanäle, die Sie mit dem Stern speichern, erscheinen unter **Feeds**. Diese Ansicht öffnen Sie über die Feed-Schaltfläche in der Symbolleiste. Unter [Feeds](/de/noutube/feeds/) erfahren Sie, wie Sie Kanäle in Ordner sortieren, Community-Beiträge einbeziehen und Benachrichtigungen über neue Videos erhalten.
 
 ## Wiedergabeverlauf führen
 

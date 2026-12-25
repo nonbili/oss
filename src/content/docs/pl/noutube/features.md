@@ -23,7 +23,7 @@ Jak z nich korzystać, przeczytasz na stronie [Biblioteka i kanały](/pl/noutube
 
 ## Odkrywanie i Kanały
 
-- Czytnik kanałów RSS dla kanałów YouTube
+- [Czytnik kanałów RSS](/pl/noutube/feeds/) dla kanałów YouTube
 - [Ukrywanie Shorts](/pl/noutube/playback/)
 
 ## Pobieranie

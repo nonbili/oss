@@ -23,7 +23,7 @@ Xem [Thư viện và bảng tin](/vi/noutube/library/) để biết cách sử d
 
 ## Khám phá và bảng tin
 
-- Trình đọc bảng tin RSS cho các kênh YouTube
+- [Trình đọc bảng tin RSS](/vi/noutube/feeds/) cho các kênh YouTube
 - [Ẩn Shorts](/vi/noutube/playback/)
 
 ## Tải xuống

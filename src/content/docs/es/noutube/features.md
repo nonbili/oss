@@ -23,7 +23,7 @@ Consulta [Biblioteca y feeds](/es/noutube/library/) para saber cómo usarlas.
 
 ## Descubrimiento y feeds
 
-- Lector de feeds RSS para canales de YouTube
+- [Lector de feeds RSS](/es/noutube/feeds/) para canales de YouTube
 - [Ocultar Shorts](/es/noutube/playback/)
 
 ## Descargas

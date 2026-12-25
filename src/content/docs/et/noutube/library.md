@@ -8,24 +8,13 @@ NouTube'il on oma teek, kanalite vood ja vaatamisajalugu. Nende kasutamiseks ei 
 
 ## Teeki salvestamine
 
-Ava video, kanal või esitusloend ja puuduta tööriistaribal tärni. YouTube Musicus saad samamoodi salvestada laule, esitajaid ja esitusloendeid. Kirje eemaldamiseks puuduta tärni uuesti.
+Ava video, kanal või esitusloend ja puuduta tööriistaribal tärni. YouTube Musicus saad samamoodi salvestada laule, esitajaid ja esitusloendeid. Kirje eemaldamiseks puuduta tärni uuesti ja vali **Eemalda**.
 
 Salvestatu nägemiseks ava tööriistaribalt teek. YouTube ja YouTube Music näitavad kumbki oma kirjeid. Kirje kausta panemiseks vali selle **⋮**-menüüst **Liiguta**.
 
 ## Kanalite jälgimine
 
-Tärniga märgitud kanalid ilmuvad ka vaatesse **Vood**, mille saad avada tööriistariba voonupust. See töötab YouTube'is, mitte YouTube Musicus.
-
-- **Uuendused** näitab sinu kanalite uusi videoid. Saad neid filtreerida kausta või kanali järgi.
-- **Halda** loetleb sinu kanalid. Sordi neid viimase video või postitamise sageduse järgi, värskenda mõnda kanalit või eemalda see.
-
-NouTube kontrollib iga kanalit kõige rohkem iga kahe tunni järel ja säilitab kanali kohta kuni 50 viimast kirjet. Kui eemaldad kanali vaatest **Vood**, eemaldatakse see ka teegist.
-
-Need valikud on jaotises **Seaded**:
-
-- **Kanalite voog:** Vaikimisi sisse lülitatud. Lülita see välja, kui sa vooge ei kasuta.
-- **Kogukonnapostitused voos:** Näita ka kanalite kogukonnapostitusi. See kasutab rohkem andmemahtu.
-- **Uute voovideote teavitused:** Kontrolli uusi videoid taustal. Telefon võib neid kontrolle edasi lükata ning NouTube'i sundsulgemine peatab need, kuni rakenduse uuesti avad.
+Tärniga märgitud YouTube'i kanalite uued videod ilmuvad vaatesse **Vood**, mille saad avada tööriistariba voonupust. Leht [Vood](/et/noutube/feeds/) selgitab, kuidas kanaleid kaustadesse korraldada, kogukonnapostitusi lisada ja uute videote teavitusi saada.
 
 ## Vaatamisajaloo säilitamine
 

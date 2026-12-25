@@ -23,7 +23,7 @@ NouTube에는 로그인에 의존하지 않는 로컬 관리 기능이 포함되
 
 ## 탐색 및 피드
 
-- YouTube 채널용 RSS 피드 리더
+- YouTube 채널용 [RSS 피드 리더](/ko/noutube/feeds/)
 - [Shorts 숨기기](/ko/noutube/playback/)
 
 ## 다운로드

@@ -23,7 +23,7 @@ NouTube には、ログインに依存しないローカル管理機能が含ま
 
 ## 発見とフィード
 
-- YouTube チャンネル用の RSS フィードリーダー
+- YouTube チャンネル用の [RSS フィードリーダー](/ja/noutube/feeds/)
 - [Shorts の非表示](/ja/noutube/playback/)
 
 ## ダウンロード

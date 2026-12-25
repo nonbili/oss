@@ -23,7 +23,7 @@ Wie Sie diese Funktionen verwenden, erfahren Sie unter [Bibliothek und Feeds](/d
 
 ## Entdeckung und Feeds
 
-- RSS-Feed-Reader für YouTube-Kanäle
+- [RSS-Feed-Reader](/de/noutube/feeds/) für YouTube-Kanäle
 - [Ausblenden von Shorts](/de/noutube/playback/)
 
 ## Downloads

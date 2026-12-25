@@ -8,24 +8,13 @@ NouTube'un kendi kitaplığı, kanal akışları ve izleme geçmişi vardır. Bu
 
 ## Kitaplığa Kaydetme
 
-Bir video, kanal veya oynatma listesi açın, ardından araç çubuğundaki yıldıza dokunun. YouTube Music'te şarkıları, sanatçıları ve oynatma listelerini aynı şekilde kaydedebilirsiniz. Öğeyi kaldırmak için yıldıza yeniden dokunun.
+Bir video, kanal veya oynatma listesi açın, ardından araç çubuğundaki yıldıza dokunun. YouTube Music'te şarkıları, sanatçıları ve oynatma listelerini aynı şekilde kaydedebilirsiniz. Bir öğeyi kaldırmak için yıldıza yeniden dokunup **Kaldır** seçeneğini belirleyin.
 
 Kaydettiklerinizi görmek için araç çubuğundan kitaplığı açın. YouTube ve YouTube Music'in her biri kendi öğelerini gösterir. Bir öğeyi klasöre koymak için **⋮** menüsünden **Şuraya taşı** seçeneğini belirleyin.
 
 ## Kanalları Takip Etme
 
-Yıldızladığınız kanallar, araç çubuğundaki akış düğmesiyle açılan **Akışlar** ekranında da görünür. Bu, YouTube'da çalışır, YouTube Music'te çalışmaz.
-
-- **Güncellemeler** sekmesi kanallarınızdaki yeni videoları gösterir. Bunları klasöre veya kanala göre filtreleyebilirsiniz.
-- **Yönet** sekmesi kanallarınızı listeler. Kanalları son videoya veya paylaşım sıklığına göre sıralayabilir, birini yenileyebilir veya kaldırabilirsiniz.
-
-NouTube her kanalı en fazla iki saatte bir kontrol eder ve kanal başına en fazla 50 yeni öğe saklar. Bir kanalı **Akışlar** ekranından kaldırmak onu kitaplığınızdan da kaldırır.
-
-Bu ayarlar **Ayarlar** bölümündedir:
-
-- **Kanallar akışı:** Varsayılan olarak açıktır. Akışları kullanmıyorsanız kapatın.
-- **Akıştaki topluluk gönderileri:** Kanalların topluluk gönderilerini de gösterir. Daha fazla veri kullanır.
-- **Yeni akış videosu bildirimleri:** Yeni videoları arka planda kontrol eder. Telefonunuz bu kontrolleri geciktirebilir. NouTube'u zorla kapatırsanız yeniden açana kadar kontroller durur.
+Yıldızladığınız YouTube kanallarının yeni videoları, araç çubuğundaki akış düğmesiyle açılan **Akışlar** ekranında görünür. [Akışlar](/tr/noutube/feeds/) sayfası, kanalları klasörlere ayırmayı, topluluk gönderilerini eklemeyi ve yeni video bildirimleri almayı açıklar.
 
 ## İzleme Geçmişi Tutma
 

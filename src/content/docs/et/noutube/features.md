@@ -23,7 +23,7 @@ Kasutamise kohta loe lehelt [Teek ja vood](/et/noutube/library/).
 
 ## Avastamine ja vood
 
-- RSS-voolugeja YouTube'i kanalitele
+- [RSS-voolugeja](/et/noutube/feeds/) YouTube'i kanalitele
 - [Shortsi peitmine](/et/noutube/playback/)
 
 ## Allalaadimised

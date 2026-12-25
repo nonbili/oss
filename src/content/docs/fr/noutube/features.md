@@ -23,7 +23,7 @@ Consultez [Bibliothèque et flux](/fr/noutube/library/) pour savoir comment les 
 
 ## Découverte et Flux
 
-- Lecteur de flux RSS pour les chaînes YouTube
+- [Lecteur de flux RSS](/fr/noutube/feeds/) pour les chaînes YouTube
 - [Masquage des Shorts](/fr/noutube/playback/)
 
 ## Téléchargements

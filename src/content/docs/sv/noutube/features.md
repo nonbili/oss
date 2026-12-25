@@ -23,7 +23,7 @@ Se [Bibliotek och flöden](/sv/noutube/library/) för hur du använder dem.
 
 ## Upptäckt Och Flöden
 
-- RSS-flödesläsare för YouTube-kanaler
+- [RSS-flödesläsare](/sv/noutube/feeds/) för YouTube-kanaler
 - [Dölj Shorts](/sv/noutube/playback/)
 
 ## Nedladdningar

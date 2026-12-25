@@ -8,24 +8,13 @@ NouTube har ett eget bibliotek, egna kanalflöden och en egen visningshistorik. 
 
 ## Spara i biblioteket
 
-Öppna en video, kanal eller spellista och tryck sedan på stjärnan i verktygsraden. I YouTube Music kan du spara låtar, artister och spellistor på samma sätt. Tryck på stjärnan igen för att ta bort objektet.
+Öppna en video, kanal eller spellista och tryck sedan på stjärnan i verktygsraden. I YouTube Music kan du spara låtar, artister och spellistor på samma sätt. Om du vill ta bort ett objekt trycker du på stjärnan igen och väljer **Ta bort**.
 
 Öppna biblioteket från verktygsraden för att se vad du har sparat. YouTube och YouTube Music visar var sina objekt. Använd **⋮**-menyn för ett objekt om du vill lägga det i en mapp med **Flytta till**.
 
 ## Följ kanaler
 
-Kanaler som du stjärnmärker visas också i **Flöden**, som du öppnar med flödesknappen i verktygsraden. Det fungerar för YouTube, inte för YouTube Music.
-
-- **Uppdateringar** visar nya videor från dina kanaler. Du kan filtrera dem efter mapp eller kanal.
-- **Hantera** listar dina kanaler. Sortera dem efter senaste video eller hur ofta de publicerar, uppdatera en kanal eller ta bort den.
-
-NouTube kontrollerar varje kanal högst varannan timme och behåller upp till 50 av de senaste objekten per kanal. Om du tar bort en kanal från **Flöden** tas den också bort från biblioteket.
-
-De här alternativen finns i **Inställningar**:
-
-- **Kanalflöde:** På som standard. Stäng av det om du inte använder flöden.
-- **Community-inlägg i flödet:** Visa även kanalernas community-inlägg. Det använder mer data.
-- **Aviseringar om nya videor i flödet:** Sök efter nya videor i bakgrunden. Telefonen kan fördröja kontrollerna, och om du tvingar NouTube att avslutas upphör de tills du öppnar appen igen.
+Nya videor från YouTube-kanalerna du stjärnmärker visas i **Flöden**, som du öppnar med flödesknappen i verktygsraden. På sidan [Flöden](/sv/noutube/feeds/) kan du läsa hur du sorterar kanaler i mappar, tar med community-inlägg och får aviseringar om nya videor.
 
 ## Behåll en visningshistorik
 

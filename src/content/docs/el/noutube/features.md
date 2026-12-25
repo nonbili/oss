@@ -23,7 +23,7 @@ sidebar:
 
 ## Ανακάλυψη και Feeds
 
-- Αναγνώστης RSS feed για κανάλια YouTube
+- [Αναγνώστης RSS feed](/el/noutube/feeds/) για κανάλια YouTube
 - [Απόκρυψη Shorts](/el/noutube/playback/)
 
 ## Λήψεις

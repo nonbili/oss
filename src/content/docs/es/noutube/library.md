@@ -8,24 +8,13 @@ NouTube tiene su propia biblioteca, feeds de canales e historial de reproduccion
 
 ## Guarda en tu biblioteca
 
-Abre un vídeo, un canal o una lista de reproducción y toca la estrella de la barra de herramientas. En YouTube Music puedes guardar canciones, artistas y listas de reproducción de la misma forma. Vuelve a tocar la estrella para quitar el elemento.
+Abre un vídeo, un canal o una lista de reproducción y toca la estrella de la barra de herramientas. En YouTube Music puedes guardar canciones, artistas y listas de reproducción de la misma forma. Para quitar un elemento, vuelve a tocar la estrella y elige **Remover**.
 
 Abre la biblioteca desde la barra de herramientas para ver lo que has guardado. YouTube y YouTube Music muestran cada uno sus propios elementos. En el menú **⋮** de un elemento, usa **Mover a** para ponerlo en una carpeta.
 
 ## Sigue canales
 
-Los canales que marcas con la estrella también aparecen en **Feeds**, que se abre con el botón de feeds de la barra de herramientas. Funciona con YouTube, no con YouTube Music.
-
-- **Actualizaciones** muestra los vídeos nuevos de tus canales. Puedes filtrarlos por carpeta o canal.
-- **Gestionar** muestra la lista de tus canales. Puedes ordenarlos por el último vídeo o por la frecuencia con la que publican, actualizar uno o quitarlo.
-
-NouTube revisa cada canal como máximo una vez cada dos horas y conserva hasta 50 elementos recientes por canal. Si quitas un canal de **Feeds**, también se quita de tu biblioteca.
-
-Estas opciones están en **Ajustes**:
-
-- **Feed de canales:** Activado de forma predeterminada. Desactívalo si no usas los feeds.
-- **Publicaciones de la comunidad en el feed:** Muestra también las publicaciones de la comunidad de los canales. Consume más datos.
-- **Notificaciones de nuevos vídeos:** Busca vídeos nuevos en segundo plano. Es posible que tu teléfono retrase estas revisiones y, si fuerzas el cierre de NouTube, se detienen hasta que vuelvas a abrirla.
+Los vídeos nuevos de los canales de YouTube que marcas con la estrella aparecen en **Feeds**, que se abre con el botón de feeds de la barra de herramientas. En [Feeds](/es/noutube/feeds/) se explica cómo organizar los canales en carpetas, incluir publicaciones de la comunidad y recibir avisos de vídeos nuevos.
 
 ## Conserva un historial de reproducciones
 

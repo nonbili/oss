@@ -8,24 +8,13 @@ O NouTube tem sua própria biblioteca, feeds de canais e histórico de reproduç
 
 ## Salve na sua biblioteca
 
-Abra um vídeo, canal ou playlist e toque na estrela na barra de ferramentas. No YouTube Music, você pode salvar músicas, artistas e playlists do mesmo jeito. Toque na estrela de novo para remover o item.
+Abra um vídeo, canal ou playlist e toque na estrela na barra de ferramentas. No YouTube Music, você pode salvar músicas, artistas e playlists do mesmo jeito. Para remover um item, toque na estrela de novo e escolha **Remover**.
 
 Abra a biblioteca pela barra de ferramentas para ver o que você salvou. O YouTube e o YouTube Music mostram cada um os próprios itens. No menu **⋮** de um item, use **Mover para** para colocá-lo em uma pasta.
 
 ## Siga canais
 
-Os canais que você marca com a estrela também aparecem em **Feeds**, que você abre pelo botão de feeds na barra de ferramentas. Isso funciona no YouTube, mas não no YouTube Music.
-
-- **Atualizações** mostra os vídeos novos dos seus canais. Você pode filtrá-los por pasta ou canal.
-- **Gerenciar** lista seus canais. Você pode ordená-los pelo último vídeo ou pela frequência de publicação, atualizar um deles ou removê-lo.
-
-O NouTube verifica cada canal no máximo a cada duas horas e mantém até 50 itens recentes por canal. Remover um canal de **Feeds** também o remove da sua biblioteca.
-
-Estas opções ficam em **Configurações**:
-
-- **Feed de canais:** Ativado por padrão. Desative se você não usa feeds.
-- **Postagens da comunidade no feed:** Mostra também os posts da comunidade dos canais. Isso consome mais dados.
-- **Notificações de novos vídeos no feed:** Procura vídeos novos em segundo plano. Seu celular pode atrasar essas verificações, e forçar o encerramento do NouTube as interrompe até você abri-lo de novo.
+Os vídeos novos dos canais do YouTube que você marca com a estrela aparecem em **Feeds**, que você abre pelo botão de feeds na barra de ferramentas. A página [Feeds](/pt-br/noutube/feeds/) explica como organizar canais em pastas, incluir posts da comunidade e receber avisos de vídeos novos.
 
 ## Mantenha um histórico de reprodução
 

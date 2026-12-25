@@ -23,7 +23,7 @@ Zie [Bibliotheek en feeds](/nl/noutube/library/) om te lezen hoe je ze gebruikt.
 
 ## Ontdekken en feeds
 
-- RSS-feedlezer voor YouTube-kanalen
+- [RSS-feedlezer](/nl/noutube/feeds/) voor YouTube-kanalen
 - [Shorts verbergen](/nl/noutube/playback/)
 
 ## Downloads

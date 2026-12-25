@@ -23,7 +23,7 @@ NouTube включает функции локального управлени�
 
 ## Открытие и ленты
 
-- Читка RSS-лент для каналов YouTube
+- [Читалка RSS-лент](/ru/noutube/feeds/) для каналов YouTube
 - [Скрытие Shorts](/ru/noutube/playback/)
 
 ## Загрузки

@@ -8,24 +8,13 @@ NouTube ma własną bibliotekę, aktualności z kanałów i historię oglądania
 
 ## Zapisywanie w bibliotece
 
-Otwórz film, kanał lub playlistę, a potem dotknij gwiazdki na pasku narzędzi. W YouTube Music możesz tak samo zapisywać utwory, wykonawców i playlisty. Dotknij gwiazdki ponownie, aby usunąć element.
+Otwórz film, kanał lub playlistę, a potem dotknij gwiazdki na pasku narzędzi. W YouTube Music możesz tak samo zapisywać utwory, wykonawców i playlisty. Aby usunąć element, dotknij gwiazdki ponownie i wybierz **Usuń**.
 
 Otwórz bibliotekę z paska narzędzi, aby zobaczyć zapisane elementy. YouTube i YouTube Music pokazują osobne listy. Aby umieścić element w folderze, wybierz **Przenieś do** z jego menu **⋮**.
 
 ## Obserwowanie kanałów
 
-Kanały oznaczone gwiazdką pojawiają się też w sekcji **Aktualności**, którą otworzysz przyciskiem aktualności na pasku narzędzi. Działa to w YouTube, ale nie w YouTube Music.
-
-- **Aktualizacje** pokazuje nowe filmy z Twoich kanałów. Możesz je filtrować według folderu lub kanału.
-- **Zarządzaj** zawiera listę Twoich kanałów. Możesz je sortować według ostatniego filmu lub częstotliwości publikacji, odświeżyć wybrany kanał albo go usunąć.
-
-NouTube sprawdza każdy kanał nie częściej niż co dwie godziny i przechowuje do 50 ostatnich pozycji na kanał. Usunięcie kanału z sekcji **Aktualności** usuwa go też z biblioteki.
-
-Te opcje znajdziesz w sekcji **Ustawienia**:
-
-- **Karty kanałów:** Domyślnie włączone. Wyłącz, jeśli nie korzystasz z aktualności.
-- **Posty społeczności na kanale:** Pokazuj też posty społeczności kanałów. Zużywa to więcej danych.
-- **Powiadomienia o nowych filmach na kanale:** Sprawdzaj nowe filmy w tle. Telefon może opóźniać to sprawdzanie, a wymuszone zamknięcie NouTube zatrzymuje je do ponownego otwarcia aplikacji.
+Nowe filmy z kanałów YouTube oznaczonych gwiazdką pojawiają się w sekcji **Aktualności**, którą otworzysz przyciskiem aktualności na pasku narzędzi. Strona [Aktualności](/pl/noutube/feeds/) wyjaśnia, jak układać kanały w folderach, dodać posty społeczności i otrzymywać powiadomienia o nowych filmach.
 
 ## Historia oglądania
 

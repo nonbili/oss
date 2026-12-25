@@ -8,24 +8,13 @@ NouTube ha una propria libreria, propri feed dei canali e una propria cronologia
 
 ## Salva nella libreria
 
-Apri un video, un canale o una playlist, poi tocca la stella nella barra degli strumenti. In YouTube Music puoi salvare brani, artisti e playlist allo stesso modo. Tocca di nuovo la stella per rimuovere l'elemento.
+Apri un video, un canale o una playlist, poi tocca la stella nella barra degli strumenti. In YouTube Music puoi salvare brani, artisti e playlist allo stesso modo. Per rimuovere un elemento, tocca di nuovo la stella e scegli **Rimuovi**.
 
 Apri la libreria dalla barra degli strumenti per vedere cosa hai salvato. YouTube e YouTube Music mostrano ciascuno i propri elementi. Nel menu **⋮** di un elemento, scegli **Sposta in** per metterlo in una cartella.
 
 ## Segui i canali
 
-I canali che contrassegni con la stella compaiono anche in **Feed**, che si apre dal pulsante dei feed nella barra degli strumenti. Funziona per YouTube, non per YouTube Music.
-
-- **Aggiornamenti** mostra i nuovi video dei tuoi canali. Puoi filtrarli per cartella o canale.
-- **Gestisci** elenca i tuoi canali. Puoi ordinarli per ultimo video o frequenza di pubblicazione, aggiornarne uno o rimuoverlo.
-
-NouTube controlla ogni canale al massimo una volta ogni due ore e conserva fino a 50 elementi recenti per canale. Se rimuovi un canale da **Feed**, viene rimosso anche dalla libreria.
-
-Queste opzioni si trovano in **Impostazioni**:
-
-- **Feed dei canali:** Attivo per impostazione predefinita. Disattivalo se non usi i feed.
-- **Post della community nel feed:** Mostra anche i post della community dei canali. Consuma più dati.
-- **Notifiche di nuovi video nel feed:** Cerca nuovi video in background. Il telefono può ritardare questi controlli e, se forzi la chiusura di NouTube, si interrompono finché non lo riapri.
+I nuovi video dei canali YouTube che contrassegni con la stella compaiono in **Feed**, che si apre dal pulsante dei feed nella barra degli strumenti. La pagina [Feed](/it/noutube/feeds/) spiega come organizzare i canali in cartelle, includere i post della community e ricevere notifiche sui nuovi video.
 
 ## Conserva la cronologia delle visualizzazioni
 

@@ -8,24 +8,13 @@ NouTube memiliki pustaka, feed channel, dan riwayat tontonan sendiri. Anda tidak
 
 ## Simpan ke Pustaka
 
-Buka video, channel, atau playlist, lalu ketuk bintang di bilah alat. Di YouTube Music, Anda dapat menyimpan lagu, artis, dan playlist dengan cara yang sama. Ketuk lagi bintang itu untuk menghapus item.
+Buka video, channel, atau playlist, lalu ketuk bintang di bilah alat. Di YouTube Music, Anda dapat menyimpan lagu, artis, dan playlist dengan cara yang sama. Untuk menghapus item, ketuk lagi bintang itu dan pilih **Hapus**.
 
 Buka pustaka dari bilah alat untuk melihat yang sudah Anda simpan. YouTube dan YouTube Music masing-masing menampilkan itemnya sendiri. Gunakan **Pindahkan ke** di menu **⋮** sebuah item untuk memasukkannya ke folder.
 
 ## Ikuti Channel
 
-Channel yang Anda beri bintang juga muncul di **Feed**, yang dibuka dari tombol feed di bilah alat. Ini berlaku untuk YouTube, bukan YouTube Music.
-
-- **Pembaruan** menampilkan video baru dari channel Anda. Anda dapat memfilternya menurut folder atau channel.
-- **Kelola** menampilkan daftar channel Anda. Urutkan menurut video terakhir atau seberapa sering channel memposting, segarkan salah satunya, atau hapus.
-
-NouTube memeriksa setiap channel paling sering setiap dua jam dan menyimpan hingga 50 item terbaru per channel. Menghapus channel dari **Feed** juga menghapusnya dari pustaka Anda.
-
-Pengaturan ini ada di **Pengaturan**:
-
-- **Feed channel:** Aktif secara default. Nonaktifkan jika Anda tidak menggunakan feed.
-- **Postingan komunitas di feed:** Tampilkan juga postingan komunitas dari channel. Ini memakai lebih banyak data.
-- **Notifikasi video baru di feed:** Periksa video baru di latar belakang. Ponsel Anda mungkin menunda pemeriksaan ini, dan menutup paksa NouTube menghentikannya sampai Anda membuka aplikasi lagi.
+Video baru dari channel YouTube yang Anda beri bintang muncul di **Feed**, yang dibuka dari tombol feed di bilah alat. Halaman [Feed](/id/noutube/feeds/) menjelaskan cara mengelompokkan channel ke dalam folder, menampilkan postingan komunitas, dan mendapatkan notifikasi video baru.
 
 ## Simpan Riwayat Tontonan
 

@@ -23,7 +23,7 @@ Par to izmantošanu lasiet lapā [Bibliotēka un plūsmas](/lv/noutube/library/)
 
 ## Atklāšana un plūsmas
 
-- RSS plūsmu lasītājs YouTube kanāliem
+- [RSS plūsmu lasītājs](/lv/noutube/feeds/) YouTube kanāliem
 - [Shorts paslēpšana](/lv/noutube/playback/)
 
 ## Lejupielādes

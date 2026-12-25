@@ -8,24 +8,13 @@ NouTube a sa propre bibliothèque, ses propres flux de chaînes et son propre hi
 
 ## Enregistrer dans votre bibliothèque
 
-Ouvrez une vidéo, une chaîne ou une playlist, puis touchez l'étoile dans la barre d'outils. Dans YouTube Music, vous pouvez enregistrer des titres, des artistes et des playlists de la même façon. Touchez de nouveau l'étoile pour retirer l'élément.
+Ouvrez une vidéo, une chaîne ou une playlist, puis touchez l'étoile dans la barre d'outils. Dans YouTube Music, vous pouvez enregistrer des titres, des artistes et des playlists de la même façon. Pour retirer un élément, touchez de nouveau l'étoile et choisissez **Supprimer**.
 
 Ouvrez la bibliothèque depuis la barre d'outils pour voir ce que vous avez enregistré. YouTube et YouTube Music affichent chacun leurs propres éléments. Dans le menu **⋮** d'un élément, choisissez **Aller à** pour le placer dans un dossier.
 
 ## Suivre des chaînes
 
-Les chaînes que vous marquez d'une étoile apparaissent aussi dans **Flux**, que vous ouvrez avec le bouton des flux dans la barre d'outils. Cela fonctionne pour YouTube, pas pour YouTube Music.
-
-- **Mises à jour** affiche les nouvelles vidéos de vos chaînes. Vous pouvez les filtrer par dossier ou par chaîne.
-- **Gérer** affiche la liste de vos chaînes. Triez-les par dernière vidéo ou par fréquence de publication, actualisez-en une ou supprimez-la.
-
-NouTube vérifie chaque chaîne au maximum une fois toutes les deux heures et conserve jusqu'à 50 éléments récents par chaîne. Retirer une chaîne de **Flux** la retire aussi de votre bibliothèque.
-
-Ces options se trouvent dans **Paramètres** :
-
-- **Flux des chaînes :** Activé par défaut. Désactivez cette option si vous n'utilisez pas les flux.
-- **Publications de la communauté dans le fil d'actualité :** Affichez aussi les publications de la communauté des chaînes. Cette option consomme plus de données.
-- **Nouvelles notifications vidéo du fil d'actualité :** Recherchez les nouvelles vidéos en arrière-plan. Votre téléphone peut retarder ces vérifications, et forcer l'arrêt de NouTube les interrompt jusqu'à ce que vous le rouvriez.
+Les nouvelles vidéos des chaînes YouTube que vous marquez d'une étoile apparaissent dans **Flux**, que vous ouvrez avec le bouton des flux dans la barre d'outils. La page [Flux](/fr/noutube/feeds/) explique comment classer les chaînes dans des dossiers, inclure les publications de la communauté et être averti des nouvelles vidéos.
 
 ## Garder un historique des visionnages
 

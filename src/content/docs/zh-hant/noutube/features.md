@@ -23,7 +23,7 @@ NouTube 包含不依賴登入的本地管理功能：
 
 ## 探索與訂閱
 
-- 適用於 YouTube 頻道的 RSS 訂閱閱讀器
+- 適用於 YouTube 頻道的 [RSS 訂閱閱讀器](/zh-hant/noutube/feeds/)
 - [隱藏 Shorts 短片](/zh-hant/noutube/playback/)
 
 ## 下載

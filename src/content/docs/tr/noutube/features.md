@@ -23,7 +23,7 @@ Nasıl kullanıldıklarını öğrenmek için [Kitaplık ve Akışlar](/tr/noutu
 
 ## Keşfetme ve Feed'ler
 
-- YouTube kanalları için RSS feed okuyucu
+- YouTube kanalları için [RSS feed okuyucu](/tr/noutube/feeds/)
 - [Shorts gizleme](/tr/noutube/playback/)
 
 ## İndirmeler

@@ -23,7 +23,7 @@ NouTube 包含不依赖登录的本地管理功能：
 
 ## 发现与订阅
 
-- 针对 YouTube 频道的 RSS Feed 阅读器
+- 针对 YouTube 频道的 [RSS Feed 阅读器](/zh-hans/noutube/feeds/)
 - [隐藏 Shorts](/zh-hans/noutube/playback/)
 
 ## 下载
