@@ -28,7 +28,7 @@ See [Library and Feeds](/noutube/library/) for how to use them.
 
 ## Downloads
 
-- Video download support
+- [Video and audio downloads](/noutube/downloads/)
 
 ## Customization
 

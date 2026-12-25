@@ -1,10 +1,22 @@
 ---
 title: Playback and Distraction-Free Viewing
-description: Set the speed and quality, keep videos playing in a small window, use the sleep timer, and hide Shorts, comments, or channels in NouTube.
+description: Play videos in the background, queue what comes next, set the speed and quality, use the sleep timer, and hide Shorts, comments, or channels in NouTube.
 sidebar:
   order: 3.3
 ---
 NouTube adds playback controls to YouTube and lets you hide the parts you don't want to see. **Settings** has two **Preferences** entries. The ones on this page are under **YouTube**, at the top.
+
+## Play In The Background
+
+Start a video or song, then switch to another app or turn off the screen. It keeps playing, and there's nothing to turn on.
+
+Control it from the notification or the lock screen. To choose the buttons, open **Settings → Appearance**:
+
+- **Android:** Under **Media notification buttons**, turn on the ones you want. Android shows up to four next to the play button.
+- **iOS:** Under **Lock screen buttons**, turn on **Rewind** and **Forward** to skip within a video. Turn them off to get **Previous** and **Next** instead.
+
+![A NouTube video in Android's media controls with previous, next, rewind, and forward buttons](/screenshots/noutube/playback/media-notification.webp "Playback continues while you use other apps.")
+![NouTube's media notification button settings with Previous, Next, Rewind, and Forward turned on](/screenshots/noutube/playback/media-buttons.webp "Choose the buttons for the media notification.")
 
 ## Set A Speed And Quality
 
@@ -44,6 +56,16 @@ While the timer is running, a moon button appears in the toolbar. Tap it to see 
 
 - **Block ads:** On by default. You can turn it off to support creators.
 - **Sponsor block:** On by default. It skips sponsored parts, intros, and other segments marked by the SponsorBlock community. To find them, NouTube sends the video's ID to `sponsor.ajay.app`.
+
+## Queue Or Repeat Videos
+
+To line up videos on YouTube, open a video's **⋮** menu and tap **Add to queue**. A queue button then appears in the toolbar. Tap it to change the order, remove a video, or clear the list. YouTube Music has its own queue.
+
+The queue stays there after you close NouTube, until you clear it. On Android and iOS, turn on **Open queue on launch** in the **NouTube** preferences to continue it when you open the app.
+
+To repeat one video, first add the loop button to the toolbar in **Settings → Appearance**. It's called **Loop** on Android and **Show Loop button in toolbar** on iOS and desktop. Then tap it on the video page.
+
+![NouTube's queue with three videos and arrows to change their order](/screenshots/noutube/playback/queue.webp "Use the arrows to change what plays next.")
 
 ## Stop The Next Video
 
