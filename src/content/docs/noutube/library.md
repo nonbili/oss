@@ -38,4 +38,4 @@ In **Settings → Import & export**, choose **Export bookmarks to a CSV file**. 
 
 **Export settings** saves your settings, blocklist, styles, and scripts in a separate file. It doesn't include your library.
 
-NouTube's optional paid plan syncs your library, folders, settings, and styles between devices. Open **Settings → Sync** to sign in or read the [privacy policy](https://inks.page/p/privacy).
+NouTube's optional paid plan syncs your library, folders, settings, and styles between devices. See [Sync and Backup](/noutube/sync-and-backup/) for what's included and how to restore a backup.

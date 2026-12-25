@@ -52,7 +52,7 @@ A script can read and change everything on YouTube, including your account if yo
 
 ## Back Up Your Styles And Scripts
 
-**Export settings** in **Settings → Import & export** saves your styles and scripts together with your settings. See [Library and Feeds](/noutube/library/).
+**Export settings** in **Settings → Import & export** saves your styles and scripts together with your settings. See [Sync and Backup](/noutube/sync-and-backup/).
 
 ## When Something Stops Working
 
